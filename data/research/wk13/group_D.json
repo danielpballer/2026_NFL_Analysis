@@ -1,0 +1,409 @@
+{
+  "collected_on": "2026-12-02",
+  "search_calls_used": 24,
+  "unverified": [
+    "WebFetch was not used; everything comes from search-result snippets and machine summaries of them, so individual details may be garbled.",
+    "No official Week 13 practice report was found for any of the four teams. PIT and HOU Wednesday Dec 2 reports were not in results; DAL and SEA play Monday and post their first report Thursday Dec 3. Every Questionable, Doubtful and Probable status in this file is a projection from news reports, not an official game designation.",
+    "PIT: exact timing of the Rodgers release (one outlet says Wed Nov 25 evening) and the official transaction notice were not seen directly; the release and waiver clearance are reported by NFL.com, WTAE and Yahoo headlines.",
+    "PIT: Alex Highsmith's injury type; why Cole Holcomb and Brandin Echols are listed; whether DeShon Elliott's IR move is already official; status of Daequan Hardy, Jack Driscoll, Logan Lee, Mason McCormick, Sebastian Joseph-Day and Donte Kent.",
+    "PIT: a Yahoo headline '6 players miss Wednesday practice' for Steelers vs Texans could not be dated and may belong to the January 2026 wild-card game; it was not used.",
+    "PIT: one search summary mentioned a 31-28 Pittsburgh loss; discarded as a different game, since several Week 12 recaps give 27-5 over Denver.",
+    "HOU: C.J. Stroud's Week 13 practice status; status of British Brooks, E.J. Speed, Henry To'oTo'o, Jayden Higgins, Jaylin Noel, K.C. Ossai and M.J. Stewart; whether Ja'Marcus Ingram was waived directly from IR.",
+    "HOU: snippets mentioning Kayshon Boutte (hip) and Marvin Harrison Jr. as Texans could not be confirmed against the 2026 roster and were left out of the injury list; Keylan Rutledge's shoulder is low confidence.",
+    "DAL: backup quarterback name; identity of the wide receiver re-signed for Week 13; whether T.J. Bass has been placed on IR; whether DaRon Bland is out for the season; the Dee Winters and Jaishawn Barham practice items (source article not identified); status of Jalen Thompson, Kelvin Gilliam Jr., Malik Davis, Matt Hennessy, P.J. Locke, Princeton Fant and Tyler Goodson.",
+    "SEA: Sam Darnold's current practice status after absorbing 9 sacks (no report until Dec 3); reasons Abraham Lucas and Jarran Reed are listed; status of Bud Clark, Elijah Arroyo, Irvin Charles, Jake Bobo, Julian Neal, Mason Richman and Robbie Ouzts."
+  ],
+  "teams": {
+    "HOU": {
+      "week12_result": "Won 26-23 in overtime vs BAL (Sun Nov 29, in Houston) to reach 5-6. Rallied from a 14-point second-half deficit; Ka'imi Fairbairn hit a 57-yard winner in OT after a late blocked field goal by Dominique Robinson. C.J. Stroud went 26/42 for 346 yards and 2 TD but was sacked 8 times and hit 16 times; Will Anderson Jr. left with an eye injury and LBs Jake Hansen and Wade Woodaz were hurt.",
+      "qb": {
+        "starter": "C.J. Stroud",
+        "backup": "Davis Mills",
+        "changed_from_week12": false,
+        "notes": "Stroud started and finished Week 12 (346 yards, 2 TD) despite 8 sacks and 16 hits; no injury to him was reported in anything found dated Nov 29 or later. His Wednesday Dec 2 practice status was not found, so 'healthy' is inferred from the absence of reports, not confirmed. Pass protection is the concern going into Pittsburgh."
+      },
+      "injuries": [
+        {
+          "player": "Will Anderson Jr.",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "Eye, poked by Ravens RT Roger Rosengarten in Week 12 (Nov 29). Testing came back clean, he practiced Wed Dec 2 and DeMeco Ryans expects him to play at Pittsburgh (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/texans-edge-will-anderson-eye-practices-on-wed"
+        },
+        {
+          "player": "Danielle Hunter",
+          "position": "DE",
+          "status": "Doubtful",
+          "injury": "Hamstring. Has missed the past three games, called week-to-week by Ryans, not back at practice Wed Dec 2 and reported as unlikely to play; Jadeveon Clowney has started in his place (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/houston-texans/anderson-practice-injury-update-roster-steelers/"
+        },
+        {
+          "player": "Azeez Al-Shaair",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Groin surgery. Still on IR; reported out for the rest of the regular season with the earliest possible return in the playoffs (reports Dec 1-2)",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/houston-texans/murray-roster-practice-squad-al-shaair"
+        },
+        {
+          "player": "James Neal III",
+          "position": "OL",
+          "status": "IR",
+          "injury": "Rookie offensive lineman placed on injured reserve Dec 1 (injury not specified in snippets)",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/texans-cut-ties-6-foot-010659394.html"
+        },
+        {
+          "player": "Jake Hansen",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Back, hurt in Week 12 win over Ravens (Nov 29); practice status this week not found (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://heavy.com/sports/nfl/houston-texans/murray-roster-practice-squad-al-shaair"
+        },
+        {
+          "player": "Wade Woodaz",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Ankle, hurt in Week 12 win over Ravens (Nov 29); practice status this week not found (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://heavy.com/sports/nfl/houston-texans/murray-roster-practice-squad-al-shaair"
+        },
+        {
+          "player": "Keylan Rutledge",
+          "position": "OL",
+          "status": "Questionable",
+          "injury": "Shoulder. Listed on the Ravens-week report and named as absent from the Week 12 game; Week 13 status not found, low confidence (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.yardbarker.com/nfl/articles/texans_week_12_snap_counts_display_offensive_line_inability_after_16_hits_on_cj_stroud/s1_17615_44646122"
+        }
+      ],
+      "context_notes": [
+        "Carried-absent check: Azeez Al-Shaair still on IR (groin surgery, regular season over). Ja'Marcus Ingram was waived Dec 1, so he is off the roster entirely. No activation or status news dated Nov 25 or later was found for British Brooks, E.J. Speed, Henry To'oTo'o, Jayden Higgins, Jaylin Noel, K.C. Ossai or M.J. Stewart: treat all seven as unknown, presumed still on IR.",
+        "Linebacker is very thin: Al-Shaair, Speed, To'oTo'o and Ossai were all carried on IR and Hansen and Woodaz were hurt in Week 12. Kenneth Murray Jr. is reported to be signing to the 53 from the practice squad.",
+        "Offensive line allowed 8 sacks and 16 QB hits vs Baltimore; Ryans called it a 'bad day' for the line. One more lineman (James Neal III) went to IR on Dec 1.",
+        "Pass rush depth: with Hunter likely out again, Houston added a defensive end this week (name not captured) and was linked speculatively to Von Miller after Dallas released him. Houston still ranks third in the NFL with 35 sacks.",
+        "Sunday Night Football at Pittsburgh (8:20 pm ET). Ryans said he expects a run-first Steelers offense under Mason Rudolph. One search summary said Houston hosts; the schedule and other snippets say Texans at Steelers."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/c-j-stroud-throws-346-133116797.html",
+        "https://sports.yahoo.com/nfl/articles/4-winners-4-losers-texans-160005498.html",
+        "https://www.yardbarker.com/nfl/articles/texans_week_12_snap_counts_display_offensive_line_inability_after_16_hits_on_cj_stroud/s1_17615_44646122",
+        "https://www.houstonchronicle.com/sports/texans/article/will-anderson-eye-injury-update-22556186.php",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/texans-edge-will-anderson-eye-practices-on-wed",
+        "https://heavy.com/sports/nfl/houston-texans/anderson-practice-injury-update-roster-steelers/",
+        "https://heavy.com/sports/nfl/houston-texans/murray-roster-practice-squad-al-shaair",
+        "https://sports.yahoo.com/nfl/articles/texans-waive-ja-marcus-ingram-013535004.html",
+        "https://sports.yahoo.com/nfl/articles/texans-cut-ties-6-foot-010659394.html",
+        "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/",
+        "https://sports.yahoo.com/nfl/articles/texans-add-6-foot-3-024245217.html",
+        "https://athlonsports.com/nfl/demeco-ryans-steelers-mason-rudolph-run-game-texans",
+        "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+      ]
+    },
+    "PIT": {
+      "week12_result": "Won 27-5 vs DEN on Black Friday (Nov 27) at Acrisure Stadium in the first game after Aaron Rodgers was released. Led 14-0 after one quarter and 24-5 at half; defense scored two touchdowns off Bo Nix turnovers. Mason Rudolph was 9/15 for 142 yards and a TD to DK Metcalf; LB Jack Sawyer left with a knee injury.",
+      "qb": {
+        "starter": "Mason Rudolph",
+        "backup": "Will Howard",
+        "changed_from_week12": false,
+        "notes": "The schedule file is right. Aaron Rodgers is NOT injured: he is no longer on the team. The Steelers announced late Tue Nov 24 that he would be a healthy inactive for the Denver game (a coaches' decision to spark the offense, per ESPN). Rodgers then criticized head coach Mike McCarthy on The Pat McAfee Show, said he learned of the benching from Pat Freiermuth and would not return, and the team released him Wed Nov 25; he cleared waivers and is a free agent (NFL.com). Team president Art Rooney II backed McCarthy and cited insubordination. So the absence is permanent, not a week count. Rudolph started Week 12 and is the starter going forward; Will Howard is listed second and Drew Allar third on current depth charts (one older chart had Allar second)."
+      },
+      "injuries": [
+        {
+          "player": "Derrick Harmon",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Recurring foot injury; placed back on injured reserve this week (reports Dec 1-2), possibly for the rest of the season. Esezi Otomewo promoted from the practice squad to take the spot",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/pittsburgh-steelers/derrick-harmon-nfl-news-foot-injury-injured-reserve/"
+        },
+        {
+          "player": "DeShon Elliott",
+          "position": "S",
+          "status": "IR",
+          "injury": "Knee and hamstring setback requiring another surgery; going back on injured reserve (reports Dec 1-2), expected to end his 2026 season",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/steelers-put-safety-back-injured-175135929.html"
+        },
+        {
+          "player": "Alex Highsmith",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Missed Week 12 vs Denver (injury type not found); listed questionable in SI Week 13 preview (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Jack Sawyer",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Knee, left the Week 12 win over Denver (Nov 27); had been playing in Highsmith's place, leaving outside linebacker thin (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://steelersnow.com/pittsburgh-steelers-injury-updates/"
+        },
+        {
+          "player": "Cole Holcomb",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 13 preview; injury not specified in snippets (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Brandin Echols",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 13 preview; injury not specified in snippets (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Gennings Dunker",
+          "position": "G",
+          "status": "IR",
+          "injury": "Still on injured reserve but inside his 21-day practice window; could be activated, no activation reported as of Dec 2",
+          "starter": false,
+          "source": "https://steelersnow.com/pittsburgh-steelers-injury-updates/"
+        }
+      ],
+      "context_notes": [
+        "Carried-absent check: Gennings Dunker still on IR but practicing in his 21-day window. No news dated Nov 25 or later was found for Daequan Hardy, Jack Driscoll, Logan Lee, Mason McCormick, Sebastian Joseph-Day or Donte Kent (PUP): unknown, presumed still out.",
+        "Quarterback upheaval: Rodgers benched, publicly feuded with Mike McCarthy and was released within about 24 hours; coverage raises questions about McCarthy's 2027 future. The team responded with its most complete game of the year.",
+        "Offense is expected to be run-first under Rudolph (31 rushes for 117 yards and only 15 passes vs Denver); Houston has 35 sacks and 74 QB hits.",
+        "Defense loses two starters to IR this week (Harmon, Elliott) and is thin at edge with Highsmith and Sawyer both uncertain. The team worked out a former second-round defensive end and elevated a veteran defender (names not captured).",
+        "Nine days of rest after the Friday game, at home on Sunday Night Football."
+      ],
+      "sources": [
+        "https://www.nfl.com/news/aaron-rodgers-will-be-inactive-for-steelers-friday-vs-broncos-mason-rudolph-to-start",
+        "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+        "https://www.wtae.com/article/steelers-mason-rudolph-aaron-rodgers-released/74536651",
+        "https://www.nfl.com/news/nfl-network-aaron-rodgers-clears-waivers-now-a-free-agent-after-stunning-release-from-steelers",
+        "https://sports.yahoo.com/nfl/breaking-news/article/aaron-rodgers-mike-mccarthy-fallout-more-details-emerge-from-quarterbacks-exit-from-steelers-161411252.html",
+        "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns",
+        "https://www.post-gazette.com/sports/steelers/steelers-broncos-nfl-game-recap-75VKDTQP4NBARMGWMJ3GRLB574/",
+        "https://athlonsports.com/nfl/demeco-ryans-steelers-mason-rudolph-run-game-texans",
+        "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+        "https://steelersnow.com/pittsburgh-steelers-injury-updates/",
+        "https://heavy.com/sports/nfl/pittsburgh-steelers/derrick-harmon-nfl-news-foot-injury-injured-reserve/",
+        "https://sports.yahoo.com/nfl/articles/steelers-put-safety-back-injured-175135929.html",
+        "https://www.yardbarker.com/nfl/articles/pittsburgh_steelers_place_safety_on_injured_reserve/s1_17355_44652784",
+        "https://steelersdepot.com/2026/12/steelers-release-updated-depth-chart-for-week-13-texans-game/",
+        "https://steelersnow.com/steelers-depth-chart/"
+      ]
+    },
+    "DAL": {
+      "week12_result": "Lost 39-38 vs PHI on Thanksgiving (Thu Nov 26) after leading 31-10 in the third quarter; now 5-7. A blocked punt returned for a TD fueled the comeback, Dak Prescott was sacked for a 9-yard loss on 4th-and-1 at the Eagles 39 with 55 seconds left, and Philadelphia kicked the winner with 2 seconds left. Prescott threw for 291 yards, Javonte Williams ran for 101.",
+      "qb": {
+        "starter": "Dak Prescott",
+        "backup": "unverified",
+        "changed_from_week12": false,
+        "notes": "Prescott played the full Thanksgiving game. He had his left (non-throwing) hand wrapped after the Week 11 win over Tennessee, but Brian Schottenheimer said the hand was fine and he was a full participant in practice before the Eagles game. No new injury reported from Week 12. The backup's name was not confirmed in any result."
+      },
+      "injuries": [
+        {
+          "player": "T.J. Bass",
+          "position": "G",
+          "status": "Out",
+          "injury": "Left knee, arthroscopic surgery; likely out for the rest of the regular season per ESPN's Todd Archer (reported Nov 30-Dec 1). IR placement not confirmed. He had been filling in at right guard",
+          "starter": false,
+          "source": "https://www.si.com/nfl/cowboys/onsi/cowboys-ol-precarious-spot-seahawks-t-j-bass-injury-update"
+        },
+        {
+          "player": "Tyler Booker",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "High-ankle sprain; was out Week 12. Schottenheimer said he is still recovering and may not be back this week. Nick Leverett, rookie Drew Shelton or new signing Elijah Klein would play right guard (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/dallas-cowboys/new-injury-update-could-be-catastrophic-in-week-13"
+        },
+        {
+          "player": "Jake Ferguson",
+          "position": "TE",
+          "status": "Doubtful",
+          "injury": "Knee and ankle; has missed the last three games and only worked off to the side at Wednesday Dec 2 practice. Brevyn Spann-Ford has been starting (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.rotowire.com/football/headlines/jake-ferguson-injury-works-off-to-side-wednesday-651012"
+        },
+        {
+          "player": "Malachi Lawrence",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Ankle; four games on IR. 21-day practice window opened Mon Nov 30 and the team is hopeful he is activated for Monday night; not yet activated as of Dec 2",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/cowboys-encouraging-injury-rookie-pass-022927607.html"
+        },
+        {
+          "player": "DaRon Bland",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Ankle; remains on injured reserve, no return-to-practice news found dated Nov 25 or later",
+          "starter": true,
+          "source": "https://www.dallascowboys.com/news/updates-december-2026"
+        },
+        {
+          "player": "Quinnen Williams",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Oblique or back strain per Schottenheimer; expected to practice Wed Dec 2 and reported as likely fine (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://dallassportsjournal.com/quinnen-williams-oblique-strain-cowboys-practice-seahawks/"
+        },
+        {
+          "player": "Jonathan Mingo",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 13 preview; injury not specified in snippets (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Dee Winters",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Reported limited in Tuesday Dec 1 practice; injury and article attribution not confirmed, low confidence (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.dallascowboys.com/news/updates-december-2026"
+        },
+        {
+          "player": "Jaishawn Barham",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Reported limited in Tuesday Dec 1 practice; injury and article attribution not confirmed, low confidence (projected status: no official game designation yet as of Dec 2)",
+          "starter": false,
+          "source": "https://www.dallascowboys.com/news/updates-december-2026"
+        }
+      ],
+      "context_notes": [
+        "Carried-absent check: Devin Moore (CB) was ACTIVATED from IR on Dec 1. Malachi Lawrence is still on IR but practicing in his return window. DaRon Bland still on IR. Jake Ferguson and Tyler Booker remain doubtful to questionable (see injuries). No news dated Nov 25 or later was found for Jalen Thompson, Kelvin Gilliam Jr., Malik Davis, Matt Hennessy, P.J. Locke, Princeton Fant or Tyler Goodson: unknown, presumed still on IR.",
+        "Released Von Miller on Tue Dec 1 (one sack in 12 games; subject to waivers). Same day: activated Devin Moore and signed OL Elijah Klein off Detroit's practice squad; the team also brought back a wide receiver for Week 13 (name not captured).",
+        "Right guard is a problem: Bass is done for the regular season and Booker is uncertain, so a rookie (Drew Shelton), Nick Leverett or the just-signed Klein may start against a Seattle front that rested 8 days.",
+        "Morale and motivation: the 21-point Thanksgiving collapse left Dallas 5-7 with playoff hopes described as effectively gone, and Brian Schottenheimer is being discussed as on the hot seat.",
+        "Eleven days of rest after the Thursday game; travel to Seattle for Monday Night Football. First official injury report is due Thursday Dec 3."
+      ],
+      "sources": [
+        "https://athlonsports.com/nfl/dallas-cowboys/cowboys-eagles-thanksgiving-2026-collapse-dak-prescott-sack",
+        "https://cbssports.com/nfl/news/hope-is-gone-for-dak-prescott-cowboys-thanksgiving-loss-eagles",
+        "https://www.bloggingtheboys.com/dallas-cowboys-roster/228316/cowboys-eagles-lose-thanksgiving-day",
+        "https://heavy.com/sports/nfl/dallas-cowboys/give-4-word-update-on-dak-prescott-injury/",
+        "https://www.si.com/nfl/cowboys/onsi/cowboys-ol-precarious-spot-seahawks-t-j-bass-injury-update",
+        "https://heavy.com/sports/nfl/dallas-cowboys/new-injury-update-could-be-catastrophic-in-week-13",
+        "https://sports.yahoo.com/nfl/articles/cowboys-encouraging-injury-rookie-pass-022927607.html",
+        "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+        "https://dallassportsjournal.com/quinnen-williams-oblique-strain-cowboys-practice-seahawks/",
+        "https://www.dallascowboys.com/news/von-miller-released-by-cowboys-ahead-of-matchup-vs-seahawks",
+        "https://sports.yahoo.com/nfl/articles/nfl-roster-shake-ups-cowboys-155538174.html",
+        "https://sports.yahoo.com/nfl/articles/cowboys-poach-lions-ol-could-121545515.html",
+        "https://www.dallascowboys.com/news/updates-december-2026",
+        "https://www.rotowire.com/football/headlines/jake-ferguson-injury-works-off-to-side-wednesday-651012",
+        "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+      ]
+    },
+    "SEA": {
+      "week12_result": "Lost 20-17 at SF (Sun Nov 29) to fall to 6-5 and get swept by the 49ers. Led 17-3 at half, then allowed 17 unanswered points to a Mac Jones-led offense. Sam Darnold, in his first start since Week 8, was 15/17 for 175 yards and 2 TD in the first half but was sacked 9 times and threw 2 second-half interceptions, the last setting up the winning drive.",
+      "qb": {
+        "starter": "Sam Darnold",
+        "backup": "Jalen Milroe",
+        "changed_from_week12": false,
+        "notes": "Darnold hurt his quad and cracked a rib on Nov 2 vs Chicago (Week 8), missed Weeks 9 and 10, returned to practice Nov 23 after the bye, was a full participant on Wed Nov 25 and started and finished Week 12. No re-injury was reported despite the 9 sacks, but no Week 13 practice report exists yet (Monday game; first report Thursday Dec 3), so his current health is inferred, not confirmed. After the loss Mike Macdonald at first declined to rule out a change, then announced Mon Nov 30 that Darnold remains the starter vs Dallas. Backup Drew Lock went on IR Tue Dec 1 (elbow tendinitis, out at least four games), so second-year Jalen Milroe is the No. 2."
+      },
+      "injuries": [
+        {
+          "player": "Drew Lock",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Elbow (tendinitis; on the injury report since Week 6). Placed on injured reserve Tue Dec 1, must miss at least four games",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/"
+        },
+        {
+          "player": "Quenton Nelson",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Recovering from knee surgery; Macdonald said there is optimism he returns to practice this week, decision closer to game day (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/updates-on-sam-darnold-quenton-nelson-other-seahawks-injuries"
+        },
+        {
+          "player": "Chris Stoll",
+          "position": "LS",
+          "status": "Questionable",
+          "injury": "Stinger, left the Week 12 loss at San Francisco (Nov 29) and did not return. Some optimism, but the team is expected to add another long snapper and worked out four players this week (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/injury-updates-from-seahawks-week-12-loss-to-49ers"
+        },
+        {
+          "player": "Abraham Lucas",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 13 preview; injury not specified in snippets (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Jarran Reed",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 13 preview; injury not specified in snippets (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        },
+        {
+          "player": "Anthony Bradford",
+          "position": "G",
+          "status": "Probable",
+          "injury": "Knee, left Week 12 for a few series (rookie Beau Stephens replaced him) and returned to the game (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/injury-updates-from-seahawks-week-12-loss-to-49ers"
+        },
+        {
+          "player": "Zach Charbonnet",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "Shoulder, left Week 12 briefly and returned; X-rays negative per Macdonald (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/injury-updates-from-seahawks-week-12-loss-to-49ers"
+        },
+        {
+          "player": "Leonard Williams",
+          "position": "DT",
+          "status": "Probable",
+          "injury": "Stinger; returned in Week 12 after missing two games, was to be re-evaluated the next day (projected status: no official game designation yet as of Dec 2)",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/injury-updates-from-seahawks-week-12-loss-to-49ers"
+        },
+        {
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Still listed on injured reserve in SI Week 13 preview",
+          "starter": false,
+          "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+        }
+      ],
+      "context_notes": [
+        "Carried-absent check: George Holani still on IR. No news dated Nov 25 or later was found for Bud Clark, Elijah Arroyo, Irvin Charles, Jake Bobo, Julian Neal, Mason Richman or Robbie Ouzts: unknown, presumed still on IR.",
+        "Quarterback pressure: Darnold kept the job after a 9-sack, 2-interception second half; with Lock on IR there is no veteran alternative, only Jalen Milroe.",
+        "Pass protection gave up 9 sacks at San Francisco. Getting Quenton Nelson back from knee surgery would help; Bradford (knee) and Lucas are also on the watch list.",
+        "Special teams risk: long snapper Chris Stoll's stinger may force a replacement snapper for Monday night.",
+        "Eight days of rest, home on Monday Night Football against a 5-7 Dallas team with a patched-together right guard spot."
+      ],
+      "sources": [
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-seahawks-week-12/1982978/",
+        "https://www.seattletimes.com/sports/seahawks/seahawks-vs-49ers-live-updates-how-to-watch-score-nfl-week-12-game/",
+        "https://www.theringer.com/2026/11/30/nfl/winners-losers-nfl-week-12-sam-darnold-49ers-defense-nine-sacks-cj-stroud-anthony-richardson",
+        "https://www.nfl.com/news/seahawks-to-keep-sam-darnold-as-starting-quarterback-vs-cowboys",
+        "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
+        "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/",
+        "https://www.foxsports.com/stories/nfl/seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-darnold-fully-participates-in-seahawks-practice",
+        "https://www.seahawks.com/news/injury-updates-from-seahawks-week-12-loss-to-49ers",
+        "https://www.seahawks.com/news/updates-on-sam-darnold-quenton-nelson-other-seahawks-injuries",
+        "https://sports.yahoo.com/nfl/articles/seahawks-hope-quenton-nelson-returns-145800651.html",
+        "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+      ]
+    }
+  }
+}
