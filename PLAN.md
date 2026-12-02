@@ -271,3 +271,9 @@ must be set on the frozen 2025 scale, not from `qb_values(2026)`.
 Week 11 went 9-4 (log loss 0.548, market moneyline 0.533). Pooled over 162 games the blend is
 0.616 and the market moneyline 0.615; all grids are flat, so no parameter changes. Underdog value
 sides are 17 of 67 against a modelled 36 percent. Details in `output/week11_2026_postmortem.md`.
+
+## Status (Dec 2, 2026): Week 12 scored, Week 13 in progress
+
+Week 12 went 12-4 (log loss 0.580, market moneyline 0.583). Pooled over 178 games the blend is
+0.613 and the market moneyline 0.612; all grids are flat, so no parameter changes. Details in
+`output/week12_2026_postmortem.md`.

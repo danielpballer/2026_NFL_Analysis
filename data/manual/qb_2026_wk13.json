@@ -1,0 +1,262 @@
+{
+ "season": 2026,
+ "week": 13,
+ "collected_on": "2026-12-02",
+ "teams": {
+  "LA": {
+   "starter": "Matthew Stafford",
+   "pbp_name": "M.Stafford",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Matthew Stafford"
+  },
+  "KC": {
+   "starter": "Patrick Mahomes",
+   "pbp_name": "P.Mahomes",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Mahomes has no designation. Harrison Butker has been benched for Justin Tucker.",
+   "value_override": 1.8,
+   "schedule_projected_starter": "Patrick Mahomes"
+  },
+  "ATL": {
+   "starter": "Michael Penix Jr.",
+   "pbp_name": "M.Penix",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Penix keeps the job after three interceptions in Minneapolis, but Atlanta released Tua Tagovailoa and signed Daniel Jones to the practice squad. His number is lowered from -0.3.",
+   "value_override": -1.0,
+   "schedule_projected_starter": "Michael Penix Jr.",
+   "extra_sd": 0.75
+  },
+  "DET": {
+   "starter": "Jared Goff",
+   "pbp_name": "J.Goff",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jared Goff"
+  },
+  "CHI": {
+   "starter": "Caleb Williams",
+   "pbp_name": "C.Williams",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Williams has an abdominal bruise from Thanksgiving, practiced Tuesday and is expected to play.",
+   "schedule_projected_starter": "Caleb Williams",
+   "extra_sd": 0.5
+  },
+  "JAX": {
+   "starter": "Trevor Lawrence",
+   "pbp_name": "T.Lawrence",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Trevor Lawrence"
+  },
+  "CLE": {
+   "starter": "Shedeur Sanders",
+   "pbp_name": "S.Sanders",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Deshaun Watson fractured his tibial plateau against the Raiders and is on IR. Shedeur Sanders, who started Week 9, takes over with Dillon Gabriel behind him.",
+   "schedule_projected_starter": "Shedeur Sanders",
+   "value_override": -5.5,
+   "extra_sd": 1.0
+  },
+  "CIN": {
+   "starter": "Joe Burrow",
+   "pbp_name": "J.Burrow",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Burrow sprained an ankle late against New Orleans, practiced Wednesday with it taped and is expected to play.",
+   "schedule_projected_starter": "Joe Burrow",
+   "value_override": null,
+   "extra_sd": 0.5
+  },
+  "NO": {
+   "starter": "Spencer Rattler",
+   "pbp_name": "S.Rattler",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Tyler Shough sprained the AC joint in his throwing shoulder in Cincinnati and is out indefinitely; Spencer Rattler starts.",
+   "value_override": -4.0,
+   "schedule_projected_starter": "Spencer Rattler",
+   "extra_sd": 1.0
+  },
+  "GB": {
+   "starter": "Jordan Love",
+   "pbp_name": "J.Love",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jordan Love"
+  },
+  "NYG": {
+   "starter": "J.J. McCarthy",
+   "pbp_name": "J.McCarthy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "McCarthy has won two straight; his number is nudged up from -2.8.",
+   "value_override": -2.5,
+   "schedule_projected_starter": "J.J. McCarthy",
+   "extra_sd": 0.5
+  },
+  "SF": {
+   "starter": "Brock Purdy (questionable) / Mac Jones",
+   "pbp_name": "B.Purdy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Purdy missed Week 12 with an ankle sprain and was limited Wednesday; Shanahan says he could start. Mac Jones, who won the Seattle game, has an ankle injury of his own. Priced 60/35 Purdy to Jones with a small chance of Kurtis Rourke.",
+   "schedule_projected_starter": "Brock Purdy",
+   "value_override": 1.1,
+   "extra_sd": 0.75
+  },
+  "TB": {
+   "starter": "Baker Mayfield",
+   "pbp_name": "B.Mayfield",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Mayfield is still playing through plantar fasciitis and the thumb injury.",
+   "schedule_projected_starter": "Baker Mayfield",
+   "value_override": -0.5
+  },
+  "LAC": {
+   "starter": "Justin Herbert (concussion protocol) / DJ Uiagalelei",
+   "pbp_name": "J.Herbert",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Herbert missed Week 12 and was due back at practice Wednesday on a limited basis. Priced 55/45 Herbert over DJ Uiagalelei, who lost two fumbles and completed 15 of 34 in his first start.",
+   "schedule_projected_starter": "DJ Uiagalelei",
+   "value_override": -2.7,
+   "extra_sd": 1.5
+  },
+  "TEN": {
+   "starter": "Cam Ward",
+   "pbp_name": "C.Ward",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": -4.5,
+   "schedule_projected_starter": "Cam Ward"
+  },
+  "WAS": {
+   "starter": "Jayden Daniels",
+   "pbp_name": "J.Daniels",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": 0.1,
+   "schedule_projected_starter": "Jayden Daniels"
+  },
+  "ARI": {
+   "starter": "Kedon Slovis (expected) / Carson Beck",
+   "pbp_name": "K.Slovis",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Carson Beck still has back spasms and did not practice Wednesday. Josh Johnson threw three first-half interceptions against Washington, so Kedon Slovis is in line to be Arizona's fifth starter in six games.",
+   "schedule_projected_starter": "Carson Beck",
+   "value_override": -5.0,
+   "extra_sd": 1.25
+  },
+  "PHI": {
+   "starter": "Joe Milton III",
+   "pbp_name": "J.Milton",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Joe Milton III has won all three of his starts, including 39 points in Dallas, so his number is raised from -2.5. Jalen Hurts is on IR.",
+   "schedule_projected_starter": "Joe Milton III",
+   "value_override": -1.8,
+   "extra_sd": 0.75
+  },
+  "DEN": {
+   "starter": "Bo Nix",
+   "pbp_name": "B.Nix",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bo Nix"
+  },
+  "MIA": {
+   "starter": "Kyle McCord",
+   "pbp_name": "K.McCord",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Kyle McCord makes his fourth start.",
+   "value_override": -4.0,
+   "schedule_projected_starter": "Kyle McCord"
+  },
+  "MIN": {
+   "starter": "Kirk Cousins",
+   "pbp_name": "K.Cousins",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Cousins starts; Kyler Murray is healthy again and is the backup.",
+   "schedule_projected_starter": "Kirk Cousins",
+   "value_override": 0.0
+  },
+  "CAR": {
+   "starter": "Bryce Young",
+   "pbp_name": "B.Young",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bryce Young"
+  },
+  "NE": {
+   "starter": "Tommy DeVito",
+   "pbp_name": "T.DeVito",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "DeVito went 17 of 22 with two touchdowns in the 35-10 win over the Chargers, so his number is raised from -4.0. Drake Maye is out indefinitely.",
+   "schedule_projected_starter": "Tommy DeVito",
+   "value_override": -3.3,
+   "extra_sd": 0.75
+  },
+  "BUF": {
+   "starter": "Josh Allen",
+   "pbp_name": "J.Allen",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Josh Allen"
+  },
+  "PIT": {
+   "starter": "Mason Rudolph",
+   "pbp_name": "M.Rudolph",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "The Steelers released Aaron Rodgers after making him inactive on Nov 24. Mason Rudolph started the 27-5 win over Denver and is the starter going forward.",
+   "schedule_projected_starter": "Mason Rudolph",
+   "value_override": -1.5,
+   "extra_sd": 0.5
+  },
+  "HOU": {
+   "starter": "C.J. Stroud",
+   "pbp_name": "C.Stroud",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "C.J. Stroud"
+  },
+  "SEA": {
+   "starter": "Sam Darnold",
+   "pbp_name": "S.Darnold",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Darnold returned in Week 12 and finished the game but took nine sacks; he is marked a little below his healthy level. Drew Lock went on IR, so Jalen Milroe is the backup.",
+   "schedule_projected_starter": "Sam Darnold",
+   "value_override": 1.5,
+   "extra_sd": 0.5
+  },
+  "DAL": {
+   "starter": "Dak Prescott",
+   "pbp_name": "D.Prescott",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Dak Prescott"
+  }
+ }
+}
