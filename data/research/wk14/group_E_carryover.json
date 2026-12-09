@@ -1,0 +1,2238 @@
+{
+  "collected_on": "2026-12-09",
+  "note": "Automatic carry-over of Week 13 IR/PUP/NFI/suspension absences; remove via the wk14 drop list if a player was activated.",
+  "teams": {
+    "KC": {
+      "injuries": [
+        {
+          "player": "Ben VanSumeren",
+          "position": "FB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Knee injury suffered Nov 22 vs Arizona; placed on IR Tue Nov 24",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Brashard Smith",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "EJ Smith",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ethan Downs",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jared Wiley",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still listed on IR/Reserve by the Dec 1 DraftKings tracker.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jimmy Holiday",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Josh Simmons",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Back (bulging disc). Still listed on IR by the Dec 1 DraftKings tracker, described as elig",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "L'Jarius Sneed",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Listed on Chiefs IR/Reserve by the Dec 1 DraftKings tracker. Placement date and injury unv",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Matt Waletzko",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyquan Thornton",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Dislocated ankle from the October Raiders game, 3-4 month timeline. Still on IR.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Omarr Norman-Lott",
+          "position": "DT",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Designated for return Oct 29, 2026 (",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "LA": {
+      "injuries": [
+        {
+          "player": "Bill Murray",
+          "position": "G",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Torn Achilles suffered Nov 25 vs Green Bay while starting for Steve Avila. Placed on IR af",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Blake Grupe",
+          "position": "K",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL in Week 6, out for the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Davante Adams",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Hamstring. Will not be activated this week. Week 14 or 15 is the reported return window.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Davis Allen",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Placed on IR in the roster moves after Week 12 (reported alongside the Adams decision). In",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dean Connors",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: On IR. CB",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dylan McMahon",
+          "position": "C",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Knee from Week 10. Tracker lists him eligible to return around Week 16.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylen Watson",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Shoulder. Listed as out for the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Justin Dedich",
+          "position": "G",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still on IR. Holds a return designation and is discussed as a return candidate given the i",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Keagen Trost",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried o",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Keir Thomas",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Listed as unlikely to return.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Poona Ford",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Listed as out for the season (placed on IR in October).",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Puka Nacua",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Right knee MCL and PCL sprains plus turf toe. Placed on IR Nov 12, had surgery, out for th",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Terrance Ferguson",
+          "position": "TE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Out for the rest of the regular season (reported ahead of Week 12).",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "DET": {
+      "injuries": [
+        {
+          "player": "Aidan Hutchinson",
+          "position": "DE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL, out for the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Avonte Maddox",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ben Bartch",
+          "position": "G",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Cade Mays",
+          "position": "C",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Placed on IR around Nov 21 2026 (injury not specified in snippe",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Isiah Pacheco",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Back surgery. 21-day practice window opened Wed Dec 2. Not expected for Week 13 (Week 14 o",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jack Campbell",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Neck. Improving but no timetable per ESPN.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jimmy Rolder",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still out per linebacker-depth reports this week.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Thomas Harper",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tom Kennedy",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "ATL": {
+      "injuries": [
+        {
+          "player": "A.J. Terrell",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Was designated to return from IR in October per NBC Sports. No activation found and he was",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Brian Robinson Jr.",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Hamstring. Still on IR, eligible to return Dec 13.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Cameron Williams",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Da'Shawn Hand",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Delarrin Turner-Yell",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Wrist from the Week 12 loss to Minnesota. Placed on IR Mon Nov 30.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "J.D. Bertrand",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jalon Walker",
+          "position": "OLB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Malik Verdon",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Michael Jerrell",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Biceps; still on IR, listed as eligible to return Week 12 but n",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Samson Ebukam",
+          "position": "DE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Hamstring; placed on IR Nov 3, eligible to return Week 14.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Trey Sermon",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "DeAngelo Malone",
+          "position": "LB",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Storm Norton",
+          "position": "OT",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Anterio Thompson",
+          "position": "DT",
+          "status": "NFI",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "JAX": {
+      "injuries": [
+        {
+          "player": "Anton Harrison",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Season-ending knee injury in Week 5 vs Philadelphia. Not returning.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "B.J. Green II",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still listed on IR by CBS as of Dec 2.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Caleb Ransaw",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Still listed on IR by CBS as of Dec 2 with an expected return around Week 13. No activatio",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "DaVon Hamilton",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Placed on IR Nov 3, 2026 - must miss",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Eric Murray",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Placed on IR Nov 3, 2026 - must miss",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Patrick Mekari",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Zach Durfee",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "CHI": {
+      "injuries": [
+        {
+          "player": "Braxton Jones",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Knee. Still on IR.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Brittain Brown",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Coby Bryant",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Knee surgery. Ben Johnson called the update really encouraging. Still on IR.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Cole Kmet",
+          "position": "TE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Knee, out for the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dallis Flowers",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still on IR per current injury listings.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dayo Odeyingbo",
+          "position": "DE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Quadriceps, on IR since October. Trackers project a Dec 6 return but no activation was fou",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Kentavius Street",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Knee, placed on IR Nov 4. Listed as out for the season. Not on last week's carried list.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Nephi Sewell",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: On IR per current injury listings. Not on last week's carried list.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ray-Ray McCloud III",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ruben Hyppolite II",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tony Fields II",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still on IR per current injury listings.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Zavier Scott",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Wrist, placed on IR Nov 5. Listed return date Dec 13.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "CIN": {
+      "injuries": [
+        {
+          "player": "Cashius Howell",
+          "position": "DE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Placed on IR Nov 3. Still out (no return designation found).",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Erick All Jr.",
+          "position": "TE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL, out for the rest of the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ja'Sir Taylor",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: On IR; ESPN injury page lists est. r",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jalen Davis",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: 21-day practice window opened Nov 12 and expires about Dec 3. No activation found, so stil",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Oren Burks",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Groin. Placed on Reserve/Injured Nov 21 (new since Nov 18). Cor",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tanner Hudson",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried on IR last week; no news fou",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "CLE": {
+      "injuries": [
+        {
+          "player": "Kalia Davis",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Raheim Sanders",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Designated for return from IR on Tue Nov 24 (21-day practice wi",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Teven Jenkins",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Back. Placed on IR Oct 24. CBS lists expected return Week 12 (e",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jeremiah Owusu-Koramoah",
+          "position": "LB",
+          "status": "PUP",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Neck. On Reserve/PUP (last listing found dated Oct 2). No newer",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Joe Royer",
+          "position": "TE",
+          "status": "NFI",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "GB": {
+      "injuries": [
+        {
+          "player": "Chris Brooks",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Collin Oliver",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Edgerrin Cooper",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Achilles; listed on IR as of Dec 1 and as out for the season by the IR tracker",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Javon Hargrave",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Achilles; listed as out for the season by the IR tracker",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jayden Reed",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Neck; reported out for the season",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jonathan Ford",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Designated for return from IR on Dec 2 2026 (21-day window opened, fifth of eight return d",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Luke Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: Neck (offseason); still on PUP per latest snippets, return timing unclear (snippets undate",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "NO": {
+      "injuries": [
+        {
+          "player": "Barry Wesley",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Bryan Bresee",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Christen Miller",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dalys Beanum",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "David Long Jr.",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dillon Radunz",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylan Ford",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mike Heldman",
+          "position": "EDGE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mason Tipton",
+          "position": "WR",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "SF": {
+      "injuries": [
+        {
+          "player": "Alfred Collins",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "CJ West",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Christian Kirk",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Colton McKivitz",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Fractured and dislocated left ankle in Week 11 vs Vikings (Mexico City); out for the seaso",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "De'Zhaun Stribling",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Gracen Halton",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Nate Hobbs",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ricky Pearsall",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Right knee PCL, season-ending surgery; on season-ending IR since Aug 1, target is 2027",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "NYG": {
+      "injuries": [
+        {
+          "player": "Braxton Berrios",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Brian Burns",
+          "position": "OLB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL in Week 3; season over",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Calvin Austin III",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Greg Newsome II",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: High-ankle sprain surgery (4-6 weeks); expected return around Week 16 (ESPN estimate Dec 2",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Gunner Olszewski",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jarrick Bernard-Converse",
+          "position": "DB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Korie Black",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Groin, on IR since the summer; 21-day practice window opened Dec 2 2026, not yet activated",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Roy Robertson-Harris",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tremaine Edmunds",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Chest injury; reported lost for the rest of the year",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Hamstring; designated for return Dec 2 2026 (21-day window opened), took part in RB drills",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "LAC": {
+      "injuries": [
+        {
+          "player": "Branson Taylor",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Derwin James Jr.",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Hamstring; Harbaugh said Nov 30 he will NOT be designated to return this week; earliest re",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Rashawn Slater",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: High-ankle sprain with tightrope surgery in October, placed on IR; UNVERIFIED: no update d",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Trevor Penning",
+          "position": "OL",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Trey Pipkins III",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyler Biadasz",
+          "position": "C",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Isaiah World",
+          "position": "OT",
+          "status": "NFI",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "TB": {
+      "injuries": [
+        {
+          "player": "Jalen McMillan",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Sprained PCL (knee) from Week 3 plus a calf issue; designated for return the week of Nov 2",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "WAS": {
+      "injuries": [
+        {
+          "player": "Daron Payne",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dyami Brown",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still listed among injured Commanders receivers in Dec 1-2 coverage (The Athletic via Yaho",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Javon Kinlaw",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylin Lane",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still listed among injured Commanders receivers in Dec 1-2 coverage (The Athletic via Yaho",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jer'Zhan Newton",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Designated to return to practice (21-day window) at the time McLaurin went on IR; activati",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jeremy McNichols",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Laremy Tunsil",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Still listed on IR as of the Dec 1 DraftKings report; no return timeline found",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Leo Chenal",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Terry McLaurin",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn left patellar tendon (suffered vs 49ers on a Monday night); out for the rest of the 2",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "TEN": {
+      "injuries": [
+        {
+          "player": "Fernando Carmona",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jackson Slater",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "James Williams Sr.",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaren Kanak",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylen Harrell",
+          "position": "EDGE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Milo Eifler",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Nazeeh Johnson",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Peter Skoronski",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Hamstring; still on IR, eligible to return Week 14 (ESPN estimate Dec 13)",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tanoh Kpassagnon",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tommy Townsend",
+          "position": "P",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED: carried as absent in Week 12; no activation or update found dated Nov 25 2026 ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyjae Spears",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Knee; on IR, eligible to return Week 15",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Wan'Dale Robinson",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Ankle; Robert Saleh said in November he is out for the season",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "PHI": {
+      "injuries": [
+        {
+          "player": "Andre' Sam",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Johnny Wilson",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Lane Johnson",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no 2026-dated report found either way.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Core-muscle surgery in October. Designated for return and back at practice Wed Dec 2 (21-d",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tucker Large",
+          "position": "DB",
+          "status": "NFI",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "ARI": {
+      "injuries": [
+        {
+          "player": "Chase Bisontis",
+          "position": "G",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jalen Brooks",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "James Conner",
+          "position": "RB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Foot; ESPN injury page (Nov 30) estimates return Dec 20.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jeremiyah Love",
+          "position": "RB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Ankle, on IR since Week 8. Returned to practice Wed Dec 2 but LaFleur confirmed he will NO",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Kendrick Bourne",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Michael Wilson",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Neck (fractured vertebra); listed as season-ending.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Paris Johnson Jr.",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Biceps; listed as season-ending.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Will Johnson",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Zachary Carter",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tip Reiman",
+          "position": "TE",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "MIA": {
+      "injuries": [
+        {
+          "player": "Cole Turner",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Confirmed still on IR in Yahoo roundup citing ESPN.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "De'Von Achane",
+          "position": "RB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL, out for season; confirmed still on IR in Dec 1-2 Yahoo roundup.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jordan Phillips",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Confirmed still on IR in Yahoo roundup citing ESPN.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Malik Washington",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn ACL suffered Nov 29 vs Jets; placed on IR this week, needs surgery, out for season (H",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ronnie Harrison Jr.",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Headline says he was placed (back) on IR this week with Malik Washington; conflicting unda",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Trey Moore",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Zach Sieler",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Confirmed still on IR in Dec 1-2 Yahoo roundup (injury not specified in snippet).",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Zeek Biggers",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Darrell Baker Jr.",
+          "position": "CB",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "DEN": {
+      "injuries": [
+        {
+          "player": "Caleb Lohner",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Foot; still listed on IR in Dec 1 roundup.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Drew Sanders",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Eyioma Uwazurike",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Frank Crum",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jonah Elliss",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Ankle; eligible to return since Week 12, readiness unclear, not activated as of latest rep",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Levelle Bailey",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Matt Henningsen",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Michael Deiter",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "RJ Harvey",
+          "position": "RB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Knee; missed last four games on short-term IR. Eligible and expected to be activated for W",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyler Badie",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Nick Gargiulo",
+          "position": "G",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "CAR": {
+      "injuries": [
+        {
+          "player": "Brady Christensen",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Cam Jackson",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaycee Horn",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Quad tear; still on IR, 'progressing well' per Joe Person (The Athletic) in Dec 1 roundup.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Kemoko Turay",
+          "position": "EDGE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mike Jackson",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Nic Scourton",
+          "position": "EDGE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Taylor Moton",
+          "position": "OT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Fibula fracture; expected to miss the rest of the season.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Xavier Legette",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Knee; placed on IR and will miss at least four games (placement date not confirmed; was no",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ikem Ekwonu",
+          "position": "OT",
+          "status": "PUP",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "MIN": {
+      "injuries": [
+        {
+          "player": "Demond Claiborne",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Donovan Jackson",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Torn meniscus (Week 4 vs Miami); confirmed on IR in the Week 12 team preview, reported out",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jamal Adams",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Josh Oliver",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Biceps/triceps (sources differ); confirmed on IR in the Week 12 team preview, reported out",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "BUF": {
+      "injuries": [
+        {
+          "player": "Joshua Palmer",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Hamstring; still on IR per Dec 2 roster report but eligible to return this week (ESPN est.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "NE": {
+      "injuries": [
+        {
+          "player": "Bryce Baringer",
+          "position": "P",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Eric Butler",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Henry Anderson",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Isaiah Iton",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Khalil Jacobs",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Kristian Wilkerson",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mike Onwenu",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Ankle; still on IR. CBS tracker shows expected return Week 13 but no practice-window or ac",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Quintayvious Hutchins",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Reggie Gilliam",
+          "position": "FB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Romeo Doubs",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Shoulder; designated to return Nov 25 (21-day window open), limited in practice Wed Dec 2.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "TreVeyon Henderson",
+          "position": "RB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: On IR; Vrabel (Dec 2) said he is doing well and 'doing everything but practicing', eligibl",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Harold Landry III",
+          "position": "LB",
+          "status": "PUP",
+          "starter": true,
+          "injury": "carried over from Week 13: Undisclosed; still on reserve/PUP. CBS tracker shows expected return Week 13 but no practi",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Brenden Schooler",
+          "position": "S",
+          "status": "NFI",
+          "starter": false,
+          "injury": "carried over from Week 13: UNVERIFIED carryover from Week 12 list; no news found.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "HOU": {
+      "injuries": [
+        {
+          "player": "Azeez Al-Shaair",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Groin surgery. Still on IR; reported out for the rest of the regular season with the earli",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "British Brooks",
+          "position": "FB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "E.J. Speed",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: Carried f",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Henry To'oTo'o",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Placed on IR Sept 15 2026. No return",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "James Neal III",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Rookie offensive lineman placed on injured reserve Dec 1 (injury not specified in snippets",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jayden Higgins",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Season-ending injury per Yahoo roste",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylin Noel",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: On IR per ESPN transaction log (date ambiguous). No return desi",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "K.C. Ossai",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "M.J. Stewart",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "PIT": {
+      "injuries": [
+        {
+          "player": "Daequan Hardy",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "DeShon Elliott",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Knee and hamstring setback requiring another surgery; going back on injured reserve (repor",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Derrick Harmon",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Recurring foot injury; placed back on injured reserve this week (reports Dec 1-2), possibl",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Gennings Dunker",
+          "position": "G",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still on injured reserve but inside his 21-day practice window; could be activated, no act",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jack Driscoll",
+          "position": "OT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Logan Lee",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mason McCormick",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Placed on Reserve/Injured Nov 18 after being hurt in the Week 1",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Sebastian Joseph-Day",
+          "position": "DT",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Donte Kent",
+          "position": "CB",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "DAL": {
+      "injuries": [
+        {
+          "player": "DaRon Bland",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Ankle; remains on injured reserve, no return-to-practice news found dated Nov 25 or later",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jalen Thompson",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Hamstring; still on IR as of Tue Nov 24 but has practiced in fu",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Kelvin Gilliam Jr.",
+          "position": "DL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Malachi Lawrence",
+          "position": "LB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: Ankle; four games on IR. 21-day practice window opened Mon Nov 30 and the team is hopeful ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Malik Davis",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Matt Hennessy",
+          "position": "C",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: On IR - ESPN lists est. return Feb 1",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "P.J. Locke",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: carried over from Week 10: carried o",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Princeton Fant",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 list - no activ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyler Goodson",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Knee - placed on IR Nov 14, 2026 (CB",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "SEA": {
+      "injuries": [
+        {
+          "player": "Bud Clark",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Ankle, on IR since August. No designation to return found (stil",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Elijah Arroyo",
+          "position": "TE",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Shoulder. Reported season-ending per Adam Schefter via DraftKin",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: Still listed on injured reserve in SI Week 13 preview",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Irvin Charles",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: UNVERIFIED carryover from our Week 11 list: no dated update fou",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jake Bobo",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Knee, on IR since August. No designation to return found (still",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Julian Neal",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Hamstring. Placed on IR Oct 10. CBS and ESPN estimate return ar",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mason Richman",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: UNVERIFIED carryover from our Week 11 list: no dated update fou",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Robbie Ouzts",
+          "position": "FB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: UNVERIFIED carryover from our Week 11 list: no dated update fou",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "LV": {
+      "injuries": [
+        {
+          "player": "Carter Runyon",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Dont'e Thornton Jr.",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Keyron Crawford",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Patrick Johnson",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "BAL": {
+      "injuries": [
+        {
+          "player": "Bilhal Kone",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Still on IR. CBS lists expected return Week 12 (eligible) but n",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Durham Smythe",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Still listed on IR/reserve in the DraftKings Nov 24 report.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Ethan Pocic",
+          "position": "C",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: Still on IR (DraftKings Nov 24). CBS lists expected return Week",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jovaughn Gwyn",
+          "position": "G",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tavius Robinson",
+          "position": "OLB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Still listed on IR/reserve in the DraftKings Nov 24 report.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyler Loop",
+          "position": "K",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Right groin. Placed on IR Nov 3 2026",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "IND": {
+      "injuries": [
+        {
+          "player": "Akeem Davis-Gaither",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Knee. Placed on IR Sat Nov 14 2026. ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Alec Pierce",
+          "position": "WR",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: Heel; still on IR and reportedly shut down for the rest of the ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Cam Taylor-Britt",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Carson Towt",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "D.J. Montgomery",
+          "position": "WR",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Jaylon Carlies",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Neck. DNP Mon Nov 16 per first Week ",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Micheal Clemons",
+          "position": "DE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Mo Alie-Cox",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Groin. Placed on IR Sat Nov 14 2026.",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Will Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried as absent in Week 10. No upd",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    },
+    "NYJ": {
+      "injuries": [
+        {
+          "player": "Anez Cooper",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Chip Trayanum",
+          "position": "RB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Francisco Mauigoa",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Max Mitchell",
+          "position": "OL",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "T'Vondre Sweat",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Knee. Still on injured reserve (plac",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tre Brown",
+          "position": "CB",
+          "status": "IR",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        },
+        {
+          "player": "Tyler Baron",
+          "position": "EDGE",
+          "status": "PUP",
+          "starter": false,
+          "injury": "carried over from Week 13: carried over from Week 12: carried over from Week 11: Carried from Week 10 absent list. No",
+          "source": "data/manual/injuries_2026_wk13.json"
+        }
+      ]
+    }
+  }
+}
