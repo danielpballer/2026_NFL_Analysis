@@ -1,0 +1,385 @@
+{
+  "collected_on": "2026-12-09",
+  "search_calls_used": 40,
+  "unverified": [
+    "TIMING: research ran late Tue Dec 8 ET (03:48 UTC Dec 9). The Wed Dec 9 final game-status report for MIN at NE had NOT been published yet. All MIN and NE statuses below are PROJECTED from the Monday (estimated) and Tuesday practice reports, not official Out/Doubtful/Questionable designations. Re-check Wednesday evening.",
+    "No Wednesday Dec 9 practice reports existed yet for the Sunday games (TB, BAL, NO, CAR, ATL, CLE). Questionable tags for those six teams come from SI betting previews, CBS Sports team injury pages and the DraftKings Dec 8 tracker, not from official reports.",
+    "Lamar Jackson: no report found of a return designation, practice window or activation as of Dec 8. This is absence of evidence, not a confirmed team statement for Dec 9. SI says he is not ready and Brissett starts.",
+    "Backup QBs could not be confirmed for MIN, NE, TB, BAL, NO, CAR and CLE (search snippets did not name them).",
+    "Carryover IR/PUP/NFI players with no news found either way (entries marked UNVERIFIED CARRYOVER in the injuries arrays): MIN Demond Claiborne, Jamal Adams. NE Bryce Baringer, Eric Butler, Henry Anderson, Isaiah Iton, Khalil Jacobs, Kristian Wilkerson, Quintayvious Hutchins, Brenden Schooler. BAL Bilhal Kone, Durham Smythe, Ethan Pocic, Jovaughn Gwyn, Tavius Robinson. NO Barry Wesley, Bryan Bresee, Dalys Beanum, David Long Jr., Dillon Radunz, Jaylan Ford, Mike Heldman, Mason Tipton. CAR Brady Christensen, Cam Jackson, Kemoko Turay, Mike Jackson, Nic Scourton. ATL A.J. Terrell, Cameron Williams, Da'Shawn Hand, Delarrin Turner-Yell, J.D. Bertrand, Jalon Walker, Malik Verdon, Michael Jerrell, Samson Ebukam, Trey Sermon, DeAngelo Malone, Storm Norton, Anterio Thompson. CLE Kalia Davis, Raheim Sanders, Joe Royer.",
+    "TB: Jalen McMillan activation (reported as Dec 5) rests on a single search summary and ESPN still showed him as IR-designated-to-return. Antoine Winfield Jr. status conflicts across trackers (Questionable / TBD / Out). TB record of 4-8 comes from one snippet. Kenny Gainwell and Benjamin Morrison IR placement dates not found.",
+    "BAL: Week 12 final score at Houston not found (overtime loss). Whether Riley Patterson or Jake Moody is the current fill-in kicker is not fully clear (most recent snippet says Patterson). Number of Brissett starts unclear.",
+    "CAR: whether Jaycee Horn's 21-day practice window was actually opened (decision was due after Mon/Tue workouts). Isaiah Simmons IR placement date not found. Week 14 status of OTs Rasheed Walker and Monroe Freeling not yet reported.",
+    "ATL: Divine Deablo status conflicts (CBS lists IR hamstring with Week 17 return, ESPN older listing questionable forearm). Whether Daniel Jones will be elevated from the practice squad as QB2 is undecided. Penix timeline and any IR move not announced.",
+    "CLE: Denzel Ward was reported hurt late in Week 13 but no diagnosis or Week 14 status was found. Deshaun Watson IR date and earlier-season role not verified.",
+    "NO: Erik McCoy (biceps) and Asim Richards (knee) were injured in November but no Dec 2+ status was found. Specific injuries for the four Saints listed Questionable by SI were not given.",
+    "Starter true/false flags for lesser-known and carryover players are best-effort and were not individually verified."
+  ],
+  "teams": {
+    "MIN": {
+      "week13_result": "W 30-17 vs CAR (Sun Dec 6). Led 20-0 at halftime. Kirk Cousins 22/32 for 336 yds, 2 TD, 1 INT (another outlet says 382 yds). Justin Jefferson 13 catches for about 220 yds and a TD. Third win in four games with Cousins at QB. OLB Andrew Van Ginkel injured his shoulder in the second half (season-ending).",
+      "qb": {
+        "starter": "Kirk Cousins",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Cousins started Week 13 and has started at least the last four games (3-1). He is not on the Week 14 injury report. Backup QB not named in any snippet."
+      },
+      "injuries": [
+        {"player": "Andrew Van Ginkel", "position": "OLB", "status": "IR", "injury": "Shoulder, hurt in second half of Week 13 vs CAR. Placed on IR Dec 8, surgery planned, Kevin O'Connell said season is over.", "starter": true, "source": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season"},
+        {"player": "Isaiah Rodgers", "position": "CB", "status": "Doubtful", "injury": "Thigh. DNP Mon (estimated) and Tue Dec 8. Has missed three straight games and outlets call him unlikely for Thursday. PROJECTED status, official designation due Wed Dec 9.", "starter": true, "source": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-tuesday-injury-report-questions-still-remain-blake-cashman-isaiah-rodgers-andrew-van-ginkel-jordan-addison-christian-darrisaw/"},
+        {"player": "Myles Price", "position": "WR", "status": "Doubtful", "injury": "Groin. DNP Mon (estimated) and Tue Dec 8, described as unlikely to play. PROJECTED status, official designation due Wed Dec 9.", "starter": false, "source": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"},
+        {"player": "Blake Cashman", "position": "LB", "status": "Questionable", "injury": "Back. Limited Mon (estimated) and Tue Dec 8. Missed Week 13. Daily Norseman expects him to return Thursday. PROJECTED status.", "starter": true, "source": "https://www.dailynorseman.com/minnesota-vikings-injuries/102639/vikings-patriots-first-injury-report"},
+        {"player": "Kyle Van Noy", "position": "OLB", "status": "Questionable", "injury": "Not injury related, away for personal reasons, did not participate Tue Dec 8. Matters more with Van Ginkel out. PROJECTED status.", "starter": false, "source": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
+        {"player": "Christian Darrisaw", "position": "OT", "status": "Probable", "injury": "Shoulder. Limited Mon (estimated), upgraded to full Tue Dec 8.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/tuesday-injury-report-vikings-week-020220507.html"},
+        {"player": "Jordan Addison", "position": "WR", "status": "Probable", "injury": "Thumb. Limited Mon (estimated), upgraded to full Tue Dec 8.", "starter": true, "source": "https://clutchpoints.com/nfl/minnesota-vikings/vikings-news-jordan-addison-injury-upgrade-patriots-game"},
+        {"player": "Joe Huber", "position": "G", "status": "Probable", "injury": "Knee. Limited Mon (estimated), full Tue Dec 8. Role unverified.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/tuesday-injury-report-vikings-week-020220507.html"},
+        {"player": "Chuck Demmings", "position": "CB", "status": "Probable", "injury": "Shoulder. Limited Mon (estimated), full Tue Dec 8.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/tuesday-injury-report-vikings-week-020220507.html"},
+        {"player": "Donovan Jackson", "position": "G", "status": "IR", "injury": "Carryover. On IR since Oct 6 per ESPN transactions. No return designation or activation found as of Dec 8. Still out.", "starter": true, "source": "https://www.espn.com/nfl/team/transactions/_/name/min/minnesota-vikings"},
+        {"player": "Josh Oliver", "position": "TE", "status": "IR", "injury": "Carryover. Torn biceps, on IR since Sep 29 per ESPN transactions. No return designation found as of Dec 8. Still out.", "starter": true, "source": "https://www.espn.com/nfl/team/transactions/_/name/min/minnesota-vikings"},
+        {"player": "Demond Claiborne", "position": "RB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Jamal Adams", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""}
+      ],
+      "context_notes": [
+        "Short week on the road: Sunday home game then Thursday night at Gillette Stadium. Vikings held only walkthroughs Mon and Tue, so participation levels were estimates.",
+        "Van Ginkel is lost for the season and Van Noy was away for personal reasons, so edge depth is thin behind the starters.",
+        "Offense is hot: 30 points and a 20-0 halftime lead vs Carolina, Jefferson around 220 yards. Third win in four with Cousins.",
+        "Faces a Patriots team starting backup QB Tommy DeVito (Drake Maye fibula fracture) that just upset Buffalo."
+      ],
+      "sources": [
+        "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
+        "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
+        "https://www.dailynorseman.com/minnesota-vikings-injuries/102639/vikings-patriots-first-injury-report",
+        "https://www.dailynorseman.com/minnesota-vikings-injuries/102558/vikings-patriots-first-injury-report",
+        "https://sports.yahoo.com/nfl/articles/tuesday-injury-report-vikings-week-020220507.html",
+        "https://atozsports.com/nfl/minnesota-vikings-news/vikings-tuesday-injury-report-questions-still-remain-blake-cashman-isaiah-rodgers-andrew-van-ginkel-jordan-addison-christian-darrisaw/",
+        "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+        "https://www.kttc.com/2026/12/08/vikings-van-ginkel-placed-injured-reserve-expected-undergo-shoulder-surgery/",
+        "https://www.espn.com/nfl/team/transactions/_/name/min/minnesota-vikings",
+        "https://www.startribune.com/minnesota-vikings-carolina-panthers-score-today-nfl-week-13-live-updates-channel-kirk-cousins-stats/601932070",
+        "https://www.dailynorseman.com/general/102625/vikings-debriefing-daily-norseman-week-13-postgame-roundtable-a-30-17-win-over-the-panthers",
+        "https://clutchpoints.com/nfl/minnesota-vikings/vikings-news-jordan-addison-injury-upgrade-patriots-game",
+        "https://sportscalendar.io/article/144707",
+        "https://lakesarearadio.net/2026/12/08/772596/"
+      ]
+    },
+    "NE": {
+      "week13_result": "W 26-24 vs BUF (Sun Dec 6) as 8.5-point underdogs. Tommy DeVito 19/25 for 265 yds and 2 TD plus 31 rushing yds, including a 16-yard fourth-down scramble that set up Andy Borregales' winning field goal. Patriots now 7-5 and have handed the 10-2 Bills both of their losses. WR Romeo Doubs returned from IR for this game.",
+      "qb": {
+        "starter": "Tommy DeVito",
+        "backup": "unverified (QB Brandon Allen was signed to the practice squad Dec 8, Drake Maye is on the 53 but not practicing)",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Drake Maye fractured his right fibula Nov 15 vs Detroit in Munich, no surgery, kept off IR, has not practiced since (DNP Mon and Tue this week). Timelines conflict: one report says out for the rest of the regular season, another says possible late-season return. Thursday is DeVito's third start (Chargers, Bills, Vikings). DeVito was added to the Tuesday report with a chest injury but practiced in full."
+      },
+      "injuries": [
+        {"player": "Drake Maye", "position": "QB", "status": "Out", "injury": "Right fibula fracture (Nov 15 vs DET in Munich). DNP Mon and Tue Dec 8, not on IR. Reported as not playing Thursday. Official designation due Wed Dec 9.", "starter": true, "source": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
+        {"player": "Christian Barmore", "position": "DT", "status": "Questionable", "injury": "Knee. Limited Mon and Tue Dec 8. Mike Vrabel said there is a chance he plays Thursday but was not necessarily optimistic. PROJECTED status.", "starter": true, "source": "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant"},
+        {"player": "Carlton Davis III", "position": "CB", "status": "Questionable", "injury": "Knee. Limited Tue Dec 8. PROJECTED status.", "starter": true, "source": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
+        {"player": "DeMario Douglas", "position": "WR", "status": "Questionable", "injury": "Ankle. Limited Mon and Tue Dec 8. PROJECTED status.", "starter": true, "source": "https://www.patspulpit.com/new-england-patriots-news/146536/patriots-vs-vikings-monday-injury-report-demario-douglas-marcus-jones-nine-limited-participants"},
+        {"player": "Christian Elliss", "position": "LB", "status": "Questionable", "injury": "Limited Tue Dec 8 (injury not given in snippets). Was active in Week 13. PROJECTED status.", "starter": true, "source": "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant"},
+        {"player": "Morgan Moses", "position": "OT", "status": "Questionable", "injury": "Limited Tue Dec 8 (injury not given in snippets). PROJECTED status.", "starter": true, "source": "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant"},
+        {"player": "Charles Woods", "position": "CB", "status": "Questionable", "injury": "Limited Tue Dec 8 (injury not given in snippets). PROJECTED status.", "starter": false, "source": "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant"},
+        {"player": "Reggie Gilliam", "position": "FB", "status": "Questionable", "injury": "NO LONGER ON IR: activated Nov 14 per team transactions. Limited Tue Dec 8 (injury not given). PROJECTED status.", "starter": false, "source": "https://www.patriots.com/news/patriots-activate-fb-reggie-gilliam-and-ol-greg-van-roten-to-the-53-man-roster-from-injured-reserve-announce-additional-roster-moves"},
+        {"player": "Marcus Jones", "position": "CB", "status": "Probable", "injury": "Ankle. Limited Mon, full Tue Dec 8.", "starter": true, "source": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"},
+        {"player": "Tommy DeVito", "position": "QB", "status": "Probable", "injury": "Chest. Added to the report Tue Dec 8 as a full participant. Starting.", "starter": true, "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"},
+        {"player": "Romeo Doubs", "position": "WR", "status": "Probable", "injury": "ACTIVATED from IR on Sat Dec 5 (shoulder, hurt Week 6 vs NYJ) and played Week 13 vs BUF. Not on the Week 14 injury report snippets.", "starter": true, "source": "https://www.bostonglobe.com/2026/12/05/sports/patriots-activate-receiver-romeo-doubs-nfl-football/"},
+        {"player": "A.J. Brown", "position": "WR", "status": "IR", "injury": "Hamstring (hurt Week 10 vs DET). Placed on IR for the second time Nov 28, must miss Chargers, Bills, Vikings and Chiefs, eligible Week 16 vs NYJ. Not on last week's carried list.", "starter": true, "source": "https://www.boston.com/sports/new-england-patriots/2026/11/28/nfl-patriots-injury-reserve-aj-brown/"},
+        {"player": "TreVeyon Henderson", "position": "RB", "status": "IR", "injury": "Carryover. Illness, placed on IR Nov 14, still on IR as of Dec 8. Eligible to return Week 15 at KC. Still out.", "starter": true, "source": "https://www.boston.com/sports/new-england-patriots/2026/12/08/which-patriots-player-will-get-the-last-spot-to-return-from-injured-reserve-this-regular-season/"},
+        {"player": "Mike Onwenu", "position": "G", "status": "IR", "injury": "Carryover. Still on IR. CBS (entry dated Dec 2) lists expected return Week 15. No practice window found. Still out.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/ne/new-england-patriots/injuries/"},
+        {"player": "Harold Landry III", "position": "LB", "status": "PUP", "injury": "Carryover. Still on PUP (undisclosed) per CBS, which lists expected return Week 15. No practice window found. Still out.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/ne/new-england-patriots/injuries/"},
+        {"player": "Bryce Baringer", "position": "P", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""},
+        {"player": "Eric Butler", "position": "S", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Henry Anderson", "position": "DE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Isaiah Iton", "position": "DL", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Khalil Jacobs", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Kristian Wilkerson", "position": "WR", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Quintayvious Hutchins", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Brenden Schooler", "position": "S", "status": "NFI", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on NFI.", "starter": false, "source": ""}
+      ],
+      "context_notes": [
+        "Patriots have used 7 of their 8 IR-return designations, so only one more player can come off IR in the regular season. A.J. Brown and TreVeyon Henderson are the leading candidates, neither can play this week.",
+        "Roster moves: Dec 5 activated WR Romeo Doubs and released G Greg Van Roten. Dec 8 signed QB Brandon Allen, OL Greg Van Roten and LB Arron Mosby to the practice squad. G Alijah Vera-Tucker was activated from IR on Nov 28.",
+        "Momentum: upset 10-2 Buffalo as 8.5-point underdogs with DeVito, who went 19/25 for 265 yards but is making only his third start, on a short week.",
+        "Home game on four days rest for both teams. Head coach Mike Vrabel. The Monday report listed nine limited players and was an estimate."
+      ],
+      "sources": [
+        "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+        "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant",
+        "https://www.patspulpit.com/new-england-patriots-news/146536/patriots-vs-vikings-monday-injury-report-demario-douglas-marcus-jones-nine-limited-participants",
+        "https://www.si.com/nfl/patriots/onsi/patriots-week-14-injury-report-getting-healthier-ahead-of-vikings-matchup",
+        "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant",
+        "https://heavy.com/sports/nfl/new-england-patriots/patriots-tommy-devito-injury-update-vikings",
+        "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
+        "https://www.patspulpit.com/new-england-patriots-news/146219/nfl-week-13-instant-analysis-patriots-bills",
+        "https://www.nacionale.com/en/articles/why-is-tommy-devito-starting-patriots-drake-maye-fractured-fibula-return-date",
+        "https://www.bostonglobe.com/2026/12/05/sports/patriots-activate-receiver-romeo-doubs-nfl-football/",
+        "https://www.patriots.com/news/roster-analysis-patriots-activate-wr-romeo-doubs-from-injured-reserve-for-sunday-s-game-vs-the-bills",
+        "https://www.boston.com/sports/new-england-patriots/2026/12/08/which-patriots-player-will-get-the-last-spot-to-return-from-injured-reserve-this-regular-season/",
+        "https://www.cbssports.com/nfl/teams/ne/new-england-patriots/injuries/",
+        "https://www.espn.com/nfl/team/transactions/_/name/ne/new-england-patriots",
+        "https://www.patriots.com/news/patriots-activate-fb-reggie-gilliam-and-ol-greg-van-roten-to-the-53-man-roster-from-injured-reserve-announce-additional-roster-moves",
+        "https://www.boston.com/sports/new-england-patriots/2026/11/28/nfl-patriots-injury-reserve-aj-brown/",
+        "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback"
+      ]
+    },
+    "TB": {
+      "week13_result": "W 20-12 vs LAC (Sun Dec 6), described as an ugly win. Baker Mayfield threw for 234 yds and a TD and scored the decisive touchdown on fourth down. S Antoine Winfield Jr. and CB Josh Hayes were ruled out beforehand. One snippet puts TB at 4-8 (unverified).",
+      "qb": {
+        "starter": "Baker Mayfield",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Mayfield missed practice time in mid-November with a foot (plantar fascia) and right thumb problem, was off the injury report by Nov 28 (Week 12) and played all of Week 13. Todd Bowles said the passing game finally looked normal. No Week 14 practice report existed yet at time of research."
+      },
+      "injuries": [
+        {"player": "Antoine Winfield Jr.", "position": "S", "status": "Questionable", "injury": "Ankle, hurt Week 9 vs CHI and out since. Inactive Week 13 after DNP Thu and Fri. SI preview lists Questionable, DraftKings Dec 8 lists TBD, one tracker lists Out. CONFLICTING, no official Week 14 report yet.", "starter": true, "source": "https://www.si.com/betting/buccaneers-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99je1z8xm"},
+        {"player": "Kenny Gainwell", "position": "RB", "status": "IR", "injury": "Shoulder. On IR, team said he misses at least four games, earliest return Week 17 per DraftKings Dec 8 tracker. Not on last week's carried list.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Benjamin Morrison", "position": "CB", "status": "IR", "injury": "Hamstring. Listed on IR by DraftKings Dec 8 tracker and SI preview. Placement date not found. Not on last week's carried list.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Josh Hayes", "position": "CB", "status": "Questionable", "injury": "Ruled out for Week 13 by Todd Bowles (earlier knee injury, had been activated from IR). Week 14 status not yet reported. UNVERIFIED projection.", "starter": false, "source": "https://www.yardbarker.com/nfl/articles/two_bucs_out_and_one_questionable_for_week_13/s1_17102_44665247"},
+        {"player": "Jalen McMillan", "position": "WR", "status": "Questionable", "injury": "Carryover (knee/calf). Search summary of the team site says he was ACTIVATED from IR on Dec 5, while ESPN still showed IR-designated-to-return with a full walkthrough practice. Treat as likely returned but UNVERIFIED.", "starter": false, "source": "https://www.espn.co.uk/nfl/team/injuries/_/name/tb/san-francisco-49ers"}
+      ],
+      "context_notes": [
+        "Road trip to Baltimore against a Ravens team coming off its bye (14 days rest) but on a seven-game losing streak with Jacoby Brissett at QB. One preview lists the Bucs as road underdogs.",
+        "Defense held the Chargers to 12 points without Winfield. Offense was called ugly despite Mayfield's efficient day.",
+        "Backfield depth is reduced with Kenny Gainwell on IR (shoulder) until at least Week 17."
+      ],
+      "sources": [
+        "https://www.buccaneers.com/news/chargers-bucs-week-13-recap-postgame-report-2026",
+        "https://athlonsports.com/nfl/bucs-what-we-learned-week-13-chargers-baker-mayfield",
+        "https://sports.yahoo.com/nfl/articles/week-13-game-recap-ugly-212742824.html",
+        "https://www.si.com/betting/buccaneers-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99je1z8xm",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.yardbarker.com/nfl/articles/bucs_lose_running_back_to_ir/s1_17102_44655736",
+        "https://www.yardbarker.com/nfl/articles/two_bucs_out_and_one_questionable_for_week_13/s1_17102_44665247",
+        "https://buccaneers.com/news/bucs-activate-josh-hayes-from-injured-reserve",
+        "https://www.espn.co.uk/nfl/team/injuries/_/name/tb/san-francisco-49ers",
+        "https://sports.yahoo.com/nfl/articles/baker-mayfield-not-injury-report-193152896.html",
+        "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+      ]
+    },
+    "BAL": {
+      "week13_result": "BYE in Week 13. Last game was Week 12 (Nov 29), an overtime loss at HOU (final score not found) in which a potential game-winning field goal by fill-in kicker Riley Patterson was blocked. G Olaivavega Ioane, DT Nnamdi Madubuike and S Jaylinn Hawkins were out. Ravens are 4-8 and have lost seven straight.",
+      "qb": {
+        "starter": "Jacoby Brissett",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Lamar Jackson (broken and dislocated right thumb vs BUF, surgery) went on IR Nov 5 and is eligible to return this week, but no return designation, practice window or activation was found as of Dec 8. SI reports he is not ready. ESPN put recovery at six to nine weeks and CBS said he remains in the early stages of rehab. The team believes there is a chance for Week 16 vs CLE. Brissett was acquired from Arizona in November and his starts have been one-score losses."
+      },
+      "injuries": [
+        {"player": "Lamar Jackson", "position": "QB", "status": "IR", "injury": "Right thumb fracture/dislocation with surgery. On IR since Nov 5, eligible Week 14 but NOT designated to return as of Dec 8 per available reports. Earliest realistic target reported is Week 16.", "starter": true, "source": "https://enforcethesport.com/blog/can-the-2026-ravens-end-their-seven-game-skid-in-week-14-against-the-bucs"},
+        {"player": "Tyler Loop", "position": "K", "status": "IR", "injury": "Carryover. Right groin, on IR since Nov 3, eligible to return this week. Jesse Minter on Dec 7: a decision has not quite been made but he is getting closer, health first. Still on IR as of Dec 8.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/jesse-minter-provides-injury-three-234129033.html"},
+        {"player": "Nnamdi Madubuike", "position": "DT", "status": "Questionable", "injury": "Hamstring. Missed Week 12. Minter on Dec 7 said a return to practice is a possibility this week and he will wait on Wed-Fri practices. Listed Questionable by SI preview.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/ravens-hc-offers-injury-updates-012607953.html"},
+        {"player": "Olaivavega Ioane", "position": "G", "status": "Questionable", "injury": "Hand. Rookie right guard missed Week 12. Minter called a return vs Tampa Bay a real possibility. Listed Questionable by SI preview.", "starter": true, "source": "https://clutchpoints.com/nfl/baltimore-ravens/ravens-news-jesse-minter-hints-vega-ioanes-injury-return-buccaneers-clash"},
+        {"player": "Jaylinn Hawkins", "position": "S", "status": "Questionable", "injury": "Left knee. Missed Week 12 and had not logged a full practice before the bye. Listed Questionable by SI preview. Role unverified.", "starter": false, "source": "https://www.si.com/betting/buccaneers-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99je1z8xm"},
+        {"player": "Bilhal Kone", "position": "CB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Durham Smythe", "position": "TE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Ethan Pocic", "position": "C", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR. Role unverified.", "starter": false, "source": ""},
+        {"player": "Jovaughn Gwyn", "position": "G", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Tavius Robinson", "position": "OLB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""}
+      ],
+      "context_notes": [
+        "Coming off the bye with 14 days rest, which should help Madubuike, Ioane and Hawkins get back, but all three still needed to prove it in practice Wed-Fri.",
+        "Head coach is Jesse Minter (first season), not John Harbaugh. Ravens are 4-8 on a seven-game losing streak and are minus-7 in turnover differential (28th).",
+        "Kicker is unsettled: Tyler Loop is eligible to come off IR, Jake Moody and then Riley Patterson filled in, and Patterson had a potential game-winner blocked in Week 12.",
+        "Despite the skid one preview has Baltimore favored at home over Tampa Bay."
+      ],
+      "sources": [
+        "https://www.baltimoreravens.com/news/lamar-jackson-thumb-injured-ravens-bills-2026",
+        "https://www.espn.com/nfl/story/_/id/50407561/sources-lamar-jackson-told-ravens-plans-return-26",
+        "https://www.cbssports.com/fantasy/football/news/ravens-lamar-jackson-remains-in-early-stages-of-injury-rehab/",
+        "https://enforcethesport.com/blog/can-the-2026-ravens-end-their-seven-game-skid-in-week-14-against-the-bucs",
+        "https://www.sharpfootballanalysis.com/analysis/nfl-injury-report-ir-tracker/",
+        "https://sports.yahoo.com/nfl/articles/jesse-minter-provides-injury-three-234129033.html",
+        "https://sports.yahoo.com/nfl/articles/ravens-hc-offers-injury-updates-012607953.html",
+        "https://clutchpoints.com/nfl/baltimore-ravens/ravens-news-jesse-minter-hints-vega-ioanes-injury-return-buccaneers-clash",
+        "https://www.rotoballer.com/player-news/tyler-loop-groin-a-possibility-to-return-this-week/2015337",
+        "https://wisevoter.com/world/us/md/baltimore/2026/12/08/ravens-minter-injury-updates-loop-madubuike",
+        "https://www.fantasypros.com/nfl/news/625154/nnamdi-madubuike-hamstring-could-return-week-14.php",
+        "https://sports.yahoo.com/nfl/articles/ravens-final-injury-report-week-230353944.html",
+        "https://www.si.com/betting/buccaneers-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99je1z8xm",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.wmar2news.com/ravens/ravens-prepare-jacoby-brissett-to-become-fourth-starting-quarterback-in-4-games",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-03/tyler-loop-groin-lands-on-injured-reserve"
+      ]
+    },
+    "NO": {
+      "week13_result": "L 20-33 vs GB (Sun Dec 6, Superdome). Fourth straight loss, now 3-9. Spencer Rattler 12/24 for 114 yds, 2 TD, 1 INT and was sacked four times (two by Micah Parsons). RT Taliese Fuaga (knee) returned after a three-game absence and TE Juwan Johnson (hamstring, wrist) played.",
+      "qb": {
+        "starter": "Spencer Rattler",
+        "backup": "unverified (Tyler Shough is injured, third QB not identified)",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Tyler Shough sprained the AC joint in his right (throwing) shoulder in the Week 12 loss to CIN, was DNP all of Week 13 and ruled out. Kellen Moore said Dec 2 that Shough will not go on IR and may return. Timeline is a few weeks at least (NFL Network) to roughly six weeks (other reports). SI's Week 14 preview lists him Doubtful and FantasyPros says he misses this week too. Rattler is 1-14 as an NFL starter per one report."
+      },
+      "injuries": [
+        {"player": "Tyler Shough", "position": "QB", "status": "Doubtful", "injury": "Right shoulder AC joint sprain (Week 12 vs CIN). Not placed on IR. Out Week 13, listed Doubtful by SI Week 14 preview, expected to miss this week. No official Week 14 report yet.", "starter": true, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Barion Brown", "position": "WR", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified). No official Week 14 report yet.", "starter": false, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "CJ Donaldson", "position": "RB", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified). No official Week 14 report yet.", "starter": false, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Quincy Riley", "position": "CB", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified). Role unverified.", "starter": false, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Martin Emerson Jr.", "position": "CB", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified). Role unverified.", "starter": false, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Christen Miller", "position": "DT", "status": "IR", "injury": "Carryover. Still listed on IR by SI Week 14 preview. Still out.", "starter": false, "source": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Bryan Bresee", "position": "DT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""},
+        {"player": "Barry Wesley", "position": "OT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Dalys Beanum", "position": "CB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "David Long Jr.", "position": "CB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Dillon Radunz", "position": "OL", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Jaylan Ford", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Mike Heldman", "position": "EDGE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Mason Tipton", "position": "WR", "status": "PUP", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on PUP.", "starter": false, "source": ""}
+      ],
+      "context_notes": [
+        "Saints are 3-9 on a four-game losing streak. A fan-funded billboard called for Kellen Moore's job on game day, and owner Gayle Benson has reportedly said there will be no in-season changes.",
+        "Division rematch: the teams also met in Week 10. Carolina is favored by 5.5.",
+        "Pass protection is a concern: Rattler was sacked four times by Green Bay even with Taliese Fuaga back at right tackle.",
+        "Saints did not use IR on Shough, so they are carrying an unavailable QB on the 53."
+      ],
+      "sources": [
+        "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
+        "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/report-tyler-shough-not-going-on-ir",
+        "https://sports.yahoo.com/nfl/articles/kellen-moore-says-tyler-shough-221421583.html",
+        "https://athlonsports.com/nfl/saints-reasons-couldnt-upset-packers-week-13",
+        "https://espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+        "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://sports.yahoo.com/nfl/articles/final-injury-report-saints-looking-203957944.html",
+        "https://sports.yahoo.com/fantasy/articles/nfl-week-14-injury-report-205413186.html"
+      ]
+    },
+    "CAR": {
+      "week13_result": "L 17-30 at MIN (Sun Dec 6). Trailed 20-0 at halftime and allowed Justin Jefferson about 220 receiving yards with CB Jaycee Horn still on IR. Panthers still lead the NFC South by two games with five to play.",
+      "qb": {
+        "starter": "Bryce Young",
+        "backup": "unverified (Andy Dalton is now with Atlanta)",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. No injury or benching news on Young. The team site discussed how he handled heavy Vikings pressure."
+      },
+      "injuries": [
+        {"player": "Jaycee Horn", "position": "CB", "status": "IR", "injury": "Carryover. Torn quadriceps, still on IR. Dave Canales said Dec 7 he is optimistic the 21-day practice window could open this week, pending workouts Mon and Tue. Window opening NOT confirmed. Not activated.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/panthers-cb-jaycee-horn-gets-202942132.html"},
+        {"player": "Xavier Legette", "position": "WR", "status": "IR", "injury": "Carryover. Knee, still on IR. CBS lists expected return Week 17. Still out.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/car/carolina-panthers/injuries/"},
+        {"player": "Taylor Moton", "position": "OT", "status": "IR", "injury": "Carryover. Fibula fracture, still on IR and expected to miss the rest of the season per DraftKings Dec 8 tracker. Still out.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Ikem Ekwonu", "position": "OT", "status": "PUP", "injury": "Carryover. Knee, still on PUP per SI Week 14 preview. CBS lists expected return Week 14 but Canales earlier said he was further away. No activation found. Still out.", "starter": true, "source": "https://si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Isaiah Simmons", "position": "LB", "status": "IR", "injury": "Listed on IR by SI Week 14 preview. Placement date not found. Not on last week's carried list.", "starter": false, "source": "https://si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Rasheed Walker", "position": "OT", "status": "Probable", "injury": "Was limited Fri Dec 4 and questionable for Week 13 but was active vs MIN. Week 14 practice status not yet reported.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/panthers-week-13-injury-report-173456311.html"},
+        {"player": "Monroe Freeling", "position": "OT", "status": "Probable", "injury": "Was limited Fri Dec 4 and questionable for Week 13 but was active vs MIN. Week 14 practice status not yet reported.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/panthers-week-13-inactives-rb-200926440.html"},
+        {"player": "Bobby Okereke", "position": "LB", "status": "Probable", "injury": "Had missed four games, was a full participant Fri Dec 4 before Week 13. Week 14 practice status not yet reported.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/carolina-panthers-final-week-13-175146346.html"},
+        {"player": "Brady Christensen", "position": "OL", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Cam Jackson", "position": "DT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Kemoko Turay", "position": "EDGE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Mike Jackson", "position": "CB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""},
+        {"player": "Nic Scourton", "position": "EDGE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""}
+      ],
+      "context_notes": [
+        "First place in the NFC South by two games with five left, at home against the 3-9 Saints as 5.5-point favorites. Second meeting (also played in Week 10).",
+        "Secondary is the weak spot without Jaycee Horn (and Mike Jackson on the carried IR list): Jefferson went for about 220 yards. Horn's practice window may open this week, which would not guarantee he plays Sunday.",
+        "Offensive tackle depth is stretched with Taylor Moton on IR and Ikem Ekwonu on PUP. Both current starting tackles were questionable a week ago but played.",
+        "DraftKings Dec 8 tracker lists no new active-roster injuries affecting the lineup. Head coach Dave Canales."
+      ],
+      "sources": [
+        "https://bvmsports.com/2026/12/07/vikings-30-panthers-17-3-takeaways-jaycee-horn-update/",
+        "https://www.panthers.com/news/monday-brew-on-bryce-young-handling-the-vikings-pressure-and-an-update-on-jaycee-horn-and-more",
+        "https://sports.yahoo.com/nfl/articles/panthers-cb-jaycee-horn-gets-202942132.html",
+        "https://sports.yahoo.com/general/articles/panthers-open-jaycee-horn-practice-012722280.html",
+        "https://kdhnews.com/sports/nfl/panthers-hopeful-for-cb-jaycee-horns-return-after-allowing-justin-jefferson-to-rack-up-219/article_b6897b81-8ece-538b-88a1-a9253cd34249.html",
+        "https://www.cbssports.com/nfl/teams/car/carolina-panthers/injuries/",
+        "https://si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://sports.yahoo.com/nfl/articles/panthers-week-13-injury-report-173456311.html",
+        "https://sports.yahoo.com/nfl/articles/panthers-week-13-inactives-rb-200926440.html",
+        "https://sports.yahoo.com/nfl/articles/carolina-panthers-final-week-13-175146346.html",
+        "https://playoffblitz.com/nfl-box-score-2026-week-13-panthers-at-vikings.html"
+      ]
+    },
+    "ATL": {
+      "week13_result": "L 12-20 vs DET (Sun Dec 6). Michael Penix Jr. left in the first quarter with a left shoulder injury (he had also sat out Friday practice with a back issue). Andy Dalton went 23/40 for 253 yds, 1 TD and 2 INT in relief, his first action since signing in October. Falcons are 3-9.",
+      "qb": {
+        "starter": "Andy Dalton",
+        "backup": "Jack Strand (undrafted rookie on the 53) or Daniel Jones (practice squad, may be elevated)",
+        "changed_from_week13": true,
+        "notes": "SCHEDULE FILE IS WRONG for Week 14: Michael Penix Jr. was ruled OUT on Mon Dec 7 by head coach Kevin Stefanski with a left (throwing) shoulder injury, timeline unclear pending further medical opinions. Andy Dalton is the expected starter at Cleveland. Daniel Jones was signed to the practice squad last week (after Tua Tagovailoa's release) and Stefanski left the door open to elevating him as the QB2 over Jack Strand, while noting a practice-squad QB gets few reps. Jones is not expected to start."
+      },
+      "injuries": [
+        {"player": "Michael Penix Jr.", "position": "QB", "status": "Out", "injury": "Left (throwing) shoulder, hurt in first quarter of Week 13 vs DET. Ruled out for Week 14 on Mon Dec 7. No IR move announced, return timeline unclear.", "starter": true, "source": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"},
+        {"player": "Jahan Dotson", "position": "WR", "status": "Questionable", "injury": "Missed consecutive practices during Week 13 prep (injury not specified in snippets). Listed Questionable by SI Week 14 preview. No official Week 14 report yet.", "starter": false, "source": "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Billy Bowman Jr.", "position": "CB", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified). Role unverified.", "starter": false, "source": "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Beaux Collins", "position": "WR", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified).", "starter": false, "source": "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Austin Hooper", "position": "TE", "status": "Questionable", "injury": "Listed Questionable by SI Week 14 preview (injury not specified).", "starter": false, "source": "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Divine Deablo", "position": "LB", "status": "IR", "injury": "CONFLICTING and UNVERIFIED: CBS lists him on IR with a hamstring injury and expected return Week 17, while an older ESPN listing shows questionable (forearm). Not on last week's carried list.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/atl/atlanta-falcons/injuries/"},
+        {"player": "Brian Robinson Jr.", "position": "RB", "status": "IR", "injury": "Carryover. Hamstring, still on IR per ESPN listing, which shows an estimated return of Dec 13. No activation found. Still out as of Dec 8.", "starter": false, "source": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns"},
+        {"player": "A.J. Terrell", "position": "CB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""},
+        {"player": "Jalon Walker", "position": "OLB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": true, "source": ""},
+        {"player": "Cameron Williams", "position": "OT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Da'Shawn Hand", "position": "DT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Delarrin Turner-Yell", "position": "S", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "J.D. Bertrand", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Malik Verdon", "position": "LB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Michael Jerrell", "position": "OT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Samson Ebukam", "position": "DE", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Trey Sermon", "position": "RB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "DeAngelo Malone", "position": "LB", "status": "PUP", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on PUP.", "starter": false, "source": ""},
+        {"player": "Storm Norton", "position": "OT", "status": "PUP", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on PUP.", "starter": false, "source": ""},
+        {"player": "Anterio Thompson", "position": "DT", "status": "NFI", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on NFI.", "starter": false, "source": ""}
+      ],
+      "context_notes": [
+        "Quarterback change: Andy Dalton starts for the injured Michael Penix Jr. Dalton threw two interceptions in relief vs Detroit and now faces a Browns defense that just held Cincinnati to 10 points.",
+        "Coaching storyline: Falcons head coach Kevin Stefanski returns to Cleveland, where he was previously head coach. The Browns are now coached by Todd Monken.",
+        "QB room has churned: Tua Tagovailoa was released, Daniel Jones was signed to the practice squad last week, and undrafted rookie Jack Strand is the other QB on the 53.",
+        "Falcons are 3-9 and on the road. Offense scored 12 points in Week 13."
+      ],
+      "sources": [
+        "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-shoulder-is-already-out-for-week-14-at-browns",
+        "https://www.nationalfootballpost.com/2026/12/07/falcons-qb-michael-penix-jr-shoulder-out-for-week-14",
+        "https://www.thefalcoholic.com/atlanta-falcons-injuries/99123/michael-penix-jr-injury-update-shoulder-back-backup-andy-dalton-lions-week-13",
+        "https://www.rotowire.com/football/headlines/andy-dalton-news-headed-for-week-14-start-651968",
+        "https://www.rotowire.com/football/headlines/daniel-jones-news-could-get-backup-nod-for-atlanta-in-week-14-651977",
+        "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
+        "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.cbssports.com/nfl/teams/atl/atlanta-falcons/injuries/",
+        "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
+        "https://www.thescore.com/nfl/news/3678245/falcons-penix-ruled-out-for-week-14-vs-browns-due-to-shoulder-injury",
+        "https://bleacherreport.com/articles/25535757-falcons-updated-qb-depth-chart-daniel-jones-signs-contract-after-tua-tagovailoas-release"
+      ]
+    },
+    "CLE": {
+      "week13_result": "W 27-10 over CIN (Sun Dec 6). Led 14-10 at halftime and pulled away. Shedeur Sanders 14/21 for 209 yds, 2 TD, 0 INT in his second start of the season, and the defense harassed Joe Burrow. LB Carson Schwesinger was carted off with a broken leg (season over) and CB Denzel Ward was hurt late.",
+      "qb": {
+        "starter": "Shedeur Sanders",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Schedule file is correct. Sunday will be Sanders' third start of 2026. No injury listed for him. Deshaun Watson is on IR with a season-ending left knee injury. The QB2 behind Sanders was not named in any snippet."
+      },
+      "injuries": [
+        {"player": "Carson Schwesinger", "position": "LB", "status": "IR", "injury": "Spiral fracture of right tibia and fibula in Week 13 vs CIN (first reported as ankle), surgery Dec 6. Placed on IR Dec 8, Todd Monken confirmed he is out for the season.", "starter": true, "source": "https://www.clevelandbrowns.com/news/browns-place-lb-carson-schwesinger-on-injured-reserve"},
+        {"player": "Denzel Ward", "position": "CB", "status": "Questionable", "injury": "Reported hurt late in Week 13 vs CIN on a return play. No diagnosis or Week 14 status found. UNVERIFIED projection, check the Wed Dec 9 report.", "starter": true, "source": "https://www.dawgsbynature.com/cleveland-browns-injuries/139997/browns-injury-carson-schwesinger-hurt-carted-off-ruled-out-for-game-quickly"},
+        {"player": "Derek Barnett", "position": "DE", "status": "Questionable", "injury": "Hamstring. Was Out for Week 13 (did not practice). CBS and SI list him Questionable for Week 14. No official Week 14 report yet.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/"},
+        {"player": "Malachi Corley", "position": "WR", "status": "Questionable", "injury": "Quadriceps. Was out for Week 13. CBS and SI list him Questionable for Week 14.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/"},
+        {"player": "Toriano Pride Jr.", "position": "CB", "status": "Questionable", "injury": "Concussion. CBS and SI list him Questionable for Week 14.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/"},
+        {"player": "Deshaun Watson", "position": "QB", "status": "IR", "injury": "Left knee, on IR and described as season-ending by DraftKings Dec 8 tracker and SI preview. Placement date not found. Was not the Week 13 starter.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Teven Jenkins", "position": "G", "status": "IR", "injury": "Carryover. Back, still on IR per the official Week 13 report (Dec 5). No activation found. Still out. Role unverified.", "starter": false, "source": "https://www.nfl.com/injuries/"},
+        {"player": "Jeremiah Owusu-Koramoah", "position": "LB", "status": "PUP", "injury": "Carryover. Neck, still on PUP per the official Week 13 report (Dec 5). Still out.", "starter": false, "source": "https://www.nfl.com/injuries/"},
+        {"player": "Kalia Davis", "position": "DT", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Raheim Sanders", "position": "RB", "status": "IR", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on IR.", "starter": false, "source": ""},
+        {"player": "Joe Royer", "position": "TE", "status": "NFI", "injury": "UNVERIFIED CARRYOVER from Week 13 list. No news found Dec 2-8, presumed still on NFI.", "starter": false, "source": ""}
+      ],
+      "context_notes": [
+        "Big loss on defense: star LB Carson Schwesinger is out for the season. The Browns signed TE Zaire Mitchell-Paden from the practice squad to fill the roster spot on Dec 8.",
+        "Momentum: a 27-10 AFC North win that local coverage says put the playoffs back on the menu. Sanders was efficient and the run game and pass rush controlled the game.",
+        "Coaching storyline: head coach Todd Monken faces former Browns head coach Kevin Stefanski, now coaching Atlanta.",
+        "Opponent is starting backup QB Andy Dalton with Michael Penix Jr. ruled out."
+      ],
+      "sources": [
+        "https://www.clevelandbrowns.com/news/browns-place-lb-carson-schwesinger-on-injured-reserve",
+        "https://www.rotowire.com/football/headlines/carson-schwesinger-injury-sent-to-injured-reserve-652142",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/browns-lose-carson-schwesinger-ankle-for-season",
+        "https://www.dawgsbynature.com/cleveland-browns-injuries/139997/browns-injury-carson-schwesinger-hurt-carted-off-ruled-out-for-game-quickly",
+        "https://www.dawgsbynature.com/cleveland-browns-analysis/139964/browns-vs-bengals-week-13-shedeur-sanders-carson-schwesinger-afc-north-playoffs",
+        "https://247sports.com/nfl/cleveland-browns/article/browns-final-takeaways-week-13-vs-bengals-294011610/",
+        "https://sports.yahoo.com/nfl/articles/instant-analysis-bengals-flop-ugly-212200788.html",
+        "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/",
+        "https://www.nfl.com/injuries/",
+        "https://sports.yahoo.com/nfl/articles/browns-week-13-injury-report-023946753.html",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      ]
+    }
+  }
+}
