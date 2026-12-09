@@ -1,0 +1,1139 @@
+{
+  "collected_on": "2026-12-09",
+  "search_calls_used": 40,
+  "unverified": [
+    "ALL TEAMS: no official Wednesday Dec 9 practice report was retrieved for any of the eight teams. Statuses marked Questionable, Doubtful or Out come from coach comments and Dec 7-9 preview or aggregator pages (SI betting previews, DraftKings, CBS), not from official game designations, which come Friday.",
+    "ALL TEAMS: entries whose injury text begins UNKNOWN carryover had no update of any kind in coverage dated Dec 2 or later. They are kept at last week's status on the assumption that an activation would have made news. Their starter flags and the starter flags on previews-only entries are my judgment, so prior-week flags should take precedence.",
+    "HOU: backup QB name. Week 14 status of Tank Dell (shoulder) and Marvin Harrison Jr. (hamstring), both questionable entering Week 13. Injury type for Jake Hansen. Whether Ersery (grade 2 groin) plays.",
+    "WAS: Jayden Daniels' actual practice participation and final status. Timing of the Antonio Williams meniscus-surgery report. When Ale Kaho went on IR. Whether Dyami Brown is activated. Laremy Tunsil's Dec 20 return estimate comes from an ESPN table that may be stale.",
+    "LAC: Justin Herbert's Wednesday practice status (no setback found, no designation as of Dec 8-9 coverage, but no explicit post-game medical all-clear was found either). Whether Derwin James Jr. was designated to return. Week 14 status of Week 13 questionables Tre' Harris (back), Tarheeb Still (ankle), David Njoku (shoulder) and Travis Burke (shoulder). Injury types for Henley, Logan Taylor and Derius Davis.",
+    "LV: backup QB name. Carter Runyon's roster status (carried as IR, but Nov 28 reports say he was signed to the active roster). Dont'e Thornton Jr. IR detail. Whether Jackson Powers-Johnson was a starter when hurt. Raiders roster moves cited are dated Nov 28, before the Dec 2 cutoff, and are included only because they contradict or extend the carried list.",
+    "KC: backup QB name. Whether Sneed is activated. Final statuses of Trey Smith, Jaylon Moore and Joshua Ezeudu. Jalen Royals is shown on IR by aggregators but the transaction itself was not seen.",
+    "CIN: Joe Burrow's Week 14 practice participation and designation (the only Wednesday note found may refer to Dec 9 or Dec 2). Backup QB name. Tee Higgins' status. Which position group the 'injury situation at key spot' headline refers to.",
+    "NYG: how and when J.J. McCarthy became the starter. Current backup (Jameis Winston assumed from earlier reports). Whether Cam Skattebo played in Week 13. Malik Nabers' Week 14 status (heel, questionable on the Week 13 report, played). Tyrone Tracy Jr. activation.",
+    "SEA: nature of Jadarian Price's knee injury (torn ACL claimed by one summary only). Drew Lock IR date and injury. An undated Yahoo headline says Rashid Shaheed and Leonard Williams were DNPs, which could be this week or last. No update on any of the eight carried IR players.",
+    "INCIDENTAL, other groups: an NBC Sports Week 14 injury headline reads 'Michael Penix out' (ATL starter in the schedule file). Rams' Myles Garrett reportedly hurt a hamstring in the second half Dec 3 vs KC. Kirk Cousins at MIN is explained by the Nov 10 trade from the Raiders. None of these were researched further."
+  ],
+  "teams": {
+    "HOU": {
+      "week13_result": "Lost 13-10 at Pittsburgh (Sunday Night Football, Dec 6) on a Chris Boswell 32-yard field goal as time expired. Texans fell to 5-7. Stroud 25/39, 238 yds, 1 TD, 1 INT. Offense did not score on its final two possessions. LT Aireontae Ersery left with a groin injury.",
+      "qb": {
+        "starter": "C.J. Stroud",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Stroud started and finished Week 13. He carried an ankle issue into that game but practiced fully all week and had no game status. No new injury reported coming out of the game. Schedule-file listing looks correct. Backup QB name was not confirmed in 2026 coverage. Official Wednesday Dec 9 practice report not retrieved."
+      },
+      "injuries": [
+        {
+          "player": "Aireontae Ersery",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Grade 2 groin strain suffered Dec 6 at Pittsburgh (ESPN's Jeremy Fowler via Yahoo/SI). DeMeco Ryans said he was still being evaluated. Week 14 availability uncertain. Nate Thomas replaced him in the game.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/aireontae-ersery-injury-texans-starting-030147348.html"
+        },
+        {
+          "player": "Danielle Hunter",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Hamstring strain. Inactive in Week 13 (Dec 6). CBS Sports injury page dated Dec 7 lists him questionable for Week 14 at Washington.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/hou/houston-texans/injuries/"
+        },
+        {
+          "player": "Kayshon Boutte",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Hip. Ruled out for Week 13 (Dec 6). Listed questionable in SI Week 14 preview. No practice report yet.",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Nikko Remigio",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Concussion. Ruled out for Week 13 (Dec 6). Listed questionable in SI Week 14 preview.",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Jake Hansen",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified in the snippet.",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "UNVERIFIED for Week 14: shoulder, was questionable entering Week 13 and one Dec 6-7 report said an in-game injury stoked concern. No follow-up found.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/houston-texans-fall-steelers-13-042659560.html"
+        },
+        {
+          "player": "Marvin Harrison Jr.",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "UNVERIFIED for Week 14: hamstring, was questionable entering Week 13 after returning in Week 12. Recent trade acquisition per NBC Sports. No Week 14 report found.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
+        },
+        {
+          "player": "Azeez Al-Shaair",
+          "position": "LB",
+          "status": "IR",
+          "injury": "STILL OUT. Groin surgery Nov 30. Out for the rest of the regular season, earliest return possibly the playoffs. Yahoo injury page dated Dec 7 lists IR.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/texans-add-two-lbs-wr-215150348.html"
+        },
+        {
+          "player": "Jayden Higgins",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Torn ACL in the preseason, out for the season.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/houston/injuries/"
+        },
+        {
+          "player": "Jaylin Noel",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Toe, out for the rest of the season.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/teams/houston/injuries/"
+        },
+        {
+          "player": "British Brooks",
+          "position": "FB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "E.J. Speed",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Henry To'oTo'o",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "James Neal III",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "K.C. Ossai",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "M.J. Stewart",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Texans are 5-7 after the last-second loss in Pittsburgh and coverage describes their playoff hopes as on life support. This is a second straight road game.",
+        "Offensive line: if Ersery cannot go at left tackle the options named are Nate Thomas (replaced him in-game), Blake Fisher or Trent Brown, with Braden Smith possibly made active.",
+        "WR room is thin: Higgins and Noel are on season-ending IR, Boutte (hip) and Remigio (concussion) missed Week 13, and Marvin Harrison Jr. is a recent acquisition.",
+        "Linebacker depth: Al-Shaair is out for the regular season and the team added two LBs and a WR to the roster before the Steelers game.",
+        "Carryover status: still out = Al-Shaair, Higgins, Noel. Activated = none found. Unknown = Brooks, Speed, To'oTo'o, Neal, Ossai, Stewart."
+      ],
+      "sources": [
+        "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g",
+        "https://sports.yahoo.com/nfl/articles/houston-texans-fall-steelers-13-042659560.html",
+        "https://sports.yahoo.com/nfl/articles/texans-fourth-quarter-meltdown-pittsburgh-111423566.html",
+        "https://www.cbssports.com/nfl/teams/hou/houston-texans/injuries/",
+        "https://sports.yahoo.com/nfl/teams/houston/injuries/",
+        "https://sports.yahoo.com/nfl/articles/aireontae-ersery-injury-texans-starting-030147348.html",
+        "https://www.si.com/nfl/texans/onsi/texans-offensive-line-facing-another-injury-concern-ahead-of-week-14",
+        "https://heavy.com/sports/nfl/houston-texans/ryans-ersery-injury-update-stroud-commanders/",
+        "https://sports.yahoo.com/nfl/articles/texans-add-two-lbs-wr-215150348.html",
+        "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179071/steelers-could-face-shorthanded-texans-wr-room-on-sunday-night-football",
+        "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
+      ]
+    },
+    "WAS": {
+      "week13_result": "Lost 27-20 at Tennessee (Dec 6), ending a three-game win streak. Commanders fell to 5-6-1. Jayden Daniels hurt his left ankle on the opening possession, went 0-for-4, briefly returned and was ruled out at halftime. Marcus Mariota finished (14/24, 240 yds, 20-yard rushing TD).",
+      "qb": {
+        "starter": "Jayden Daniels",
+        "backup": "Marcus Mariota",
+        "changed_from_week13": false,
+        "notes": "QUESTIONABLE. Left ankle injury Dec 6 (believed sprain per NFL Network). X-rays negative and MRI clean (Dan Quinn, Dec 7). Quinn said the plan is for Daniels to practice this week, possibly limited, and to play vs Houston. Wednesday Dec 9 participation level not verified. If he cannot go, Mariota starts. Daniels already missed two games earlier this season with a dislocated left elbow (Week 2 at Dallas)."
+      },
+      "injuries": [
+        {
+          "player": "Jayden Daniels",
+          "position": "QB",
+          "status": "Questionable",
+          "injury": "Left ankle sprain, Dec 6 at Tennessee. MRI clean Dec 7. Expected to practice (possibly limited) and aims to play. Listed questionable by SI and CBS previews.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean"
+        },
+        {
+          "player": "Antonio Williams",
+          "position": "WR",
+          "status": "Out",
+          "injury": "STILL OUT. Knee. Listed Out in SI Week 14 preview. A report says he will have meniscus surgery and miss a few weeks (date of that report not confirmed).",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Luke McCaffrey",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Neck. Listed questionable in SI Week 14 preview (Dec 8-9).",
+          "starter": true,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Amik Robertson",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Ankle. Listed questionable in SI Week 14 preview. ESPN table for him looks stale.",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Ale Kaho",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Listed on IR in SI Week 14 preview. Placement date not verified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g"
+        },
+        {
+          "player": "Terry McLaurin",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Knee, placed on IR Nov 7. Coverage describes him as out for the season.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/wsh/washington-commanders"
+        },
+        {
+          "player": "Dyami Brown",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL ON IR but designated to return Dec 2 (calf, placed on IR Nov 7). 21-day window runs to about Dec 23. Activation for Week 14 not confirmed.",
+          "starter": false,
+          "source": "https://www.rotowire.com/football/headlines/dyami-brown-injury-designated-for-return-from-ir-650986"
+        },
+        {
+          "player": "Laremy Tunsil",
+          "position": "OT",
+          "status": "IR",
+          "injury": "STILL OUT. Triceps. ESPN game page lists IR with an estimated return of Dec 20 (ESPN table may be stale).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders"
+        },
+        {
+          "player": "Daron Payne",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Javon Kinlaw",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Jaylin Lane",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jer'Zhan Newton",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Jeremy McNichols",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Leo Chenal",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Commanders are 5-6-1, second in the NFC East behind the 7-4-1 Giants (two-game edge with five to play).",
+        "The whole game hinges on Daniels' ankle. Betting coverage says the clean MRI moved the line toward Washington.",
+        "WR corps is depleted: McLaurin (IR, season), Dyami Brown (IR, window open), Jaylin Lane (IR), Antonio Williams (out, meniscus), Luke McCaffrey questionable (neck).",
+        "LT Laremy Tunsil is on IR (triceps) and three defensive tackles were carried on IR last week. A Dec 2 headline says the Commanders have nine players on IR, which matches the nine carried.",
+        "Carryover status: still out = McLaurin, Tunsil, Antonio Williams. Window open, not activated = Dyami Brown. Unknown = Payne, Kinlaw, Lane, Newton, McNichols, Chenal."
+      ],
+      "sources": [
+        "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g",
+        "https://www.si.com/nfl/commanders/onsi/commanders-titans-live-updates-score-highlights-week-13",
+        "https://sports.yahoo.com/nfl/articles/learned-commanders-27-20-loss-134159237.html",
+        "https://www.cbssports.com/fantasy/football/news/commanders-jayden-daniels-out-for-remainder-of-week-13/",
+        "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/quinn-daniels-ankle-will-practice-this-week",
+        "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
+        "https://www.hogshaven.com/washington-commanders-injuries/460513/commanders-injury-update-jayden-daniels-mri-ankle-texans-dan-quinn",
+        "https://www.rotowire.com/football/headlines/dyami-brown-injury-designated-for-return-from-ir-650986",
+        "https://www.hogshaven.com/washington-commanders-news/459297/commanders-dyami-brown-practice-window-injured-reserve-titans",
+        "https://www.espn.com/nfl/team/transactions/_/name/wsh/washington-commanders",
+        "https://wisevoter.com/world/us/2026/12/02/commanders-nine-players-injured-reserve",
+        "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
+        "https://www.hogshaven.com/nfl-playoff-picture/460589/nfc-east-playoff-picture-commanders-cowboys-giants-nfl-week-13",
+        "https://www.si.com/betting/positive-jayden-daniels-injury-update-improves-commanders-odds-vs-texans-playoff-chances"
+      ]
+    },
+    "LAC": {
+      "week13_result": "Lost 20-12 at Tampa Bay (Dec 6). Chargers fell to 1-11 and became the first team eliminated from the playoffs. No touchdowns. Herbert 17/28, 189 yds, 0 TD, 2 INT in his return from a concussion. Ladd McConkey 6 catches for 112 yds.",
+      "qb": {
+        "starter": "Justin Herbert",
+        "backup": "DJ Uiagalelei",
+        "changed_from_week13": false,
+        "notes": "Herbert entered the concussion protocol after Week 11 (Jets), missed Week 12 (Uiagalelei started a 35-10 loss to New England), cleared the protocol, was listed questionable and was active Dec 6. He played the whole Tampa Bay game (28 attempts), gave his postgame press conference, and Dec 8-9 coverage says he carries no injury designation. No report of a setback or re-entry into the protocol was found, so he appears to have come through healthy, but the official Wednesday Dec 9 practice report was NOT retrieved. He is having the worst season of his career (2,040 yds, 8 TD, 13 INT in 11 games). OC Mike McDaniel was fired Dec 7 and QBs coach Shane Day is interim OC."
+      },
+      "injuries": [
+        {
+          "player": "Kimani Vidal",
+          "position": "RB",
+          "status": "Doubtful",
+          "injury": "STILL OUT most likely. Knee (MCL sprain). Jim Harbaugh said before Week 13 he would miss at least two weeks but is not an IR candidate, which covers Week 14. SI Week 14 preview lists Doubtful.",
+          "starter": false,
+          "source": "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13"
+        },
+        {
+          "player": "Rashawn Slater",
+          "position": "OT",
+          "status": "IR",
+          "injury": "STILL OUT. Ankle surgery. Not ruled out for a return this season per Dec 8 coverage but no return designation found.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Derwin James Jr.",
+          "position": "S",
+          "status": "IR",
+          "injury": "STILL ON IR. Hamstring. This week is his first chance to be designated to return (DraftKings Dec 8 citing a beat reporter). No designation confirmed.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Tyler Biadasz",
+          "position": "C",
+          "status": "IR",
+          "injury": "STILL OUT. Knee, season-ending.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Daiyan Henley",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified in the snippet.",
+          "starter": true,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Logan Taylor",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified in the snippet.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Derius Davis",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified in the snippet.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Bud Dupree",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview. Was questionable for Week 13 with an illness.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Branson Taylor",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Trevor Penning",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Trey Pipkins III",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Isaiah World",
+          "position": "OT",
+          "status": "NFI",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on NFI but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Coaching change: offensive coordinator Mike McDaniel was fired Monday Dec 7, one day after elimination. QBs coach and passing game coordinator Shane Day is the interim OC for the rest of the season.",
+        "Chargers are 1-11, 31st in scoring and 29th in total and passing offense. Commentary says Jim Harbaugh may be coaching for his job.",
+        "Offensive line is gutted (Slater and Biadasz on IR, several other linemen carried on IR) and one preview says it has allowed the highest pressure rate in the NFL at 44.1 percent.",
+        "Raiders are about 3.5-point favorites with a total of 44.5 per SI. Game is Sunday 4:05 pm ET at Allegiant Stadium and is the second meeting (first was Week 2).",
+        "Carryover status: still out = James, Slater, Biadasz, Vidal. Activated = none found. Unknown = Branson Taylor, Penning, Pipkins, World."
+      ],
+      "sources": [
+        "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.buccaneers.com/news/chargers-bucs-week-13-recap-postgame-report-2026",
+        "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67609/chargers-buccaneers-game-recap-justin-herbert-baker-mayfield-jim-harbaugh",
+        "https://time.news/chargers-fall-20-12-to-buccaneers-as-herbert-returns-from-concussion/",
+        "https://www.chargers.com/video/justin-herbert-postgame-press-conference-vs-buccaneers-week-13-2026",
+        "https://bleacherreport.com/articles/25538439-justin-herbert-injury-update-latest-chargers-qbs-recovery-concussion-and-status-vs-bucs",
+        "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
+        "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
+        "https://www.washingtontimes.com/news/2026/dec/8/chargers-fire-offensive-coordinator-mike-mcdaniel-woeful-start/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-fire-offensive-coordinator-mike-mcdaniel",
+        "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67666/chargers-fire-mike-mcdaniel-jim-harbaugh-justin-herbert",
+        "https://sports.yahoo.com/nfl/articles/5-bold-predictions-los-angeles-162756274.html",
+        "https://sports.yahoo.com/nfl/articles/chargers-empty-postgame-answers-expose-224811095.html"
+      ]
+    },
+    "LV": {
+      "week13_result": "BYE in Week 13. Last game was Week 12 (Nov 29): beat Cleveland 16-13 to improve to 5-7. Mendoza was sacked six times in that game.",
+      "qb": {
+        "starter": "Fernando Mendoza",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Rookie Mendoza has been the starter since the Raiders traded Kirk Cousins to Minnesota at the Nov 10 deadline (for a 2027 third-round pick). GM John Spytek named him starter Nov 11. He has made three starts (vs Seattle, at Denver, vs Cleveland) and has been sacked 17 times. No injury found, and he had the bye week to practice. The Cousins trade also explains the schedule-file listing of Cousins as the MIN starter. Backup QB name not found."
+      },
+      "injuries": [
+        {
+          "player": "Brock Bowers",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Ankle (hurt vs Seattle in Mendoza's first start) and quadriceps. Did not play at Denver. Klint Kubiak said he expects Bowers healthy and ready for the Chargers after the bye and Bowers said he plans to play. Listed questionable by SI and TBD by DraftKings.",
+          "starter": true,
+          "source": "https://athlonsports.com/nfl/las-vegas-raiders/raiders-brock-bowers-return-fernando-mendoza-stretch-run"
+        },
+        {
+          "player": "Adam Butler",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Concussion. Questionable in SI Week 14 preview and TBD on DraftKings Dec 8.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Jermod McCoy",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee. Status TBD on DraftKings Dec 8 report.",
+          "starter": false,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Darrell Luter Jr.",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "JJ Pegues",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Tonka Hemingway",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Jackson Powers-Johnson",
+          "position": "G",
+          "status": "IR",
+          "injury": "Achilles injury in practice, placed on IR Nov 28 (pre-dates Dec 2 but not on the carried list). Kubiak called it serious and he is likely out for the season. Sources conflict on whether he was a current starter: one says benched since Week 5, another says Trey Zuhn III started at right guard in his place.",
+          "starter": false,
+          "source": "https://www.raiders.com/news/raiders-activate-de-patrick-johnson-from-the-reserve-injured-list-place-tim-keenan-and-jackson-powers-johnson-on-reserve-injured-list"
+        },
+        {
+          "player": "Tim Keenan III",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Placed on IR Nov 28 (pre-dates Dec 2 but not on the carried list).",
+          "starter": false,
+          "source": "https://www.raiders.com/news/raiders-activate-de-patrick-johnson-from-the-reserve-injured-list-place-tim-keenan-and-jackson-powers-johnson-on-reserve-injured-list"
+        },
+        {
+          "player": "Patrick Johnson",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "ACTIVATED. Raiders.com transaction headline says he was activated from the Reserve/Injured list on Nov 28, before the Week 12 game. He should no longer be carried as absent.",
+          "starter": false,
+          "source": "https://www.raiders.com/news/raiders-activate-de-patrick-johnson-from-the-reserve-injured-list-place-tim-keenan-and-jackson-powers-johnson-on-reserve-injured-list"
+        },
+        {
+          "player": "Carter Runyon",
+          "position": "TE",
+          "status": "IR",
+          "injury": "CONFLICT, UNVERIFIED. Carried as IR last week, but Nov 28 reports say he was signed from the practice squad to the active roster as insurance for Bowers. No later IR placement found. He may be active.",
+          "starter": false,
+          "source": "https://www.reviewjournal.com/sports/raiders/raiders-send-former-starter-to-injured-reserve-add-insurance-for-injured-te-3920207/"
+        },
+        {
+          "player": "Dont'e Thornton Jr.",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT as far as found. Search summary of the Nov 28 Raiders moves says he went on Reserve/Injured. No injury detail or return timeline found.",
+          "starter": false,
+          "source": "https://www.raiders.com/news/raiders-activate-de-patrick-johnson-from-the-reserve-injured-list-place-tim-keenan-and-jackson-powers-johnson-on-reserve-injured-list"
+        },
+        {
+          "player": "Keyron Crawford",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Raiders come off the bye with 14 days of rest and are about 3.5-point home favorites (total 44.5).",
+        "Pass protection is the concern: Mendoza has been sacked 17 times in three starts, six by Cleveland. Interior line lost Jackson Powers-Johnson (Achilles, IR).",
+        "Defensive tackle depth is thin: Tim Keenan III on IR and Adam Butler (concussion), JJ Pegues and Tonka Hemingway all listed questionable.",
+        "Maxx Crosby remains a Raider after a failed trade to Baltimore and ongoing trade talk. No injury to him was found.",
+        "Carryover status: activated = Patrick Johnson (Nov 28). Still out = Thornton. Conflict = Runyon (may be on the active roster). Unknown = Crawford."
+      ],
+      "sources": [
+        "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://athlonsports.com/nfl/las-vegas-raiders/raiders-brock-bowers-return-fernando-mendoza-stretch-run",
+        "https://www.yardbarker.com/nfl/articles/brock_bowers_injury_update_ahead_of_las_vegas_raiders_rematch_with_chargers/s1_17814_44641095",
+        "https://www.chatsports.com/las-vegas-raiders/a/raiders-news-brock-bowers-injury-update-ahead-of-week-14-vs-chargers-57035",
+        "https://sports.yahoo.com/nfl/articles/raiders-lose-veteran-lineman-season-023424793.html",
+        "https://sports.yahoo.com/nfl/articles/raiders-fernando-mendoza-ascend-together-160300931.html",
+        "https://www.raiders.com/news/raiders-activate-de-patrick-johnson-from-the-reserve-injured-list-place-tim-keenan-and-jackson-powers-johnson-on-reserve-injured-list",
+        "https://www.reviewjournal.com/sports/raiders/raiders-send-former-starter-to-injured-reserve-add-insurance-for-injured-te-3920207/",
+        "https://www.silverandblackpride.com/las-vegas-raiders-news/147604/raiders-news-jackson-powers-johnson-injured-reserve",
+        "https://www.espn.com/nfl/story/_/id/50447756/raiders-name-fernando-mendoza-starting-qb-trading-kirk-cousins",
+        "https://www.raiders.com/news/fernando-mendoza-named-raiders-starting-quarterback",
+        "https://www.hitc.com/maxx-crosby-makes-feelings-clear-on-raiders-future-after-failed-ravens-trade/",
+        "https://atozsports.com/nfl/las-vegas-raiders-news/lv-bye-week-14-los-angeles-chargers-fired-mike-mcdaniel-offensive-coordinator/"
+      ]
+    },
+    "KC": {
+      "week13_result": "Won 17-10 at the LA Rams on Thursday Night Football (Dec 3). Chiefs improved to 9-3 and took first place in the AFC West. Mahomes 28/43, 315 yds, 0 TD, 2 INT. Kenneth Walker III (back from a groin injury) scored the go-ahead 5-yard TD in the fourth quarter. Offensive line played without Trey Smith and Jaylon Moore.",
+      "qb": {
+        "starter": "Patrick Mahomes",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "No injury to Mahomes reported from the Rams game. He was a full participant in Week 13 practices despite knee and right elbow listings. Schedule-file listing looks correct. Backup QB name not found. Wednesday Dec 9 practice report not retrieved."
+      },
+      "injuries": [
+        {
+          "player": "Trey Smith",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Ankle. Missed the Dec 3 game. Andy Reid said Dec 7 he is making progress, should get back to practice and has a chance to play at Cincinnati. Listed questionable by SI.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/kansas-city-chiefs/josh-simmons-trey-smith-andy-reid-injuries-bengals/"
+        },
+        {
+          "player": "Jaylon Moore",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Right ankle. Missed the Dec 3 game. Questionable in SI Week 14 preview and TBD on DraftKings. A Dec 4 aggregator still had him Out.",
+          "starter": true,
+          "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt"
+        },
+        {
+          "player": "Joshua Ezeudu",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Reid said Dec 7 that he and Trey Smith are making progress and both have a chance to play. Injury not specified in the snippets.",
+          "starter": false,
+          "source": "https://www.essentiallysports.com/nfl-active-news-chiefs-andy-reid-announces-major-injury-updates-on-key-players-ahead-of-bengals-clash/"
+        },
+        {
+          "player": "Peter Woods",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt"
+        },
+        {
+          "player": "Omarr Norman-Lott",
+          "position": "DT",
+          "status": "Out",
+          "injury": "Activated from PUP on Nov 18 (ACL from last season) but has not debuted and is expected to remain inactive in Week 14. SI preview lists him questionable.",
+          "starter": false,
+          "source": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-latest-injury-updates-week-14-tyquan-thornton-omarr-norman-lott-trey-smith/"
+        },
+        {
+          "player": "Josh Simmons",
+          "position": "OT",
+          "status": "IR",
+          "injury": "STILL OUT. Lower back. Eligible to return but Reid said there are no plans to get him on the practice field this week.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/kansas-city-chiefs/josh-simmons-trey-smith-andy-reid-injuries-bengals/"
+        },
+        {
+          "player": "L'Jarius Sneed",
+          "position": "CB",
+          "status": "IR",
+          "injury": "STILL ON IR but designated to return Tuesday Dec 8 (knee), opening a 21-day window. Could be activated for Sunday. Not yet activated.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/kansas-city-chiefs/ljarius-sneed-designated-return-injured-reserve/"
+        },
+        {
+          "player": "Jalen Royals",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Ankle. Carried as Out last week, now reported on IR with earliest return Week 17.",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/"
+        },
+        {
+          "player": "Tyquan Thornton",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Ankle, 12 to 16 week timeline. Reid update points to a Week 16 or 17 return at the earliest.",
+          "starter": false,
+          "source": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-latest-injury-updates-week-14-tyquan-thornton-omarr-norman-lott-trey-smith/"
+        },
+        {
+          "player": "Ben VanSumeren",
+          "position": "FB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Brashard Smith",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "EJ Smith",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Ethan Downs",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jared Wiley",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jimmy Holiday",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Matt Waletzko",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Chiefs have 10 days of rest after the Thursday game and Reid said the team is getting healthier after the mini bye.",
+        "Offensive line is the watch item: LT Josh Simmons stays on IR with no practice planned, while Trey Smith, Jaylon Moore and Joshua Ezeudu could all return from missing the Rams game.",
+        "Secondary could get L'Jarius Sneed back (designated to return Dec 8).",
+        "Kicker: Reid said the Chiefs plan to keep Justin Tucker as the starting kicker, which implies the job had been in question.",
+        "Stakes and carryover: 9-3 Chiefs at 8-4 Bengals with major AFC seeding implications. Still out = Simmons, Thornton, Royals (now IR), Norman-Lott (inactive). Questionable = Trey Smith, Jaylon Moore. Window open = Sneed. Unknown = VanSumeren, B. Smith, EJ Smith, Downs, Wiley, Holiday, Waletzko."
+      ],
+      "sources": [
+        "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.chiefs.com/news/chiefs-defeat-rams-17-10-on-thursday-night-football",
+        "https://sports.yahoo.com/nfl/articles/chiefs-overcame-injuries-got-back-041936187.html",
+        "https://athlonsports.com/nfl/trending/chiefs-ljarius-sneed-update-emerges-before-facing-joe-burrow-bengals",
+        "https://heavy.com/sports/nfl/kansas-city-chiefs/ljarius-sneed-designated-return-injured-reserve/",
+        "https://heavy.com/sports/nfl/kansas-city-chiefs/josh-simmons-trey-smith-andy-reid-injuries-bengals/",
+        "https://www.essentiallysports.com/nfl-active-news-chiefs-andy-reid-announces-major-injury-updates-on-key-players-ahead-of-bengals-clash/",
+        "https://www.arrowheadpride.com/kansas-city-chiefs-news/218664/andy-reid-gives-5-chiefs-player-updates-monday-press-conference",
+        "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-latest-injury-updates-week-14-tyquan-thornton-omarr-norman-lott-trey-smith/",
+        "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/",
+        "https://statz.ai/nfl/teams/kansas-city-chiefs/injuries",
+        "https://www.arrowheadpride.com/kansas-city-chiefs-news/218742/tee-higgins-availability-big-question-ahead-chiefs-bengals-matchup"
+      ]
+    },
+    "CIN": {
+      "week13_result": "Lost 27-10 at Cleveland (Dec 6). Bengals fell to 8-4. Burrow was sacked five times and hit 18 times while playing on a sore left ankle and limped to the sideline at one point. Tee Higgins was a late scratch (hamstring).",
+      "qb": {
+        "starter": "Joe Burrow",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Burrow sprained his left ankle late in the Week 12 win over New Orleans (Ian Rapoport called it a sprain and one outlet says the team under-reported it). Week 13: limited Wednesday, full Thursday, limited and left early Friday (planned per Zac Taylor), listed questionable, active, and played the whole Cleveland game despite 18 QB hits. Taylor said Monday Dec 7 he did not seem worse for the wear, and CBS describes him as managing ankle soreness. Nothing found suggests he will miss the Chiefs game. An Arrowhead Pride piece on the matchup says only Tee Higgins and Jonathan Allen did not practice Wednesday, which would mean Burrow practiced Dec 9, but the date of that practice is not certain. Expect him to start, possibly with a questionable tag again and reduced mobility. Backup QB name not confirmed."
+      },
+      "injuries": [
+        {
+          "player": "Joe Burrow",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Left ankle sprain (Week 12), aggravation risk after 5 sacks and 18 hits Dec 6. Taylor on Dec 7: not worse for the wear. Official Week 14 designation not out. He was officially questionable last week and played.",
+          "starter": true,
+          "source": "https://www.bengals.com/news/bengals-look-to-keep-share-of-afc-north-lead-as-chiefs-come-to-town-joe-burrow-zac-taylor-jamarr-chase"
+        },
+        {
+          "player": "Tee Higgins",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Hamstring. Late scratch Dec 6 at Cleveland. Taylor said it is not long-term and he would know more after Wednesday practice. A matchup article says he did not practice Wednesday (date not certain).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/zac-taylor-updates-bengals-week-200715880.html"
+        },
+        {
+          "player": "Demetrius Knight Jr.",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Hyperextended knee. Taylor called him week-to-week on Dec 7. Listed questionable in SI preview.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/zac-taylor-updates-bengals-week-200715880.html"
+        },
+        {
+          "player": "Erick All Jr.",
+          "position": "TE",
+          "status": "IR",
+          "injury": "STILL OUT. Torn right ACL, season-ending.",
+          "starter": false,
+          "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt"
+        },
+        {
+          "player": "Oren Burks",
+          "position": "LB",
+          "status": "IR",
+          "injury": "STILL OUT. Listed on IR in SI Week 14 preview (Dec 8-9).",
+          "starter": false,
+          "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt"
+        },
+        {
+          "player": "Cashius Howell",
+          "position": "DE",
+          "status": "IR",
+          "injury": "STILL OUT. Listed on IR in SI Week 14 preview (Dec 8-9).",
+          "starter": false,
+          "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt"
+        },
+        {
+          "player": "Ja'Sir Taylor",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jalen Davis",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Tanner Hudson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Pass protection is the story: Cleveland sacked Burrow five times and hit him 18 times, and the Bengals could not run the ball. Kansas City arrives off 10 days of rest.",
+        "Bengals are 8-4 and the team site frames this as keeping a share of the AFC North lead. Coverage calls Bengals-Chiefs as big as it has ever been for AFC positioning.",
+        "Tee Higgins' availability is the main skill-position question. DT Jonathan Allen's Wednesday absence was a veteran rest day.",
+        "Kickoff Sunday 1:00 pm ET in Cincinnati.",
+        "Carryover status: still out = All, Burks, Howell. Activated = none found. Unknown = Ja'Sir Taylor, Jalen Davis, Hudson."
+      ],
+      "sources": [
+        "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt",
+        "https://www.bengals.com/news/bengals-look-to-keep-share-of-afc-north-lead-as-chiefs-come-to-town-joe-burrow-zac-taylor-jamarr-chase",
+        "https://sports.yahoo.com/nfl/articles/zac-taylor-updates-bengals-week-200715880.html",
+        "https://www.si.com/nfl/bengals/onsi/zac-taylor-updates-bengals-week-14-injury-outlook-as-chiefs-matchup-awaits-01m98nympk3r",
+        "https://www.cbssports.com/fantasy/football/news/bengals-joe-burrow-managing-ankle-soreness/",
+        "https://sports.yahoo.com/nfl/articles/bengals-hc-zac-taylor-joe-043552483.html",
+        "https://sports.yahoo.com/nfl/articles/joe-burrow-injury-nfl-insider-160125272.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/joe-burrow-ankle-officially-active",
+        "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
+        "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice",
+        "https://particle.news/story/bengals-slip-leaves-burrow-under-siege-and-playoff-path-at-risk",
+        "https://heavy.com/sports/nfl/cincinnati-bengals/cincinnati-bengals-kansas-city-chiefs-nfl-week-14/",
+        "https://sports.yahoo.com/nfl/articles/big-ever-bengals-chiefs-carries-150200936.html",
+        "https://www.arrowheadpride.com/kansas-city-chiefs-news/218742/tee-higgins-availability-big-question-ahead-chiefs-bengals-matchup"
+      ]
+    },
+    "NYG": {
+      "week13_result": "Lost 33-23 at home to San Francisco (Dec 6). Giants are 7-4-1 and still lead the NFC East. J.J. McCarthy threw for 238 yds, 2 TD and 2 INT, including a late pick that ended the comeback. Abdul Carter missed the game (neck) and Malik Nabers showed sideline frustration.",
+      "qb": {
+        "starter": "J.J. McCarthy",
+        "backup": "Jameis Winston",
+        "changed_from_week13": false,
+        "notes": "Verified that McCarthy started Week 13 and is described as the Giants' starter who has been largely effective since taking over this season. The listing looks odd only because Jaxson Dart is out for the rest of the regular season after knee surgery (MCL and meniscus). Exactly when and how McCarthy arrived was not verified. He has three interceptions in the last two games. Backup is listed as Jameis Winston on the strength of earlier reports that he stepped in for Dart, and one fantasy page still names Winston as starter, so the depth chart behind McCarthy is not fully verified. No McCarthy injury found."
+      },
+      "injuries": [
+        {
+          "player": "Abdul Carter",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Neck (stinger-type). Missed Week 13 (Dec 6). John Harbaugh said Dec 7 there is no long-term concern and he is hopeful Carter plays in Seattle, with a careful caveat.",
+          "starter": true,
+          "source": "https://www.bigblueview.com/new-york-giants-injuries/183183/injury-updates-abdul-carter-neck-cam-skattebo-tyrone-tracy"
+        },
+        {
+          "player": "Cam Skattebo",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Calf. Missed practice time and Harbaugh said he expects him back this week vs Seattle. Whether he played Dec 6 was not verified.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/giants-tyrone-tracy-nearing-return-210256046.html"
+        },
+        {
+          "player": "Francis Mauigoa",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Neck per an earlier Yahoo report that had him out. Listed questionable in SI Week 14 preview (Dec 8-9).",
+          "starter": true,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Tavierre Thomas",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI Week 14 preview (Dec 8-9). Injury not specified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "status": "IR",
+          "injury": "STILL ON IR (hamstring) but his 21-day practice window is open. Harbaugh is optimistic he can be activated this week, though his status for Sunday was described as up in the air. Not activated yet.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/giants-tyrone-tracy-nearing-return-210256046.html"
+        },
+        {
+          "player": "Jaxson Dart",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Knee (MCL and meniscus surgery). Out for the rest of the regular season. Not on last week's carried list. Reports conflict on when the injury happened.",
+          "starter": true,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Brian Burns",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "STILL OUT. Torn ACL with season-ending surgery, confirmed by Harbaugh (reports from early October).",
+          "starter": true,
+          "source": "https://www.aol.com/articles/giants-suffer-second-hammer-blow-210209000.html"
+        },
+        {
+          "player": "Braxton Berrios",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Calvin Austin III",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Greg Newsome II",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Gunner Olszewski",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jarrick Bernard-Converse",
+          "position": "DB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Korie Black",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Roy Robertson-Harris",
+          "position": "DL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Tremaine Edmunds",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": true,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Giants (7-4-1) lead the NFC East with a two-game edge on Washington with five games left. Head coach is John Harbaugh.",
+        "Cross-country trip to Seattle for a late-afternoon Sunday kickoff (4:25 pm ET) against a Seahawks team on a short week.",
+        "Pass rush is thin if Carter cannot go, since Brian Burns is out for the season with a torn ACL.",
+        "Run game has been underwhelming per local coverage. Skattebo (calf) and Tracy (IR, window open) could both return.",
+        "Carryover status: still out = Burns. Window open, not activated = Tracy. Unknown = Berrios, Austin, Newsome, Olszewski, Bernard-Converse, Black, Robertson-Harris, Edmunds."
+      ],
+      "sources": [
+        "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.si.com/nfl/giants/onsi/upset-denied-giants-fall-to-nfc-leading-49ers-33-23-01m966tcwnv5",
+        "https://www.si.com/nfl/giants/onsi/giants-49ers-week-13-winners-losers-mccarthy-mooney-01m96kx0fjfq",
+        "https://sports.yahoo.com/nfl/articles/giants-stock-report-whose-down-145525952.html",
+        "https://bolavip.com/en/nfl/ny-giants-john-harbaugh-provides-encouraging-injury-update-on-abdul-carter-ahead-of-week-14-clash-vs-seahawks",
+        "https://sports.yahoo.com/nfl/articles/giants-injury-no-long-term-105547946.html",
+        "https://www.bigblueview.com/new-york-giants-injuries/183183/injury-updates-abdul-carter-neck-cam-skattebo-tyrone-tracy",
+        "https://clutchpoints.com/nfl/new-york-giants/giants-news-john-harbaugh-abdul-carter-injury-update-comes-with-careful-caveat",
+        "https://sports.yahoo.com/nfl/articles/giants-tyrone-tracy-nearing-return-210256046.html",
+        "https://sports.yahoo.com/nfl/articles/giants-still-searching-solutions-underwhelming-144140012.html",
+        "https://www.aol.com/articles/giants-suffer-second-hammer-blow-210209000.html",
+        "https://statchasers.com/nfl/new-york-giants-vs-seattle-seahawks/"
+      ]
+    },
+    "SEA": {
+      "week13_result": "Won 36-10 at home over Dallas on Monday Night Football (Dec 7). Seahawks improved to 7-5. Blowout driven by the run game: Zach Charbonnet 111 yds and 2 TD, 208 team rushing yards (most of the Macdonald era). Darnold 10/14, 137 yds, his first turnover-free game of the season.",
+      "qb": {
+        "starter": "Sam Darnold",
+        "backup": "Jalen Milroe",
+        "changed_from_week13": false,
+        "notes": "Darnold started and finished the Monday night win with a light workload (14 attempts) and no injury was reported. One recap listed nothing to report on the Seattle injury front. Short week (6 days of rest). Drew Lock is listed on IR, so Jalen Milroe is the backup per DraftKings. Schedule-file listing looks correct. First Week 14 practice report not retrieved."
+      },
+      "injuries": [
+        {
+          "player": "Abraham Lucas",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Ankle. Mike Macdonald said Dec 8 he may return this week and the team needs to see how he handles the next couple of days of practice.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/seattle-seahawks/jarran-reed-abe-lucas-injury-news/"
+        },
+        {
+          "player": "Jarran Reed",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Toe. Has missed two straight games. Macdonald said Dec 8 he may return vs the Giants.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/seattle-seahawks/jarran-reed-abe-lucas-injury-news/"
+        },
+        {
+          "player": "Anthony Bradford",
+          "position": "G",
+          "status": "Out",
+          "injury": "Knee. Listed Out in SI Week 14 preview (Dec 8-9).",
+          "starter": true,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Jadarian Price",
+          "position": "RB",
+          "status": "Out",
+          "injury": "Knee. Missed practice Dec 5 and is listed Out in SI Week 14 preview. One search summary called it a torn ACL but that was not confirmed by a second source.",
+          "starter": false,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Drew Lock",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Listed on IR in SI Week 14 preview and DraftKings. Placement date and injury not verified. Not on last week's carried list.",
+          "starter": false,
+          "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+        },
+        {
+          "player": "Bud Clark",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Elijah Arroyo",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Irvin Charles",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jake Bobo",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Julian Neal",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Mason Richman",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Robbie Ouzts",
+          "position": "FB",
+          "status": "IR",
+          "injury": "UNKNOWN carryover from the Week 13 absent list: no activation, return designation or other update found in coverage dated Dec 2 2026 or later. Presumed still on IR but NOT verified.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Short week: Seattle played Monday night and has six days of rest, but stays home while the Giants travel cross-country.",
+        "Seahawks are 7-5 and in a tight NFC wild-card race. They could get RT Abraham Lucas and DT Jarran Reed back.",
+        "Running back depth: Charbonnet carried the load Monday with Jadarian Price out (knee) and George Holani carried on IR.",
+        "Right guard Anthony Bradford is listed out, so the right side of the line depends on Lucas returning.",
+        "Carryover status: none of the eight carried IR players (Clark, Arroyo, Holani, Charles, Bobo, Neal, Richman, Ouzts) had any update found. All unknown, presumed still on IR."
+      ],
+      "sources": [
+        "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+        "https://www.seattletimes.com/sports/seahawks/seahawks-sam-darnold-have-little-trouble-with-cowboys-on-mnf/",
+        "https://www.fieldgulls.com/seattle-seahawks-scores-results/181654/seahawks-vs-cowboys-nfl-week-13-score-recap-results-highlights",
+        "https://sports.yahoo.com/nfl/articles/did-sam-darnold-vs-cowboys-124500915.html",
+        "https://thesportscast.net/2026/12/08/did-the-seahawks-win-last-night-december-7-2026/",
+        "https://sports.yahoo.com/nfl/articles/seahawks-could-getting-reinforcements-blasting-234035074.html",
+        "https://heavy.com/sports/nfl/seattle-seahawks/jarran-reed-abe-lucas-injury-news/",
+        "https://sports.yahoo.com/nfl/articles/seahawks-hc-macdonald-two-key-202743195.html",
+        "https://wisevoter.com/world/us/wa/seattle/2026/12/08/seahawks-reed-lucas-may-return-week-14"
+      ]
+    }
+  }
+}
