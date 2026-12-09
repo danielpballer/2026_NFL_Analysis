@@ -1,0 +1,334 @@
+{
+  "collected_on": "2026-12-09",
+  "search_calls_used": 40,
+  "unverified": [
+    "Wednesday Dec 9 practice reports were not yet indexed for any of the eight teams at collection time. All game-status labels below come from Dec 7-9 previews, coach comments and aggregator lists (SI, ESPN, DraftKings Network), not official Friday designations.",
+    "MIA starting QB is undecided. Malik Willis was to be designated to return from IR with his practice window opening Wed Dec 9 (limited). No report found that he has been activated to the 53-man roster. Coach Jeff Hafley said the start is 'to be determined'. One Yahoo headline says 'Dolphins Activate Willis' but PFT, PFR and CBS describe it only as a designation to return.",
+    "DET Jahmyr Gibbs (low-ankle sprain) Week 14 availability, whether Isiah Pacheco is activated from IR, and whether Penei Sewell is formally placed on IR.",
+    "DEN Caleb Lohner: one listing says Dec 9 was the deadline to activate him from IR or he is out for the season. Outcome not found.",
+    "TEN Peter Skoronski: eligible to return from IR around Week 14 per CBS, but no report found of a designation to return or activation. Jackson Slater's 21-day window was opened during Week 13 with no activation report found.",
+    "PHI Lane Johnson: no Dec 2+ report found of a return. CBS depth chart lists him Out for Week 14 and older reports describe a Lisfranc foot injury from Week 11. Treated as still out, exact roster designation unconfirmed.",
+    "PHI Jalen Hurts IR placement date: Yahoo snippet says 'placed on injured reserve on Saturday' (apparently Dec 5). ESPN's game page labels the injury 'calf' while other outlets describe deep vein thrombosis and lung blood clots.",
+    "IND Jonathan Taylor: no current injury report found. He appears active (Dec 8 Inquirer preview and a ClutchPoints item on his backup), but this was not directly confirmed.",
+    "IND: Statz.ai (updated Dec 1) lists Charvarius Ward, Jalen Travis, Jerry Tillery and Will Mallory as out while ESPN and SI list them questionable.",
+    "Backup QBs not verified for TEN, DET, CHI, DEN, and MIA (if McCord starts).",
+    "Week 12 final scores for the two bye teams were not retrieved (NYJ beat MIA, IND lost to NYG on Nov 29).",
+    "CHI Kyler Gordon: missed Week 13 and is listed questionable by SI, but the injury type was not in any snippet. Luther Burden III appeared on the Dec 2 practice report with no Week 14 update found.",
+    "MIA: one betting-site list shows CB JuJu Brents out and one source lists DE Rodney McGraw out for Week 14. Neither is corroborated. Austin Jackson is listed Out by ESPN and Questionable by SI/Yahoo.",
+    "No news found (status unknown, presumed still on reserve lists) for: TEN Fernando Carmona, James Williams Sr., Jaren Kanak, Jaylen Harrell, Milo Eifler, Nazeeh Johnson, Tanoh Kpassagnon, Tommy Townsend. DET Avonte Maddox, Ben Bartch, Jimmy Rolder, Thomas Harper, Tom Kennedy. CHI Braxton Jones, Brittain Brown, Dallis Flowers, Dayo Odeyingbo, Kentavius Street, Nephi Sewell, Ray-Ray McCloud III, Ruben Hyppolite II, Tony Fields II, Zavier Scott. MIA Cole Turner, Jordan Phillips, Malik Washington, Ronnie Harrison Jr., Zeek Biggers, Darrell Baker Jr. DEN Drew Sanders, Levelle Bailey, Matt Henningsen, Michael Deiter, Tyler Badie, Nick Gargiulo. NYJ Chip Trayanum, Francisco Mauigoa, Max Mitchell, Tre Brown. IND D.J. Montgomery, Carson Towt, Micheal Clemons, Will Musgrave. PHI Andre' Sam, Johnny Wilson, Tank Bigsby, Tucker Large.",
+    "TEN: the SI preview spells a questionable Titans defensive back 'Terrell Burges'. Recorded here as Terrell Burgess. Injury types for Alontae Taylor, John Franklin-Myers and Burgess were not in the snippets."
+  ],
+  "teams": {
+    "TEN": {
+      "week13_result": "Won 27-20 vs Washington Commanders. Cam Ward threw for 285 yards and 2 TD. Titans played without LT Dan Moore Jr. (biceps) and LG Chandler Zavala (hamstring). DE Truman Jones left with a hamstring injury. Commanders QB Jayden Daniels was injured in the game.",
+      "qb": {
+        "starter": "Cam Ward",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "No injury concern found in Dec 7-9 coverage. Season line reported as 250/378, 2,500 yards, 13 TD, 6 INT. Left side of his line is depleted (LT Moore questionable, LG Skoronski on IR, replacement LG Zavala questionable)."
+      },
+      "injuries": [
+        {"player": "Dan Moore Jr.", "position": "OT", "status": "Questionable", "injury": "Biceps. Ruled out of Week 13 vs Washington by Robert Saleh (Dec 4). Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Chandler Zavala", "position": "G", "status": "Questionable", "injury": "Hamstring. Missed Week 13. He is the fill-in LG for Skoronski. Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Truman Jones", "position": "DE", "status": "Questionable", "injury": "Hamstring, left the Week 13 win. Saleh said Monday Dec 7 injured players were still being evaluated.", "starter": false, "source": "https://www.tennesseetitans.com/news/hot-topics-from-titans-hc-robert-saleh-s-monday-zoom-call-x3293"},
+        {"player": "John Franklin-Myers", "position": "DL", "status": "Questionable", "injury": "Injury not specified in snippet. Was also a question mark before the Week 13 Commanders game. Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Alontae Taylor", "position": "CB", "status": "Questionable", "injury": "Injury not specified in snippet. Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Terrell Burgess", "position": "S", "status": "Questionable", "injury": "Injury not specified. Listed questionable in SI Week 14 preview (spelled 'Terrell Burges' there).", "starter": false, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Chimere Dike", "position": "WR", "status": "IR", "injury": "Season-ending shoulder surgery. Saleh announced the IR move Dec 4. All-Pro kick returner, so the return game is affected.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/titans-lose-pro-returner-chimere-180732429.html"},
+        {"player": "Peter Skoronski", "position": "G", "status": "IR", "injury": "Hamstring, on IR since Nov 14. Saleh says it is not season-ending and he may return this season. CBS lists expected return Week 14 but no designation to return was found. Still out as of latest reports.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/robert-saleh-shares-positive-titans-130048255.html"},
+        {"player": "Tyjae Spears", "position": "RB", "status": "IR", "injury": "Knee. Eligible to return Week 15 per CBS and FantraxHQ. Still out for Week 14.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/"},
+        {"player": "Wan'Dale Robinson", "position": "WR", "status": "IR", "injury": "Ankle. Saleh reportedly said he is out for the rest of the season.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/"},
+        {"player": "Jackson Slater", "position": "G", "status": "IR", "injury": "21-day practice window opened during Week 13 (designated to return). No activation report found.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/titans-injury-report-chimere-dike-222832163.html"}
+      ],
+      "context_notes": [
+        "Robert Saleh is the Titans head coach. Titans are road underdogs of about 8.5 points at Detroit.",
+        "Offensive line left side is the main worry: LT Dan Moore Jr. (biceps) and fill-in LG Chandler Zavala (hamstring) both missed Week 13 and Skoronski remains on IR.",
+        "Return specialist Chimere Dike (All-Pro) was lost for the season on Dec 4.",
+        "Tony Pollard has been carrying a career-high workload per Saleh. Tyjae Spears is not eligible to return until Week 15."
+      ],
+      "sources": [
+        "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.archysport.com/2026/12/cam-ward-leads-titans-to-27-20-win-over-commanders-jayden-daniels-injured/",
+        "https://www.tennesseetitans.com/news/hot-topics-from-titans-hc-robert-saleh-s-monday-zoom-call-x3293",
+        "https://sports.yahoo.com/nfl/articles/titans-lose-pro-returner-chimere-180732429.html",
+        "https://sports.yahoo.com/nfl/articles/robert-saleh-shares-positive-titans-130048255.html",
+        "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/",
+        "https://sports.yahoo.com/nfl/articles/titans-injury-report-chimere-dike-222832163.html",
+        "https://dknetwork.draftkings.com/2026/12/08/should-you-stream-cam-ward-against-detroit-in-fantasy-football-week-14/",
+        "https://fantraxhq.com/nfl-injury-report-week-13-3"
+      ]
+    },
+    "DET": {
+      "week13_result": "Won 20-12 vs Atlanta Falcons to move to 9-3. Injury-filled game: OT Penei Sewell was carted off with a right MCL sprain (Lions gave up a safety on the next play) and RB Jahmyr Gibbs left with an ankle injury and was held out as a precaution.",
+      "qb": {
+        "starter": "Jared Goff",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "No injury or status concern found in Dec 6-9 coverage. He loses All-Pro tackle Penei Sewell and may be without Jahmyr Gibbs."
+      },
+      "injuries": [
+        {"player": "Penei Sewell", "position": "OT", "status": "Out", "injury": "Sprained right MCL in Week 13 (Dec 6). Dan Campbell said he will miss at least 6 weeks and could return for the playoffs. SI preview lists him doubtful. IR move reported as likely but not confirmed.", "starter": true, "source": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026"},
+        {"player": "Jahmyr Gibbs", "position": "RB", "status": "Questionable", "injury": "Low-ankle sprain from Week 13, day-to-day. Campbell said he was cleared to return but held out. Rapoport noted Detroit could still hold him out vs Tennessee.", "starter": true, "source": "https://www.si.com/betting/jahmyr-gibbs-injury-update-doesnt-improve-lions-odds-vs-titans-in-nfl-week-14-2026"},
+        {"player": "Derrick Moore", "position": "EDGE", "status": "Questionable", "injury": "Ankle. Listed questionable by SI and TBD by DraftKings Network (Dec 8).", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Isiah Pacheco", "position": "RB", "status": "IR", "injury": "Back. In his return window (must be activated by Dec 23). Campbell said Dec 8 he will be activated only if Gibbs cannot play, otherwise he gets another week.", "starter": false, "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-08/isiah-pacheco-to-be-activated-if-gibbs-cant-go"},
+        {"player": "Aidan Hutchinson", "position": "DE", "status": "IR", "injury": "Knee (season-ending ACL per DraftKings Network). Still out.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Jack Campbell", "position": "LB", "status": "IR", "injury": "Neck. Still on IR.", "starter": true, "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Malcolm Rodriguez", "position": "LB", "status": "IR", "injury": "Ankle. Listed on IR in Dec 8 previews (placement date not found, not on last week's carried list).", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Cade Mays", "position": "C", "status": "IR", "injury": "Still listed on IR in Dec 8 injury lists.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Giovanni Manu", "position": "OT", "status": "NFI", "injury": "On the non-football injury list. Could be activated to add tackle depth after the Sewell injury (speculative per Detroit Jock City).", "starter": false, "source": "https://detroitjockcity.com/giovanni-manu-chance-save-nfl-career-penei-sewell-absence-01m9bfnwtfqz"}
+      ],
+      "context_notes": [
+        "Larry Borom replaced Sewell in Week 13. The Lions held offensive line tryouts this week.",
+        "If Gibbs sits, Sione Vaki is the expected fill-in and Pacheco would be activated from IR.",
+        "Defense is thin on the edge and at linebacker: Hutchinson, Jack Campbell and Malcolm Rodriguez on IR, Derrick Moore questionable.",
+        "Lions are about 8.5-point home favorites after the Gibbs and Sewell news."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/lions-beat-falcons-ugly-game-211239824.html",
+        "https://sports.yahoo.com/nfl/articles/4-overreactions-lions-20-12-140000273.html",
+        "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+        "https://www.si.com/betting/jahmyr-gibbs-injury-update-doesnt-improve-lions-odds-vs-titans-in-nfl-week-14-2026",
+        "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-08/isiah-pacheco-to-be-activated-if-gibbs-cant-go",
+        "https://www.fantasypros.com/nfl/news/625145/isiah-pacheco-back-could-be-activated-week-14.php",
+        "https://sports.yahoo.com/nfl/articles/notebook-pacheco-gibbs-lions-host-134646649.html",
+        "https://detroitjockcity.com/giovanni-manu-chance-save-nfl-career-penei-sewell-absence-01m9bfnwtfqz",
+        "https://www.detroitlionspodcast.com/dlp-beat-bot/2026/12/07/lions-beat-falcons-20-12-as-sewell-suffers-mcl-sprain/",
+        "https://fanrecap.com/tennessee-titans/titans-could-catch-lions-at-a-very-different-time-this-week--Ygxq9",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      ]
+    },
+    "CHI": {
+      "week13_result": "Won 27-9 vs Jacksonville Jaguars in the rain to move to 10-2 (first in NFC North). Caleb Williams completed a season-low 50 percent (17 of 34) while playing with a mallet finger on his throwing hand.",
+      "qb": {
+        "starter": "Caleb Williams",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "Has mallet finger (tendon injury) on his right middle finger, hurt on Thanksgiving at Detroit, with a 4-6 week recovery. He practiced in full all of Week 13, carried no game designation and played. Ben Johnson said Monday Dec 7 the finger 'hasn't been an issue'. SI's Week 14 preview lists him questionable but no outlet reports any risk of missing the game. An abdominal bruise had clean X-rays. He missed three games earlier this season with a hamstring injury."
+      },
+      "injuries": [
+        {"player": "Caleb Williams", "position": "QB", "status": "Probable", "injury": "Mallet finger, right middle finger (throwing hand). Full practice participant in Week 13 and expected to play. Listed questionable by SI preview.", "starter": true, "source": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"},
+        {"player": "Colston Loveland", "position": "TE", "status": "Out", "injury": "Sprained MCL. Missed Week 13. Expected to miss 2-4 weeks (closer to 4) but avoided IR. Reported out for Week 14 (Dec 8).", "starter": true, "source": "https://www.si.com/nfl/bears/onsi/colston-loveland-return-week-14-injury-update-chicago-bears"},
+        {"player": "Kyler Gordon", "position": "CB", "status": "Questionable", "injury": "Missed Week 13 (injury type not in snippets). Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Josh Blackwell", "position": "CB", "status": "Questionable", "injury": "Injury not specified. Listed questionable in SI Week 14 preview.", "starter": false, "source": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Cole Kmet", "position": "TE", "status": "IR", "injury": "Season-ending knee injury. Still out.", "starter": true, "source": "https://www.si.com/nfl/bears/onsi/colston-loveland-return-week-14-injury-update-chicago-bears"},
+        {"player": "Coby Bryant", "position": "S", "status": "IR", "injury": "Knee surgery. Ben Johnson called the latest update 'really encouraging' but he remains on IR.", "starter": true, "source": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"}
+      ],
+      "context_notes": [
+        "With Loveland out and Kmet on IR, Sam Roush is the top tight end, with Stephen Carlson and Qadir Ismail also playing.",
+        "Bears are 10-2 and leading the NFC North. Road game in Miami against a team on a four-game losing streak.",
+        "Opponent QB is uncertain (McCord or a returning Malik Willis), which affects defensive preparation.",
+        "Williams will tape the finger for games and wear a splint otherwise for the next several weeks."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-has-no-concerns-about-caleb-williamss-mallet-finger",
+        "https://www.cbssports.com/fantasy/football/news/bears-caleb-williams-finger-injury-isnt-concerning/",
+        "https://beargoggleson.com/caleb-williams-provides-an-update-on-his-finger-injury-after-win-vs-jaguars",
+        "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.si.com/nfl/bears/onsi/colston-loveland-return-week-14-injury-update-chicago-bears",
+        "https://www.newsminimalist.com/articles/colston-loveland-ruled-out-for-week-14-with-sprained-mcl-f0a2983d",
+        "https://chicago.suntimes.com/bears/2026/12/02/bears-injury-report-kyler-gordon-colston-loveland-jaguars-nfl",
+        "https://sports.yahoo.com/nfl/articles/bears-face-dolphins-qb-uncertainty-192401681.html"
+      ]
+    },
+    "MIA": {
+      "week13_result": "Lost 41-10 at Denver Broncos. Fourth straight loss with Kyle McCord starting (0-4). RB Ollie Gordon II was checked for a left ankle injury in the first quarter. OT Austin Jackson was inactive.",
+      "qb": {
+        "starter": "Kyle McCord (unconfirmed - Malik Willis could start if activated from IR)",
+        "backup": "Malik Willis if activated from IR, otherwise unverified",
+        "changed_from_week13": false,
+        "notes": "The schedule file's Kyle McCord is correct as of Dec 9 but may change. Malik Willis went on IR Nov 10 (groin that became a core muscle issue) and has missed four games. Jeff Hafley said Monday Dec 7 that Willis would be designated to return, with his 21-day practice window opening Wed Dec 9 and limited work at first. Hafley on the Bears start: 'I don't know yet' and 'to be determined based on how it goes'. Willis has NOT been reported as activated to the 53-man roster. McCord makes a fifth straight start if Willis is not cleared. Re-check Friday or Saturday."
+      },
+      "injuries": [
+        {"player": "Malik Willis", "position": "QB", "status": "IR", "injury": "Groin/core muscle, on IR since Nov 10. Designated to return with practice window opening Dec 9 (limited). Not yet activated. Could start Sunday if cleared.", "starter": true, "source": "https://www.profootballrumors.com/2026/12/dolphins-to-designate-malik-willis-for-return-qb-could-start-in-week-14"},
+        {"player": "Austin Jackson", "position": "OT", "status": "Questionable", "injury": "Elbow. Did not practice and was inactive in Week 13. ESPN lists Out with estimated return Dec 13 while SI and Yahoo list Questionable.", "starter": true, "source": "https://www.espn.com/nfl/injuries"},
+        {"player": "Ollie Gordon II", "position": "RB", "status": "Questionable", "injury": "Left ankle, hurt in first quarter of Week 13 at Denver. Hafley said he is sore and day-to-day.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/jeff-hafley-says-ollie-gordon-140451882.html"},
+        {"player": "Jared Wayne", "position": "WR", "status": "Questionable", "injury": "Injury not specified. Listed questionable in SI Week 14 preview.", "starter": false, "source": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Bradley Pinion", "position": "P", "status": "Questionable", "injury": "Injury not specified. Listed questionable in SI Week 14 preview.", "starter": true, "source": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Rodney McGraw", "position": "DE", "status": "Out", "injury": "Reported out for Week 14 by a single aggregator source. Injury not specified.", "starter": false, "source": "https://sports.yahoo.com/nfl/teams/miami/injuries/"},
+        {"player": "De'Von Achane", "position": "RB", "status": "IR", "injury": "Knee (described as ACL, season-ending by one source). Still out.", "starter": true, "source": "https://www.espn.com/nfl/injuries"},
+        {"player": "Zach Sieler", "position": "DT", "status": "IR", "injury": "Biceps, placed on IR in November. Still out.", "starter": true, "source": "https://www.espn.com/nfl/injuries"},
+        {"player": "Trey Moore", "position": "LB", "status": "IR", "injury": "Expected to be designated to return from IR this week but will not play against the Bears.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"}
+      ],
+      "context_notes": [
+        "Jeff Hafley is the Dolphins head coach. Miami has lost four straight, all with McCord starting, including 41-10 at Denver in Week 13 and a Week 12 loss to the Jets.",
+        "Offense is missing De'Von Achane (IR) and possibly Ollie Gordon II and RT Austin Jackson.",
+        "QB decision (Willis vs McCord) is expected late in the week and is the single biggest swing factor for this game.",
+        "Defensive interior is without Zach Sieler (IR)."
+      ],
+      "sources": [
+        "https://www.profootballrumors.com/2026/12/dolphins-to-designate-malik-willis-for-return-qb-could-start-in-week-14",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-return-to-dolphins-practice-this-week",
+        "https://www.cbssports.com/fantasy/football/news/dolphins-malik-willis-slated-to-practice-this-week/",
+        "https://dolphinstalk.com/2026/12/malik-willis-injury-update-dolphins-bears/",
+        "https://www.espn.com/nfl/story/_/id/50445819/dolphins-put-qb-malik-willis-ir-groin-injury",
+        "https://sports.yahoo.com/nfl/articles/dolphins-activate-willis-mccord-slump-223500948.html",
+        "https://sports.yahoo.com/nfl/articles/jeff-hafley-says-ollie-gordon-140451882.html",
+        "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.espn.com/nfl/injuries",
+        "https://sports.yahoo.com/nfl/teams/miami/injuries/",
+        "https://www.miamidolphins.com/team/injury-report/",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.thephinsider.com/miami-dolphins-news/125804/miami-dolphins-news-collection-maslik-willis-injury-update-chicago-bears-preview-denver-broncos-reactions-odds-more"
+      ]
+    },
+    "DEN": {
+      "week13_result": "Won 41-10 vs Miami Dolphins at home (now 9-3, 6-0 at Empower Field). Bo Nix threw for 258 yards and 3 TD. RB RJ Harvey was activated from IR the day before the game.",
+      "qb": {
+        "starter": "Bo Nix",
+        "backup": "unverified",
+        "changed_from_week13": false,
+        "notes": "No injury designation found. Form has been uneven: a career-low 44.7 passer rating in the Week 12 loss to Pittsburgh, then 3 TD vs Miami. Denver's offense is ranked 24th in success rate per SI."
+      },
+      "injuries": [
+        {"player": "RJ Harvey", "position": "RB", "status": "Probable", "injury": "ACTIVATED from IR on Sat Dec 5 (knee, hurt in practice before Week 8, missed four games). Full participant in all Week 13 practices. Returned.", "starter": true, "source": "https://www.denverbroncos.com/news/broncos-activate-rb-rj-harvey-from-ir"},
+        {"player": "Caleb Lohner", "position": "TE", "status": "IR", "injury": "Foot. One listing says Denver had until Dec 9 to activate him or he is out for the season. Outcome not found.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Jonah Elliss", "position": "LB", "status": "IR", "injury": "Ankle. Still on IR.", "starter": false, "source": "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Sai'vion Jones", "position": "DL", "status": "IR", "injury": "Listed on IR in SI and CBS lists (placement date not found, not on last week's carried list).", "starter": false, "source": "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Eyioma Uwazurike", "position": "DL", "status": "IR", "injury": "Still on IR.", "starter": false, "source": "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Frank Crum", "position": "OT", "status": "IR", "injury": "Still on IR per CBS listing.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/den/denver-broncos/injuries/"}
+      ],
+      "context_notes": [
+        "Broncos are about 3.5-point road favorites. Early (1 p.m. ET) kickoff on the East Coast at MetLife Stadium.",
+        "J.K. Dobbins was waived (non-injury settlement) the same week Harvey was activated, so Harvey is in line for a larger role.",
+        "DraftKings Network's Dec 8 report shows no active-roster injuries affecting Denver's lineup. Only reserve-list players are listed.",
+        "Storyline: Jets coach Aaron Glenn faces mentor Sean Payton. The Jets are coming off a bye with 14 days of rest."
+      ],
+      "sources": [
+        "https://www.denverbroncos.com/news/broncos-activate-rb-rj-harvey-from-ir",
+        "https://kdvr.com/sports/denver-broncos/broncos-activate-rb-rj-harvey-ahead-of-dolphins-matchup/",
+        "https://sports.yahoo.com/nfl/articles/broncos-rj-harvey-move-following-225453971.html",
+        "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.cbssports.com/nfl/teams/den/denver-broncos/injuries/",
+        "https://bytewire.news/broncos-3-5-point-favorites-over-jets-in-week-14-as-glenn-faces-mentor-payton/",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
+      ]
+    },
+    "NYJ": {
+      "week13_result": "Bye. Last game was a Week 12 win over the Miami Dolphins (score not retrieved), a second straight win that moved the Jets to 4-8. Rookie EDGE David Bailey hurt his right knee in that game.",
+      "qb": {
+        "starter": "Geno Smith",
+        "backup": "Cade Klubnik",
+        "changed_from_week13": false,
+        "notes": "Verified. Aaron Glenn said Dec 7 that Smith remains the starter for as long as he is healthy and called a question about giving rookie Cade Klubnik (fourth round, Clemson) snaps 'unfair'. Athlon reported Dec 8 that Glenn is sticking with Smith over Klubnik out of the bye. Smith left Week 10 vs Buffalo with an ankle injury that showed no major damage, was off the final Week 11 report and has played since. His contract expires after the season."
+      },
+      "injuries": [
+        {"player": "David Onyemata", "position": "DT", "status": "Questionable", "injury": "ACTIVATED from IR on Tue Dec 8 (groin/core muscle surgery, out since Week 2). Expected to return vs Denver after a 10-game absence. Listed questionable in SI preview.", "starter": true, "source": "https://www.newyorkjets.com/news/jets-activate-dt-david-onyemata-from-injured-reserve-12-08-2026"},
+        {"player": "David Bailey", "position": "EDGE", "status": "Questionable", "injury": "Right knee, hurt Week 12 vs Miami. Imaging was good. Glenn said Dec 8 he would practice and he is expected to play.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/jets-david-bailey-omar-cooper-195941855.html"},
+        {"player": "Omar Cooper Jr.", "position": "WR", "status": "Questionable", "injury": "Reaggravated right ankle (one report adds hip). Practiced Tue Dec 8. Status depends on practice participation this week.", "starter": true, "source": "https://thejetpress.com/aaron-glenn-provides-positive-injury-updates-omar-cooper-jr-david-bailey-01m9bbnaxa6w"},
+        {"player": "T'Vondre Sweat", "position": "DT", "status": "Probable", "injury": "ACTIVATED from IR before the Week 12 Miami game per one report. Returned (no longer absent).", "starter": true, "source": "https://thejetpress.com/david-onyemata-set-make-return-vs-broncos-after-10-game-absence-01m9b58sajvp"},
+        {"player": "Anez Cooper", "position": "OL", "status": "IR", "injury": "21-day practice window opened (on IR since preseason). Not activated.", "starter": false, "source": "https://www.feedzop.com/en-us/news/sports/jets-injury-report-week-14-outlook-vs-broncos"},
+        {"player": "Marcelino McCrary-Ball", "position": "LB", "status": "IR", "injury": "21-day practice window opened (on IR since Week 2). Not activated.", "starter": false, "source": "https://www.feedzop.com/en-us/news/sports/jets-injury-report-week-14-outlook-vs-broncos"},
+        {"player": "Tyler Baron", "position": "EDGE", "status": "PUP", "injury": "Still on a reserve list (one source labels it injured reserve, undisclosed). No practice-window news.", "starter": false, "source": "https://www.feedzop.com/en-us/news/sports/jets-injury-report-week-14-outlook-vs-broncos"}
+      ],
+      "context_notes": [
+        "Jets are coming off the bye with 14 days of rest. Glenn said Dec 8: 'Injury-wise, I like where we're at'. Team site describes them as healthy and refreshed.",
+        "Two-game winning streak (including Week 12 over Miami) after a poor start. Record 4-8.",
+        "Defensive line gets deeper with Onyemata activated and Sweat already back.",
+        "Jets are about 3.5-point home underdogs. Glenn faces his mentor Sean Payton. Safety Reddy Steward was added to the practice squad."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/glenn-geno-smith-will-play-down-stretch",
+        "https://athlonsports.com/nfl/new-york-jets/jets-geno-smith-retains-starting-job-vs-cade-klubnik-prepare-broncos",
+        "https://www.jetnation.com/2026/12/08/jets-news-geno-smith-quarterback-debate-december-8-2026/",
+        "https://sports.yahoo.com/nfl/articles/unfair-qb-aaron-glenn-won-021031238.html",
+        "https://www.newyorkjets.com/news/jets-activate-dt-david-onyemata-from-injured-reserve-12-08-2026",
+        "https://www.newyorkjets.com/news/ahead-of-clash-with-broncos-jets-are-healthy-and-refreshed-12-08-2026",
+        "https://www.profootballrumors.com/2026/12/jets-activate-dt-david-onyemata-from-ir",
+        "https://sports.yahoo.com/nfl/articles/jets-david-bailey-omar-cooper-195941855.html",
+        "https://thejetpress.com/aaron-glenn-provides-positive-injury-updates-omar-cooper-jr-david-bailey-01m9bbnaxa6w",
+        "https://thejetpress.com/david-onyemata-set-make-return-vs-broncos-after-10-game-absence-01m9b58sajvp",
+        "https://www.feedzop.com/en-us/news/sports/jets-injury-report-week-14-outlook-vs-broncos",
+        "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings",
+        "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.espn.com/nfl/story/_/id/50506147/jets-qb-geno-smith-avoided-major-ankle-injury"
+      ]
+    },
+    "IND": {
+      "week13_result": "Bye. Last game was a Week 12 loss to the New York Giants on Nov 29 (score not retrieved). Anthony Richardson went 14 of 25 for 198 yards with an interception in his first start after Daniel Jones was released. Colts are 3-9.",
+      "qb": {
+        "starter": "Anthony Richardson",
+        "backup": "Riley Leonard",
+        "changed_from_week13": false,
+        "notes": "Verified. The Colts released Daniel Jones on Nov 20 after he went 3-8 with a league-high 13 interceptions. Shane Steichen has said Richardson (listed by the team as Anthony Richardson Sr.) remains the starter for the rest of the season. He started Week 12 vs the Giants and the Colts' unofficial Week 14 depth chart lists Richardson, Riley Leonard, Shane Buechele. Per Ian Rapoport (Nov 29) he still has somewhat limited vision in his right eye from the October 2025 orbital fracture. No new injury listing found coming out of the bye."
+      },
+      "injuries": [
+        {"player": "Charvarius Ward", "position": "CB", "status": "Questionable", "injury": "Knee. Did not practice and was inactive in Week 12. ESPN lists questionable with estimated return Dec 13. Statz.ai lists out.", "starter": true, "source": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles"},
+        {"player": "Jalen Travis", "position": "OT", "status": "Questionable", "injury": "Knee. Did not practice and was inactive in Week 12. ESPN lists questionable with estimated return Dec 13. Statz.ai lists out.", "starter": true, "source": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles"},
+        {"player": "Jerry Tillery", "position": "DT", "status": "Questionable", "injury": "Calf. Listed questionable by ESPN and SI.", "starter": false, "source": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles"},
+        {"player": "Will Mallory", "position": "TE", "status": "Questionable", "injury": "Hamstring. Listed questionable by ESPN and SI.", "starter": false, "source": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles"},
+        {"player": "Seth McGowan", "position": "RB", "status": "Questionable", "injury": "Hamstring, hurt vs Houston. Steichen said the rookie 'will miss some time'. Listed questionable by ESPN but may not play.", "starter": false, "source": "https://clutchpoints.com/nfl/indianapolis-colts/colts-news-seth-mcgowan-gets-injury-update-crucial-jonathan-taylor-fantasy-owners"},
+        {"player": "Alec Pierce", "position": "WR", "status": "IR", "injury": "Heel (also described as a partial Achilles tear). On IR since Sept 26. Steichen said Mon Dec 7 he is not expected to practice in Week 14 and no decision has been made on shutting him down. Still out.", "starter": true, "source": "https://www.rotowire.com/football/headlines/alec-pierce-injury-not-on-track-to-practice-this-week-651983"},
+        {"player": "Jaylon Carlies", "position": "LB", "status": "IR", "injury": "Neck. Still on IR.", "starter": false, "source": "https://statz.ai/nfl/teams/indianapolis-colts/injuries"},
+        {"player": "Mo Alie-Cox", "position": "TE", "status": "IR", "injury": "Still on IR per late-November roster-move coverage. No return news.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/colts-announce-roster-moves-ahead-120134978.html"},
+        {"player": "Akeem Davis-Gaither", "position": "LB", "status": "IR", "injury": "Still on IR per late-November roster-move coverage. No return news.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/colts-announce-roster-moves-ahead-120134978.html"},
+        {"player": "Cam Taylor-Britt", "position": "CB", "status": "Probable", "injury": "ACTIVATED from IR (groin) per Colts roster-move coverage around the Week 12 Giants game. Exact date not confirmed. Returned.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/colts-announce-roster-moves-ahead-120134978.html"}
+      ],
+      "context_notes": [
+        "Colts are 3-9 and coming off the bye (14 days rest). Richardson is in audition mode for the final five games after Daniel Jones was released Nov 20.",
+        "Top receiver Alec Pierce remains on IR and is not practicing. CB Charvarius Ward and OT Jalen Travis are trying to return from knee injuries after missing Week 12.",
+        "Betting total is low (around 41) with both teams on non-original starting QBs.",
+        "Offensive coordinator Jim Bob Cooter is calling the Richardson-led offense."
+      ],
+      "sources": [
+        "https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-14-vs-eagles",
+        "https://sports.yahoo.com/articles/eagles-week-14-colts-matchup-191216334.html",
+        "https://www.inquirer.com/eagles/nfl-week-14-colts-anthony-richardson-shane-steichen-jonathan-taylor-20261208.html",
+        "https://bleacherreport.com/articles/25539072-colts-anthony-richardson-reportedly-still-has-limited-vision-eye-injury",
+        "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+        "https://www.si.com/betting/colts-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.rotowire.com/football/headlines/alec-pierce-injury-not-on-track-to-practice-this-week-651983",
+        "https://bytewire.news/colts-alec-pierce-not-expected-to-practice-this-week-return-uncertain/",
+        "https://clutchpoints.com/nfl/indianapolis-colts/colts-news-seth-mcgowan-gets-injury-update-crucial-jonathan-taylor-fantasy-owners",
+        "https://statz.ai/nfl/teams/indianapolis-colts/injuries",
+        "https://sports.yahoo.com/nfl/articles/colts-announce-roster-moves-ahead-120134978.html",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.vegasodds.com/nfl/picks/colts-vs-eagles-prediction-nfl-week-14/"
+      ]
+    },
+    "PHI": {
+      "week13_result": "Lost 39-38 at Arizona Cardinals (Dec 6) to fall to 4-8. Blew a 38-27 lead with about 11 minutes left. Joe Milton III threw two late interceptions to Mack Wilson Sr. and the defense allowed a 91-yard touchdown. LB Jeremiah Trotter Jr. (concussion, first quarter) and CB Riq Woolen (soft-tissue injury, fourth quarter) were hurt. TE Dallas Goedert was inactive.",
+      "qb": {
+        "starter": "Joe Milton III",
+        "backup": "Tanner McKee",
+        "changed_from_week13": false,
+        "notes": "Verified as the expected starter. The odd-looking listing is correct: Jalen Hurts is out indefinitely with deep vein thrombosis and blood clots in his lungs and was reported placed on injured reserve on Saturday (apparently Dec 5). Tanner McKee went 0-3 as the fill-in starter and hurt his ribs in Week 8. Nick Sirianni then switched to Milton (signed off the Cowboys' practice squad) starting Week 9 vs the Giants. Milton has started every game since, including Week 13. Dec 8-9 previews from SI, Yahoo and the Inquirer all treat Milton as the Week 14 starter. No report was found of a change back to McKee after the two late interceptions in Arizona, but Sirianni's own Week 14 comment was not retrieved. McKee is healthy and has been the active backup."
+      },
+      "injuries": [
+        {"player": "Jalen Hurts", "position": "QB", "status": "IR", "injury": "Blood clots (deep vein thrombosis and lung clots), out indefinitely. Reported placed on IR on Saturday (apparently Dec 5). New IR placement. No return timetable.", "starter": true, "source": "https://espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review"},
+        {"player": "Dallas Goedert", "position": "TE", "status": "Questionable", "injury": "Right shoulder. Inactive in Week 13. Week-to-week per Ian Rapoport. Listed questionable by ESPN and SI. Statz.ai lists out.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Lane Johnson", "position": "OT", "status": "IR", "injury": "Foot (Lisfranc-area injury from Week 11 per older reports). No return news found. CBS depth chart lists him Out for Week 14. Fred Johnson has been starting at right tackle. Still out.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/phi/philadelphia-eagles/depth-chart/"},
+        {"player": "Riq Woolen", "position": "CB", "status": "Questionable", "injury": "Soft-tissue injury suffered chasing Reggie Virgil on the 91-yard touchdown in the fourth quarter of Week 13 (per Sirianni). May not play in Week 14.", "starter": true, "source": "https://www.cbssports.com/fantasy/football/news/eagles-riq-woolen-suffers-soft-tissue-injury/"},
+        {"player": "Jeremiah Trotter Jr.", "position": "LB", "status": "Questionable", "injury": "Concussion protocol after a first-quarter tackle in Week 13. Must clear all five steps to play.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"},
+        {"player": "Jonathan Jones", "position": "CB", "status": "Questionable", "injury": "Ankle. Reported nearing a return. Listed questionable by ESPN and SI.", "starter": true, "source": "https://www.si.com/betting/colts-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"},
+        {"player": "Marcus Epps", "position": "S", "status": "Questionable", "injury": "Injury not specified. Listed questionable by ESPN and SI. Statz.ai lists out.", "starter": false, "source": "https://www.si.com/betting/colts-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"}
+      ],
+      "context_notes": [
+        "Eagles are 4-8 and on their third starting quarterback of the season. Milton has been productive (331 yards, 3 pass TD and a rush TD in the game before Arizona) but turnover-prone late in Week 13.",
+        "Vic Fangio's defense collapsed in Arizona (39 points allowed to a first-time starter, Kedon Slovis) and the secondary is banged up: Woolen, Jonathan Jones and Epps are all questionable.",
+        "Off-field noise around Jalen Hurts (reports of him seeking legal counsel and an NFLPA review related to his medical situation).",
+        "Saquon Barkley was limited early in Week 13 but removed from the injury report on Fri Dec 4. Colts arrive on 14 days of rest."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals",
+        "https://www.cbsnews.com/philadelphia/news/eagles-vs-cardinals-score-week-13/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-break-home-losing-streak-defeat-eagles-39-38",
+        "https://www.philadelphiaeagles.com/news/game-recap-eagles-at-cardinals-2026-nfl-week-13-joe-milton-devonta-smith-trey-mcbride-budda-baker",
+        "https://espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
+        "https://particle.news/story/joe-milton-takes-over-as-eagles-starter-as-jalen-hurts-remains-out-with-blood-clots",
+        "https://www.inquirer.com/eagles/sirianni-quarterback-change-tanner-mckee-joe-milton-20261106.html",
+        "https://www.inquirer.com/eagles/nfl-week-14-colts-anthony-richardson-shane-steichen-jonathan-taylor-20261208.html",
+        "https://www.si.com/betting/colts-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+        "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.cbssports.com/fantasy/football/news/eagles-riq-woolen-suffers-soft-tissue-injury/",
+        "https://www.cbssports.com/nfl/teams/phi/philadelphia-eagles/depth-chart/",
+        "https://www.nbcsports.com/nfl/lane-johnson/3745/news",
+        "https://sports.yahoo.com/nfl/articles/jalen-hurts-legal-news-surfaces-195453117.html",
+        "https://sports.yahoo.com/articles/eagles-week-14-colts-matchup-191216334.html"
+      ]
+    }
+  }
+}
