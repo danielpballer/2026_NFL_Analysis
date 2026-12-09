@@ -1,0 +1,894 @@
+{
+  "collected_on": "2026-12-09",
+  "search_calls_used": 32,
+  "unverified": [
+    "ALL TEAMS: no official Week 14 practice report was visible at collection time (Wed Dec 9 reports not yet published, PIT and JAX play Monday so their first report is due Thu Dec 10). Every Questionable/Probable tag below is provisional, built from coach comments and aggregator listings dated Dec 6-8, not an official game designation.",
+    "ALL TEAMS: carry-over IR/PUP players flagged 'UNVERIFIED carry-over' had no Dec 2+ news in any search result. They are presumed still on IR/PUP, not confirmed. Their starter flags are best guesses.",
+    "LA: backup QB name not confirmed in any result.",
+    "LA: replacement kicker while Blake Grupe is on IR not confirmed.",
+    "LA: Coleman Shelton status conflicts across sources (Questionable / TBD / Out). Only firm fact is McVay said he returns to practice this week.",
+    "LA: Omar Speights knee (MCL) severity and Kyren Williams turf toe status come from one aggregator (DraftKings Network, Dec 8) listed as TBD.",
+    "LA: no update found for Bill Murray, Blake Grupe, Davis Allen, Dean Connors, Dylan McMahon, Jaylen Watson, Justin Dedich, Keagen Trost, Keir Thomas, Poona Ford, Terrance Ferguson.",
+    "SF: Mac Jones ankle - confirmed ACTIVE as the backup in Week 13 (Dec 6) after three limited practices, but no Dec 7+ update on his health was found.",
+    "SF: Brock Purdy Week 14 practice status not yet available (described as healthy after a 4-TD game, first practice is Wed Dec 9).",
+    "SF: CJ West was on our Week 13 absent list as IR but he PLAYED at the Giants on Dec 6 and tore his right MCL there. His activation date and whether he has been put back on IR were not seen.",
+    "SF: Malik Mustapha IR placement not confirmed (fractured forearm, surgery, 4-6 weeks).",
+    "SF: Deebo Samuel and Dominick Puni - Shanahan said Mon Dec 7 it was too early to tell. Wednesday practice result not seen.",
+    "SF: no update found for Alfred Collins, Christian Kirk, Colton McKivitz, Gracen Halton, Nate Hobbs.",
+    "BUF: backup QB name not confirmed.",
+    "BUF: whether Joshua Palmer's 21-day window was opened on Wed Dec 9 is unknown (Brady declined to open it Dec 2, ESPN shows an estimated return of Dec 13).",
+    "BUF: Christian Benford (groin) and Terrel Bernard (evaluated in-game Dec 6, injury unspecified) lack detail. O'Cyrus Torrence and Greg Rousseau Week 14 practice status not seen.",
+    "GB: backup QB name not confirmed.",
+    "GB: a packers.com snippet showing Jordan Love 'left shoulder, FP-FP-FP, no status' appears to be a stale prior-season page and was DISCARDED. No 2026 source reports a Love injury.",
+    "GB: Jonathan Ford activation not yet confirmed (designated to return Dec 2, roster spot opened Dec 8).",
+    "GB: Aaron Banks (elbow) and Kevin Zeitler (back/ankle) availability open. Christian Watson was in concussion protocol in Week 13 and his current status was not found.",
+    "GB: Lukas Van Ness, Keisean Nixon, Javon Bullard, Zaire Franklin 'questionable' tags come from the ESPN game page and may be leftover Week 13 listings.",
+    "GB: Week 13 venue (home or away vs New Orleans) not confirmed. No update found for Chris Brooks, Collin Oliver, Javon Hargrave, Luke Musgrave.",
+    "PIT: no explicit Dec 7+ quote from Mike McCarthy naming Mason Rudolph the Week 14 starter was found, but every preview treats him as the starter, Rodgers was released Nov 25 and Rudolph is 2-0.",
+    "PIT: backup QB order (Will Howard vs Drew Allar) not confirmed.",
+    "PIT: Jack Sawyer (knee) and Brandin Echols (quadriceps) listed Out by Statz, Questionable by ESPN, TBD by DraftKings.",
+    "PIT: Alex Highsmith, Cole Holcomb, Michael Pittman Jr., Pat Freiermuth appear as questionable on the ESPN game page with no injury detail and no date - possibly leftover Week 13 listings.",
+    "PIT: nothing found on T.J. Watt. No update found for Daequan Hardy, Jack Driscoll, Logan Lee, Sebastian Joseph-Day, Donte Kent. Mason McCormick shows on ESPN's transaction log as placed on IR with no return reported.",
+    "JAX: backup QB name not confirmed.",
+    "JAX: Cole Van Lanen knee severity unknown (left Dec 6 game in Q3, a Heavy headline says the Jaguars 'lost another left tackle'). Week 14 left tackle not confirmed (Patrick Mekari is the third option).",
+    "JAX: Parker Washington, Brenton Strange, Bhayshul Tuten listed Questionable by ESPN but Out by Statz. All three missed Week 13.",
+    "JAX: Trevor Lawrence interception count vs Chicago differs by source (team game report implies 1, Yahoo says 3).",
+    "JAX: Anton Harrison torn right ACL / season-ending comes from a single source (DraftKings Network). No update found for B.J. Green II, DaVon Hamilton, Eric Murray, Zach Durfee.",
+    "JAX: Week 13 venue (home or away vs Chicago) not confirmed."
+  ],
+  "teams": {
+    "LA": {
+      "week13_result": "Lost 17-10 to Kansas City on Thursday Night Football (Dec 3) at SoFi Stadium, ending a five-game win streak (now 7-5). Offense stalled, Stafford took a hard first-half hit on his right shoulder but did not miss a snap, Myles Garrett hurt both hamstrings and P Ethan Evans sprained a knee.",
+      "qb": {
+        "starter": "Matthew Stafford",
+        "backup": "Unverified (not named in any search result)",
+        "changed_from_week13": false,
+        "notes": "Stafford started and finished Week 13. Took a hard fall on his right shoulder vs KC. Team update (therams.com) says he 'felt good today' and had no tests or evaluations, and ESPN's Sarah Barshop reports he expects to play at SF. One outlet (The Big Lead) had said further evaluation was planned, which the team update contradicts. Wednesday Dec 9 practice status not yet seen. Schedule-file listing of Stafford looks correct."
+      },
+      "injuries": [
+        {
+          "player": "Davante Adams",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Hamstring (ruptured Week 6 vs Arizona, clean-up procedure). NOT activated. McVay said Mon Dec 7 the Rams will not open his 21-day practice window this week, so he is out at SF. Reported target is mid-December (Week 15 vs Dallas at the earliest).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html"
+        },
+        {
+          "player": "Puka Nacua",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Right knee MCL surgery plus toe (hurt Week 9 vs Washington). Still on IR. Reported as likely out for the rest of the 2026 season.",
+          "starter": true,
+          "source": "https://www.nfl.com/news/rams-wr-puka-nacua-likely-out-for-season-knee-surgery"
+        },
+        {
+          "player": "Myles Garrett",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Hamstring sprain (both legs, Week 13 vs KC Dec 3). Team called him week-to-week but McVay said Mon Dec 7 he expects Garrett to play at SF. Practice workload to be managed Wed-Fri. No official designation yet.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/rams/onsi/rams-davante-adams-practice-window-myles-garrett-49ers-injury-update"
+        },
+        {
+          "player": "Matthew Stafford",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Right shoulder (hard hit Week 13 vs KC Dec 3). Did not miss a snap, no tests per team, expects to play. No official designation yet.",
+          "starter": true,
+          "source": "https://www.therams.com/news/injury-updates-rams-chiefs-myles-garrett-week-to-week-with-hamstring-sprain-matthew-stafford-felt-good-today-and-didn-t-have-any-test-or-evaluations-ethan-evans-sustained-knee-sprain"
+        },
+        {
+          "player": "Ethan Evans",
+          "position": "P",
+          "status": "IR",
+          "injury": "Knee sprain (Week 13 vs KC). NEW: placed on IR Tue Dec 8, must miss at least four games. Bryce Baringer signed to the 53 as the replacement punter.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/rams-officially-place-p-ethan-194302039.html"
+        },
+        {
+          "player": "Coleman Shelton",
+          "position": "C",
+          "status": "Questionable",
+          "injury": "Hamstring strain (was Out in Week 13). McVay said Dec 7 he returns to practice this week. Sources conflict on game status (Questionable / TBD / Out) and there is no guarantee he is ready to start.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/rams-myles-garrett-coleman-shelton-175227412.html"
+        },
+        {
+          "player": "Omar Speights",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Knee (MCL). Listed TBD on Dec 8, may not practice but not ruled out for SF. Single-source.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "Turf toe. Limited in practice all of Week 13, played 57 percent of snaps vs KC with only four carries. Listed TBD on Dec 8. Single-source.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Dylan McMahon",
+          "position": "C",
+          "status": "IR",
+          "injury": "Placed on IR Nov 17 per NFLTradeRumors. No activation reported. Presumed still on IR.",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-announced-four-roster-moves/"
+        },
+        {
+          "player": "Blake Grupe",
+          "position": "K",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR. Role and replacement kicker not confirmed.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Poona Ford",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Jaylen Watson",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Terrance Ferguson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Davis Allen",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Bill Murray",
+          "position": "G",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Justin Dedich",
+          "position": "G",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Keagen Trost",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Keir Thomas",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Dean Connors",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Rams are 7-5 after the TNF loss and get 10 days of rest before visiting the 11-1 49ers (Sun Dec 13, 4:25 pm ET, Levi's Stadium). Described as a must-have game for their playoff position.",
+        "Receiver room is depleted: Davante Adams (IR, not activated) and Puka Nacua (IR, likely season-ending) are both out again. The offense managed 10 points vs KC.",
+        "Specialist turnover: punter Ethan Evans went on IR Dec 8 and Bryce Baringer (off the Giants practice squad) was signed. Kicker Blake Grupe was already carried on IR, so the kicking operation may have a new punter/holder. Replacement kicker not confirmed.",
+        "Center: Coleman Shelton (hamstring) returns to practice but is not assured of starting, and backup C Dylan McMahon is on IR. Interior line may stay reshuffled.",
+        "Myles Garrett (acquired from Cleveland) is the key defensive variable: week-to-week on paper with hamstring sprains in both legs, but coach and player both say he will play."
+      ],
+      "sources": [
+        "https://www.therams.com/news/game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football",
+        "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+        "https://www.therams.com/news/injury-updates-rams-chiefs-myles-garrett-week-to-week-with-hamstring-sprain-matthew-stafford-felt-good-today-and-didn-t-have-any-test-or-evaluations-ethan-evans-sustained-knee-sprain",
+        "https://www.thebiglead.com/matthew-stafford-myles-garrett-injuries-rams-loss-chiefs-tnf-week-13/",
+        "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html",
+        "https://www.si.com/nfl/rams/onsi/rams-davante-adams-practice-window-myles-garrett-49ers-injury-update",
+        "https://www.turfshowtimes.com/los-angeles-rams-injuries/156852/rams-myles-garrett-injury-hamstring",
+        "https://sports.yahoo.com/nfl/articles/rams-myles-garrett-coleman-shelton-175227412.html",
+        "https://sports.yahoo.com/nfl/articles/rams-officially-place-p-ethan-194302039.html",
+        "https://www.nfl.com/news/rams-wr-puka-nacua-likely-out-for-season-knee-surgery",
+        "https://www.espn.com/nfl/story/_/id/50466270/rams-wide-receiver-puka-nacua-ir-knee-toe-injuries",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.si.com/betting/rams-vs-49ers-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99p4g82e0",
+        "https://nfltraderumors.co/rams-announced-four-roster-moves/"
+      ]
+    },
+    "SF": {
+      "week13_result": "Won 33-23 at the New York Giants (Sun Dec 6) to move to 11-1. Brock Purdy returned from his ankle injury and went 25 of 34 for 308 yards and 4 TDs. S Malik Mustapha (fractured right forearm) and DT CJ West (torn right MCL) were hurt in the game. Deebo Samuel and Dominick Puni did not play.",
+      "qb": {
+        "starter": "Brock Purdy",
+        "backup": "Mac Jones",
+        "changed_from_week13": false,
+        "notes": "CONFIRMED: Purdy started Week 13 at the Giants (the 49ers' inactives release listed him active, final injury report cleared him to start). Timeline: Purdy hurt his ankle in Week 11 vs Minnesota and missed the Week 12 win over Seattle (20-17), which Mac Jones started. Both QBs were limited in Week 13 practice with ankle injuries. Purdy returned Dec 6 (less than 48 hours after the birth of his second child) and threw 4 TDs. Rams beat site Turf Show Times expects a healthy Purdy in Week 14. Mac Jones was listed questionable (ankle) but was ACTIVE as the backup on Dec 6 after three limited practices, with Shanahan saying the ankle improved each day. No Dec 7+ update on Jones and no Week 14 practice report yet."
+      },
+      "injuries": [
+        {
+          "player": "Brock Purdy",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Ankle (Week 11 vs MIN, missed Week 12). Returned and played the full Week 13 game Dec 6 with 308 yards and 4 TDs. Described as healthy. Week 14 practice status not yet seen.",
+          "starter": true,
+          "source": "https://www.turfshowtimes.com/los-angeles-rams-news/156745/rams-49ers-purdy-giants-injury-stafford"
+        },
+        {
+          "player": "Mac Jones",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Ankle. Limited all three Week 13 practices, listed questionable, then active as the No. 2 QB at the Giants Dec 6. No update since.",
+          "starter": false,
+          "source": "https://www.49ers.com/news/brock-purdy-mike-evans-active-vs-giants-week-13-inactives-sfvsnyg"
+        },
+        {
+          "player": "Malik Mustapha",
+          "position": "S",
+          "status": "Out",
+          "injury": "NEW: fractured right forearm (Week 13 at NYG Dec 6). Surgery scheduled, Shanahan says 4-6 weeks and it will not end his season. IR placement not yet confirmed.",
+          "starter": true,
+          "source": "https://www.49erswebzone.com/articles/205898-injury-updates-shanahan-shares-mustapha/"
+        },
+        {
+          "player": "CJ West",
+          "position": "DT",
+          "status": "Out",
+          "injury": "NEW: torn right MCL (Week 13 at NYG Dec 6), no surgery, expected to miss 3-4 weeks (back around Week 16-17). He was on our Week 13 list as IR but played Dec 6, so he had been activated. Whether he returned to IR is not confirmed.",
+          "starter": false,
+          "source": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/cj-west-malik-mustapha-injury/1986626/"
+        },
+        {
+          "player": "Deebo Samuel",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Shoulder (Week 12 vs Seattle). Missed Week 13 and has not practiced since. Shanahan Mon Dec 7: too early to tell, he could not have practiced that day, to be evaluated through the week.",
+          "starter": true,
+          "source": "https://sactownsports.com/nfl/san-francisco-49ers/deebo-samuel-rams"
+        },
+        {
+          "player": "Dominick Puni",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Knee bone bruise. Missed Week 13 at NYG. Shanahan Dec 7: too early to tell whether he returns to practice this week, team is hopeful.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/49ers-share-latest-deebo-samuel-004203568.html"
+        },
+        {
+          "player": "Ricky Pearsall",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Knee. Still on IR, reported out for the entire 2026 season.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "De'Zhaun Stribling",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Ankle. Still listed on IR as of Dec 8 aggregator reports. No activation reported.",
+          "starter": false,
+          "source": "https://www.49erswebzone.com/articles/205758-49ers-brock-limited-wednesday-practice/"
+        },
+        {
+          "player": "Colton McKivitz",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Christian Kirk",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Nate Hobbs",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Alfred Collins",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Gracen Halton",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "49ers are 11-1 and No. 1 in multiple Week 14 power rankings. Purdy is the MVP favorite in DAZN's tracker after the 4-TD return.",
+        "Quarterback room is settled for now: Purdy started and finished Week 13, Mac Jones dressed as the backup despite his own ankle issue. The risk is that both carried ankle injuries into last week and neither has a Week 14 practice status yet.",
+        "Defensive interior and safety depth took hits at the Giants: CJ West (MCL, 3-4 weeks) joins Alfred Collins and Gracen Halton as unavailable DTs, and starting S Malik Mustapha (forearm surgery) is out 4-6 weeks.",
+        "Offense may again be without WR Deebo Samuel (shoulder, no practice since Week 12) and RG Dominick Puni (knee), with RT Colton McKivitz still carried on IR, so the right side of the line is patched. Mike Evans was active in Week 13.",
+        "DL DeForest Buckner (stinger) was questionable last week but played at the Giants. No Week 14 concern reported."
+      ],
+      "sources": [
+        "https://www.dazn.com/en-CA/news/football/nfl-week-14-awards-tracker-purdy-mvp-burrow/txvjiunqo7xp1fr1clxfuyojb",
+        "https://www.thebiglead.com/week-14-nfc-power-rankings-49ers-bears-brock-purdy/",
+        "https://www.dazn.com/en-US/news/football/nfl-power-rankings-week-14-2026-49ers-bears-broncos-patriots/1oyiqmggibi821sm4iox7jjvth",
+        "https://www.turfshowtimes.com/los-angeles-rams-news/156745/rams-49ers-purdy-giants-injury-stafford",
+        "https://www.49ers.com/news/brock-purdy-mike-evans-active-vs-giants-week-13-inactives-sfvsnyg",
+        "https://www.49erswebzone.com/articles/205829-giants-injury-report-cleared-sunday/",
+        "https://www.rotowire.com/football/headlines/mac-jones-news-suiting-up-as-backup-in-week-13-651652",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/mac-jones-ankle-questionable-for-backup-duties",
+        "https://www.49erswebzone.com/articles/205758-49ers-brock-limited-wednesday-practice/",
+        "https://www.49erswebzone.com/articles/205898-injury-updates-shanahan-shares-mustapha/",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/cj-west-malik-mustapha-injury/1986626/",
+        "https://sactownsports.com/nfl/san-francisco-49ers/deebo-samuel-rams",
+        "https://sports.yahoo.com/nfl/articles/49ers-share-latest-deebo-samuel-004203568.html",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      ]
+    },
+    "BUF": {
+      "week13_result": "Lost 26-24 at New England (Sun Dec 6), an upset that dropped Buffalo to 10-2 (still the AFC No. 1 seed). The Bills failed on two Josh Allen sneaks with the game on the line and blamed another slow offensive start. G O'Cyrus Torrence left the stadium in a walking boot and DE Greg Rousseau played through a knee injury.",
+      "qb": {
+        "starter": "Josh Allen",
+        "backup": "Unverified (not named in any search result)",
+        "changed_from_week13": false,
+        "notes": "No injury reported for Allen in any Dec 6-8 source. He started and finished Week 13 and is three TD passes from tying Jim Kelly's franchise record. Schedule-file listing looks correct."
+      },
+      "injuries": [
+        {
+          "player": "O'Cyrus Torrence",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Right ankle. Played every snap at NE Dec 6 but was seen in a walking boot afterward. Appears to be the same ankle hurt in Week 11 and managed in practice last week. Week 14 status open.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/bills/onsi/injuries-bills-week-14-outlook-concern-for-two-starters-emerges-after-loss-to-patriots"
+        },
+        {
+          "player": "Greg Rousseau",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Knee (Week 13 at NE Dec 6). Came up hobbled, finished the game (sack, two QB hits) and said afterward he hurt the knee. Week 14 availability described as up in the air.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/bills/onsi/greg-rousseau-injury-update-bills-star-week-14-status-question"
+        },
+        {
+          "player": "Christian Benford",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Groin. Was questionable entering Week 13, played, and may have aggravated pre-existing issues per the Dec 6 Banged Up Bills review. No Week 14 practice status yet.",
+          "starter": true,
+          "source": "https://bangedupbills.com/2026/12/06/buffalo-bills-vs-new-england-patriots-week-13-injury-review/"
+        },
+        {
+          "player": "Dalton Kincaid",
+          "position": "TE",
+          "status": "Probable",
+          "injury": "Head evaluation after a hard hit from Robert Spillane at NE Dec 6. Cleared and returned to the game.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+        },
+        {
+          "player": "Joshua Palmer",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Right hamstring (hurt Nov 1 vs Baltimore, IR Nov 9). STILL OUT as of last report: Joe Brady said Wed Dec 2 the 21-day window would not be opened and he is week-to-week. ESPN shows an estimated return of Dec 13 but no window opening has been reported.",
+          "starter": false,
+          "source": "https://www.si.com/nfl/bills/onsi/players-josh-palmer-bills-seem-in-no-hurry-to-activate-free-agent-bust-wr-from-injured-reserve"
+        }
+      ],
+      "context_notes": [
+        "Bills (10-2) still hold the AFC top seed but come off a late-game loss in which short-yardage (two failed Allen sneaks) and slow starts were the stated problems.",
+        "Sunday Night Football at Lambeau Field (Dec 13, 8:20 pm ET) against the 7-5 Packers, a second straight road game.",
+        "Offensive line watch: starting guard O'Cyrus Torrence in a walking boot. Defensive front watch: Greg Rousseau's knee. LB Terrel Bernard was also evaluated during the Patriots game (details not found).",
+        "Head coach is Joe Brady. Receiver depth remains thin with Joshua Palmer on IR and the team in no hurry to activate him."
+      ],
+      "sources": [
+        "https://www.washingtonpost.com/sports/nfl/2026/12/07/bills-analysis-week-13/83d7092e-f296-11f1-86fa-1c77a3d526b5_story.html",
+        "https://www.si.com/nfl/bills/onsi/injuries-bills-week-14-outlook-concern-for-two-starters-emerges-after-loss-to-patriots",
+        "https://www.si.com/nfl/bills/onsi/greg-rousseau-injury-update-bills-star-week-14-status-question",
+        "https://bangedupbills.com/2026/12/06/buffalo-bills-vs-new-england-patriots-week-13-injury-review/",
+        "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
+        "https://www.si.com/nfl/bills/onsi/players-josh-palmer-bills-seem-in-no-hurry-to-activate-free-agent-bust-wr-from-injured-reserve",
+        "https://www.cbssports.com/fantasy/football/news/bills-joshua-palmer-will-not-practice-this-week/",
+        "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+        "https://www.foxsports.com/nfl/week-14-buffalo-bills-vs-green-bay-packers-dec-13-2026-game-boxscore-11324",
+        "https://espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses"
+      ]
+    },
+    "GB": {
+      "week13_result": "Beat New Orleans 33-20 (Sun Dec 6) to reach 7-5. Aaron Banks made his first career start at right guard (Kevin Zeitler inactive) and left in the third quarter with an elbow injury. Travis Glover finished at right guard.",
+      "qb": {
+        "starter": "Jordan Love",
+        "backup": "Unverified (not named in any search result)",
+        "changed_from_week13": false,
+        "notes": "No 2026 source reports a Love injury or any QB change. A packers.com snippet showing a left-shoulder listing with full practices appears to be a stale prior-season page and was discarded. Schedule-file listing looks correct."
+      },
+      "injuries": [
+        {
+          "player": "Aaron Banks",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Elbow (Week 13 vs NO Dec 6, left in Q3). Reported as a short-term injury but local coverage asks whether he could miss more time. No Week 14 practice status yet.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/aaron-banks-short-term-elbow-214453475.html"
+        },
+        {
+          "player": "Kevin Zeitler",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Back and ankle. Has not played since aggravating the ankle in Week 12 vs the Rams. LaFleur said Dec 7 he is close. CBS lists him questionable for Week 14 as of Dec 7.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/gb/green-bay-packers/injuries/"
+        },
+        {
+          "player": "Jonathan Ford",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Calf (IR since Oct 17). Designated to return and practicing since Dec 2. LaFleur said Dec 7 he hopes to activate him for the Bills game, and the Dec 8 release of Mekhi Becton opened a roster spot. Activation NOT yet confirmed.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/packers-release-lineman-mekhi-becton-220536854.html"
+        },
+        {
+          "player": "Jayden Reed",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Neck injury (Week 12, Thanksgiving Eve). Still on IR, reported out for the rest of the season.",
+          "starter": true,
+          "source": "https://www.profootballnetwork.com/what-happened-jayden-reed-packers-week-12-2026-thanksgiving-eve/"
+        },
+        {
+          "player": "Edgerrin Cooper",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Ruptured Achilles (Week 4 vs Tampa Bay, Oct 4). Still on IR, out for the season.",
+          "starter": true,
+          "source": "https://www.sharpfootballanalysis.com/analysis/nfl-injury-report-ir-tracker/"
+        },
+        {
+          "player": "Lukas Van Ness",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Toe. Listed questionable on the ESPN Bills-Packers game page (was DNP on Thu of Week 13). May be a leftover Week 13 listing.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
+        },
+        {
+          "player": "Keisean Nixon",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Foot. Listed questionable on the ESPN Bills-Packers game page. May be a leftover Week 13 listing.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
+        },
+        {
+          "player": "Javon Bullard",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Neck. Added to the injury report Thu of Week 13 and listed questionable on the ESPN Bills-Packers game page. May be a leftover Week 13 listing.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
+        },
+        {
+          "player": "Zaire Franklin",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Shin. Limited in Week 13 practice and listed questionable on the ESPN Bills-Packers game page. May be a leftover Week 13 listing.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
+        },
+        {
+          "player": "Javon Hargrave",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Collin Oliver",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Chris Brooks",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Luke Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on PUP.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Right guard is a revolving door: Kevin Zeitler (back/ankle) has been out since Week 12, his replacement Aaron Banks hurt an elbow vs New Orleans, and Travis Glover finished the game there. SI flags the interior line vs Buffalo's front as a mismatch.",
+        "Roster move: Packers released OL Mekhi Becton on Tue Dec 8 after about two months, likely to make room to activate DT Jonathan Ford from IR for the Bills game.",
+        "Packers are 7-5 and described locally as having their backs against the wall. They host the 10-2 Bills on Sunday Night Football (Dec 13, 8:20 pm ET) at Lambeau Field.",
+        "Receiver corps: Jayden Reed is out for the year (neck). Christian Watson was in concussion protocol during Week 13 prep and his current status was not found. Matthew Golden had an ankle issue in Week 13 prep.",
+        "Defense is without LB Edgerrin Cooper (Achilles, season). Micah Parsons and Zaire Franklin were limited in Week 13 practice but played."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
+        "https://athlonsports.com/nfl/packers-rg-aaron-banks-leaves-vs-saints-with-elbow-injury",
+        "https://sports.yahoo.com/nfl/articles/aaron-banks-short-term-elbow-214453475.html",
+        "https://sports.yahoo.com/nfl/articles/could-packers-g-aaron-banks-232040650.html",
+        "https://www.acmepackingcompany.com/green-bay-packers-news/90765/packers-release-ol-mekhi-becton",
+        "https://sports.yahoo.com/nfl/articles/packers-release-lineman-mekhi-becton-220536854.html",
+        "https://www.profootballnetwork.com/what-happened-jayden-reed-packers-week-12-2026-thanksgiving-eve/",
+        "https://www.sharpfootballanalysis.com/analysis/nfl-injury-report-ir-tracker/",
+        "https://www.cbssports.com/nfl/teams/gb/green-bay-packers/injuries/",
+        "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+        "https://www.si.com/nfl/packers/onsi/packers-bills-matchups-green-bay-will-have-to-overcome-two-mismatches",
+        "https://sports.yahoo.com/nfl/articles/packers-first-injury-report-week-221605839.html",
+        "https://www.si.com/nfl/packers/onsi/with-backs-against-the-wall-several-packers-starters-getting-healthy"
+      ]
+    },
+    "PIT": {
+      "week13_result": "Beat Houston 13-10 on Sunday Night Football (Dec 6) on Chris Boswell's 32-yard field goal as time expired. Now 8-4 and tied with Cincinnati atop the AFC North. Mason Rudolph went 20 of 29 for 286 yards, 1 TD and 1 INT. RB Rico Dowdle left in the first quarter with a concussion.",
+      "qb": {
+        "starter": "Mason Rudolph",
+        "backup": "Will Howard or Drew Allar (order unverified)",
+        "changed_from_week13": false,
+        "notes": "CONFIRMED context: the Steelers benched Aaron Rodgers on Nov 24 and released him Nov 25. Rudolph started the Black Friday win over Denver and the Week 13 win over Houston and is 2-0. Every Week 14 preview (Dimers, Yahoo, Behind the Steel Curtain) treats him as the starter at Jacksonville. No Dec 7+ quote from head coach Mike McCarthy explicitly naming him for Week 14 was found, and no Rudolph injury is reported. Howard and Allar were the other QBs on the roster at the start of the season. Schedule-file listing looks correct, and the Rodgers explanation checks out."
+      },
+      "injuries": [
+        {
+          "player": "Rico Dowdle",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Concussion (Week 13 vs HOU Dec 6, first quarter, ruled out). In the protocol and must clear all five steps before Monday. Eight days between games helps. Lew Nichols is next behind Jaylen Warren.",
+          "starter": false,
+          "source": "https://www.yardbarker.com/nfl/articles/steelers_rb_rico_dowdle_in_concussion_protocol_ahead_of_jaguars_game/s1_17615_44679862"
+        },
+        {
+          "player": "DeShon Elliott",
+          "position": "S",
+          "status": "IR",
+          "injury": "Recurring knee problem. Officially placed on IR Thu Dec 3. Expected to miss the rest of the season.",
+          "starter": true,
+          "source": "https://steelersdepot.com/2026/12/steelers-officially-place-ss-deshon-elliott-on-injured-reserve/"
+        },
+        {
+          "player": "Derrick Harmon",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Foot. Placed on IR Tue Dec 1. Gerry Dulac reports he could miss the rest of 2026. Esezi Otomewo promoted to take his roster spot.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/steelers-elevate-veteran-defender-active-211526758.html"
+        },
+        {
+          "player": "Gennings Dunker",
+          "position": "G",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Sat Dec 5 (was on our Week 13 absent list). Now on the 53-man roster. No current injury reported.",
+          "starter": false,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir"
+        },
+        {
+          "player": "Jack Sawyer",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Knee. Sources conflict: Statz lists Out, ESPN lists Questionable, DraftKings (Dec 8) lists TBD, and Yahoo says his status is still unknown. Team waived OLB K.J. Henry on Dec 8 anyway.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/steelers-release-edge-rusher-jaguars-211552369.html"
+        },
+        {
+          "player": "Brandin Echols",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Quadriceps. Sources conflict: Statz lists Out, ESPN lists Questionable, DraftKings (Dec 8) lists TBD.",
+          "starter": false,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Alex Highsmith",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the ESPN Steelers-Jaguars game page. Injury not specified in the snippet and listing may be left over from Week 13.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+        },
+        {
+          "player": "Cole Holcomb",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the ESPN Steelers-Jaguars game page. Injury not specified in the snippet and listing may be left over from Week 13.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+        },
+        {
+          "player": "Michael Pittman Jr.",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Listed questionable on the ESPN game page with no injury detail. He played Dec 6 and caught the game-sealing third-down pass, so this may be a leftover Week 13 listing.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+        },
+        {
+          "player": "Pat Freiermuth",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Listed questionable on the ESPN game page with no injury detail. May be a leftover Week 13 listing.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars"
+        },
+        {
+          "player": "Mason McCormick",
+          "position": "G",
+          "status": "IR",
+          "injury": "Carry-over. ESPN transaction log shows him placed on IR and no return has been reported. Presumed still on IR.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/pit/pittsburgh-steelers"
+        },
+        {
+          "player": "Sebastian Joseph-Day",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Logan Lee",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Jack Driscoll",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Daequan Hardy",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Donte Kent",
+          "position": "CB",
+          "status": "PUP",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on PUP.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "QB change context: Aaron Rodgers was benched Nov 24 and released Nov 25. Mason Rudolph is 2-0 since (Denver on Black Friday, Houston 13-10). Head coach is Mike McCarthy. The defense carried the Houston win.",
+        "Both teams are 8-4 division leaders on eight days of rest. The winner is positioned for the AFC No. 3 seed. Jacksonville is favored by about 7 at EverBank Stadium (Mon Dec 14, 8:15 pm ET).",
+        "Defensive line and secondary attrition: DT Derrick Harmon (foot, IR Dec 1) and S DeShon Elliott (knee, IR Dec 3) are both likely done for the year, with Esezi Otomewo promoted and Sebastian Castro elevated last week.",
+        "Roster moves: OG Gennings Dunker activated from IR Dec 5. OLB K.J. Henry waived Dec 8 even though rookie Jack Sawyer's knee status is unresolved.",
+        "Backfield: Rico Dowdle is in concussion protocol, leaving Jaylen Warren with Lew Nichols behind him if Dowdle is not cleared."
+      ],
+      "sources": [
+        "https://www.washingtonpost.com/sports/nfl/2026/12/06/texans-steelers-score/e168ba38-f1f6-11f1-86fa-1c77a3d526b5_story.html",
+        "https://www.wtae.com/article/steelers-texans-recap/74628883",
+        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-injury-recap-backfield-takes-blow-against-texans",
+        "https://www.yardbarker.com/nfl/articles/steelers_rb_rico_dowdle_in_concussion_protocol_ahead_of_jaguars_game/s1_17615_44679862",
+        "https://steelersdepot.com/2026/12/steelers-officially-place-ss-deshon-elliott-on-injured-reserve/",
+        "https://sports.yahoo.com/nfl/articles/steelers-elevate-veteran-defender-active-211526758.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir",
+        "https://sports.yahoo.com/nfl/articles/steelers-release-edge-rusher-jaguars-211552369.html",
+        "https://www.espn.com/nfl/team/transactions/_/name/pit/pittsburgh-steelers",
+        "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+        "https://legionreport.com/steelers-vs-jaguars/",
+        "https://statz.ai/nfl/games/1063/steelers-at-jaguars",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://www.dimers.com/nfl/news/mason-rudolph-projections-steelers-jaguars-mnf-week-14",
+        "https://sports.yahoo.com/nfl/articles/jaguars-wont-facing-aaron-rodgers-200623337.html",
+        "https://wisevoter.com/world/us/pa/pittsburgh/2026/11/25/steelers-expected-release-aaron-rodgers",
+        "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179206/steelers-week-14-power-rankings-roundup-pittsburgh-moves-up-after-back-to-back-wins",
+        "https://hawkblogger.com/game/2026-week-14-steelers-at-jaguars"
+      ]
+    },
+    "JAX": {
+      "week13_result": "Lost 27-9 to Chicago (Sun Dec 6), falling to 8-4. Jacksonville led 9-0 and then gave up 27 unanswered points. Trevor Lawrence threw at least one interception (one outlet says three) and a kick-return fumble hurt. LT Cole Van Lanen (knee), LB Jalen McLeod and S Caleb Ransaw (concussions) all left the game, and the offense was already missing Parker Washington, Bhayshul Tuten and Brenton Strange.",
+      "qb": {
+        "starter": "Trevor Lawrence",
+        "backup": "Unverified (not named in any search result)",
+        "changed_from_week13": false,
+        "notes": "Lawrence started and finished Week 13. No injury reported. Turnover-heavy outing vs Chicago behind a makeshift line and without his top receiver, rusher and tight end. Hawkblogger's Week 14 preview lists him as the starter. Schedule-file listing looks correct."
+      },
+      "injuries": [
+        {
+          "player": "Walker Little",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Knee, season-ending (hurt in the Week 12 win over Tennessee). Was Out in Week 13 and was placed on IR Fri Dec 4.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury"
+        },
+        {
+          "player": "Jarrian Jones",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Knee, season-ending (hurt in the Week 12 win over Tennessee). Was Out in Week 13 and was placed on IR Fri Dec 4.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/jaguars-lose-lt-walker-little-190034481.html"
+        },
+        {
+          "player": "Anton Harrison",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Torn right ACL, season-ending per DraftKings Network (Dec 8). Still on IR. Single-source for the diagnosis.",
+          "starter": true,
+          "source": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+        },
+        {
+          "player": "Cole Van Lanen",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "NEW: knee (Week 13 vs CHI Dec 6, third quarter, did not return). He was the replacement starter at left tackle for Walker Little. ESPN lists questionable. Severity not confirmed and one headline says the Jaguars lost another left tackle.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/jacksonville-jaguars/jaguars-rare-nightmare-losing-left-tackle/"
+        },
+        {
+          "player": "Parker Washington",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Shoulder. Missed Weeks 12-13 (inactive Dec 6). Coen has called it week-to-week. ESPN lists Questionable, Statz lists Out.",
+          "starter": true,
+          "source": "https://athlonsports.com/nfl/jaguars-parker-washington-injury-jakobi-meyers-steelers"
+        },
+        {
+          "player": "Brenton Strange",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Concussion. Ruled out of Week 13 vs CHI. ESPN lists Questionable, Statz lists Out. Must clear protocol.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/jaguars-rule-several-key-starters-073059529.html"
+        },
+        {
+          "player": "Bhayshul Tuten",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Foot and ankle. Missed Weeks 12-13 (inactive Dec 6). ESPN lists Questionable, Statz lists Out.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/jacksonville-jaguars-vs-chicago-bears-163104831.html"
+        },
+        {
+          "player": "Wyatt Milum",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Concussion. Ruled out of Week 13 vs CHI. Top swing lineman. No Week 14 update found.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/jaguars-rule-several-key-starters-073059529.html"
+        },
+        {
+          "player": "Jalen McLeod",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "NEW: concussion (left Week 13 vs CHI in the first half). ESPN lists questionable.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/jaguars-unable-overcome-injuries-themselves-100540066.html"
+        },
+        {
+          "player": "Caleb Ransaw",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "ACTIVATED from IR Fri Dec 4 (was on our Week 13 absent list), then suffered a NEW concussion in the first half vs CHI Dec 6. ESPN lists questionable.",
+          "starter": false,
+          "source": "https://www.jaguars.com/news/roster-moves-jaguars-activate-patrick-mekari-caleb-ransaw-from-injured-reserve"
+        },
+        {
+          "player": "Patrick Mekari",
+          "position": "G",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR Fri Dec 4 (back, was on our Week 13 absent list). Available and in line to play left tackle as the third option after the Little and Van Lanen injuries.",
+          "starter": true,
+          "source": "https://www.jaguars.com/news/roster-moves-jaguars-activate-patrick-mekari-caleb-ransaw-from-injured-reserve"
+        },
+        {
+          "player": "DaVon Hamilton",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "Eric Murray",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": true,
+          "source": ""
+        },
+        {
+          "player": "B.J. Green II",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        },
+        {
+          "player": "Zach Durfee",
+          "position": "DL",
+          "status": "IR",
+          "injury": "UNVERIFIED carry-over from Week 13 list. No Dec 2+ news found. Presumed still on IR.",
+          "starter": false,
+          "source": ""
+        }
+      ],
+      "context_notes": [
+        "Offensive tackle crisis: LT Walker Little (IR, season), RT Anton Harrison (IR, ACL), and now fill-in LT Cole Van Lanen (knee, Dec 6). Patrick Mekari, just activated from IR, is the third option at left tackle. Swing lineman Wyatt Milum is in concussion protocol.",
+        "Skill positions: the Jaguars played Week 13 without their top receiver (Parker Washington), top rusher (Bhayshul Tuten) and top tight end (Brenton Strange) and scored 9 points. All three remain uncertain. Jakobi Meyers carries the passing game if Washington sits.",
+        "Roster moves Dec 4: Mekari and Ransaw activated from IR, Little and Jarrian Jones placed on IR (both season-ending knees from the Tennessee game).",
+        "Jaguars (8-4) host the Steelers (8-4) on Monday Night Football Dec 14 at EverBank Stadium with eight days of rest. Jacksonville is favored by about 7 despite the injuries and the 27-9 loss, which cost ground in the AFC top-seed race.",
+        "First official Week 14 practice report is not due until Thu Dec 10 because of the Monday game."
+      ],
+      "sources": [
+        "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+        "https://www.espn.com/nfl/recap?gameId=401873100",
+        "https://sports.yahoo.com/nfl/articles/jaguars-unable-overcome-injuries-themselves-100540066.html",
+        "https://xtrapoint.substack.com/p/week-13-recap-week-14-preview-2026",
+        "https://www.jaguars.com/news/roster-moves-jaguars-activate-patrick-mekari-caleb-ransaw-from-injured-reserve",
+        "https://sports.yahoo.com/nfl/articles/jaguars-activate-two-players-off-225607631.html",
+        "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
+        "https://sports.yahoo.com/nfl/articles/jaguars-lose-lt-walker-little-190034481.html",
+        "https://sports.yahoo.com/nfl/articles/jaguars-rule-several-key-starters-073059529.html",
+        "https://sports.yahoo.com/nfl/articles/jacksonville-jaguars-vs-chicago-bears-163104831.html",
+        "https://cbssports.com/fantasy/football/news/jaguars-cole-van-lanen-questionable-with-knee-injury",
+        "https://heavy.com/sports/nfl/jacksonville-jaguars/jaguars-rare-nightmare-losing-left-tackle/",
+        "https://athlonsports.com/nfl/jaguars-parker-washington-injury-jakobi-meyers-steelers",
+        "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+        "https://statz.ai/nfl/games/1063/steelers-at-jaguars",
+        "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+        "https://hawkblogger.com/game/2026-week-14-steelers-at-jaguars"
+      ]
+    }
+  }
+}
