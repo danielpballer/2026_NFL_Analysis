@@ -1,0 +1,275 @@
+{
+ "season": 2026,
+ "week": 14,
+ "collected_on": "2026-12-09",
+ "teams": {
+  "NE": {
+   "starter": "Tommy DeVito",
+   "pbp_name": "T.DeVito",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "DeVito beat Buffalo 26-24 for his second straight win, so his number is raised from -3.3. He was added to the report with a chest issue but practiced in full. Drake Maye is still out.",
+   "schedule_projected_starter": "Tommy DeVito",
+   "value_override": -2.5,
+   "extra_sd": 0.5
+  },
+  "MIN": {
+   "starter": "Kirk Cousins",
+   "pbp_name": "K.Cousins",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Cousins starts on the short week.",
+   "schedule_projected_starter": "Kirk Cousins",
+   "value_override": 0.0
+  },
+  "BAL": {
+   "starter": "Jacoby Brissett",
+   "pbp_name": "J.Brissett",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Brissett starts coming off the bye. Lamar Jackson is eligible to return but has not been designated; the reported target is Week 16.",
+   "schedule_projected_starter": "Jacoby Brissett",
+   "value_override": -2.5
+  },
+  "TB": {
+   "starter": "Baker Mayfield",
+   "pbp_name": "B.Mayfield",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Mayfield's foot injury is off the report; his number moves back toward his healthy level.",
+   "schedule_projected_starter": "Baker Mayfield",
+   "value_override": 0.0,
+   "extra_sd": 0.25
+  },
+  "CAR": {
+   "starter": "Bryce Young",
+   "pbp_name": "B.Young",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bryce Young"
+  },
+  "NO": {
+   "starter": "Spencer Rattler",
+   "pbp_name": "S.Rattler",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Spencer Rattler starts again; Tyler Shough is doubtful with the shoulder sprain.",
+   "value_override": -4.0,
+   "schedule_projected_starter": "Spencer Rattler"
+  },
+  "CLE": {
+   "starter": "Shedeur Sanders",
+   "pbp_name": "S.Sanders",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Shedeur Sanders won his first start since Watson's injury, 27-10 over Cincinnati, so his number is raised from -5.5.",
+   "schedule_projected_starter": "Shedeur Sanders",
+   "value_override": -4.5,
+   "extra_sd": 0.75
+  },
+  "ATL": {
+   "starter": "Andy Dalton",
+   "pbp_name": "A.Dalton",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Michael Penix Jr. hurt his left shoulder in the first quarter against Detroit and was ruled out Monday. Andy Dalton starts in Cleveland; Daniel Jones may be elevated from the practice squad as the backup.",
+   "value_override": -3.0,
+   "schedule_projected_starter": "Michael Penix Jr.",
+   "extra_sd": 1.0
+  },
+  "DET": {
+   "starter": "Jared Goff",
+   "pbp_name": "J.Goff",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jared Goff"
+  },
+  "TEN": {
+   "starter": "Cam Ward",
+   "pbp_name": "C.Ward",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": -4.5,
+   "schedule_projected_starter": "Cam Ward"
+  },
+  "MIA": {
+   "starter": "Kyle McCord / Malik Willis (returning)",
+   "pbp_name": "K.McCord",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Malik Willis was designated to return from IR and was due to begin limited practice Wednesday; Hafley says he does not know yet who starts. Priced 70/30 McCord over a rusty Willis.",
+   "value_override": -3.4,
+   "schedule_projected_starter": "Kyle McCord",
+   "extra_sd": 1.0
+  },
+  "CHI": {
+   "starter": "Caleb Williams",
+   "pbp_name": "C.Williams",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Williams is playing through a mallet finger on his throwing hand and has practiced in full.",
+   "schedule_projected_starter": "Caleb Williams"
+  },
+  "NYJ": {
+   "starter": "Geno Smith",
+   "pbp_name": "G.Smith",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Glenn confirmed Smith as the starter coming off the bye.",
+   "schedule_projected_starter": "Geno Smith"
+  },
+  "DEN": {
+   "starter": "Bo Nix",
+   "pbp_name": "B.Nix",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bo Nix"
+  },
+  "PHI": {
+   "starter": "Joe Milton III",
+   "pbp_name": "J.Milton",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Milton threw two late interceptions in the 39-38 loss in Arizona but remains the starter; Hurts is on IR.",
+   "schedule_projected_starter": "Joe Milton III",
+   "value_override": -1.8
+  },
+  "IND": {
+   "starter": "Anthony Richardson",
+   "pbp_name": "A.Richardson",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Richardson scored 30 in his return against the Giants before the bye; his number is nudged up from -3.5. Steichen says he starts the rest of the season.",
+   "value_override": -3.0,
+   "schedule_projected_starter": "Anthony Richardson",
+   "extra_sd": 1.0
+  },
+  "WAS": {
+   "starter": "Jayden Daniels (questionable) / Marcus Mariota",
+   "pbp_name": "J.Daniels",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Daniels left the loss in Tennessee with a left ankle sprain; the MRI was clean and Quinn plans for him to play. Priced 70/30 Daniels over Marcus Mariota, with Daniels marked down for the ankle.",
+   "value_override": -0.7,
+   "schedule_projected_starter": "Jayden Daniels",
+   "extra_sd": 0.75
+  },
+  "HOU": {
+   "starter": "C.J. Stroud",
+   "pbp_name": "C.Stroud",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "C.J. Stroud"
+  },
+  "LV": {
+   "starter": "Fernando Mendoza (rookie)",
+   "pbp_name": "F.Mendoza",
+   "new_to_team": true,
+   "rookie": true,
+   "notes": "Fernando Mendoza makes his fourth start, off the bye.",
+   "schedule_projected_starter": "Fernando Mendoza",
+   "value_override": -3.0
+  },
+  "LAC": {
+   "starter": "Justin Herbert",
+   "pbp_name": "J.Herbert",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Herbert cleared the concussion protocol and played all of the loss in Tampa. The Chargers fired offensive coordinator Mike McDaniel on Monday.",
+   "schedule_projected_starter": "Justin Herbert",
+   "extra_sd": 0.5
+  },
+  "CIN": {
+   "starter": "Joe Burrow",
+   "pbp_name": "J.Burrow",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Burrow played all of the loss in Cleveland on the sprained ankle and took 18 hits; he is expected to start.",
+   "schedule_projected_starter": "Joe Burrow",
+   "value_override": null,
+   "extra_sd": 0.5
+  },
+  "KC": {
+   "starter": "Patrick Mahomes",
+   "pbp_name": "P.Mahomes",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": 1.8,
+   "schedule_projected_starter": "Patrick Mahomes"
+  },
+  "SEA": {
+   "starter": "Sam Darnold",
+   "pbp_name": "S.Darnold",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Darnold threw only 14 passes in the 36-10 win over Dallas and has no injury listed.",
+   "schedule_projected_starter": "Sam Darnold",
+   "value_override": 1.8
+  },
+  "NYG": {
+   "starter": "J.J. McCarthy",
+   "pbp_name": "J.McCarthy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "McCarthy remains the starter after the loss to San Francisco.",
+   "value_override": -2.5,
+   "schedule_projected_starter": "J.J. McCarthy"
+  },
+  "SF": {
+   "starter": "Brock Purdy",
+   "pbp_name": "B.Purdy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Purdy returned from the ankle sprain with 308 yards and four touchdowns against the Giants.",
+   "schedule_projected_starter": "Brock Purdy"
+  },
+  "LA": {
+   "starter": "Matthew Stafford",
+   "pbp_name": "M.Stafford",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Stafford took a hard hit to his throwing shoulder against Kansas City, did not miss a snap and expects to play.",
+   "schedule_projected_starter": "Matthew Stafford",
+   "extra_sd": 0.25
+  },
+  "GB": {
+   "starter": "Jordan Love",
+   "pbp_name": "J.Love",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jordan Love"
+  },
+  "BUF": {
+   "starter": "Josh Allen",
+   "pbp_name": "J.Allen",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Josh Allen"
+  },
+  "JAX": {
+   "starter": "Trevor Lawrence",
+   "pbp_name": "T.Lawrence",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Trevor Lawrence"
+  },
+  "PIT": {
+   "starter": "Mason Rudolph",
+   "pbp_name": "M.Rudolph",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Mason Rudolph is 2-0 since the Steelers released Aaron Rodgers.",
+   "schedule_projected_starter": "Mason Rudolph",
+   "value_override": -1.5
+  }
+ }
+}
