@@ -1,0 +1,290 @@
+{
+  "collected_on": "2026-12-16",
+  "search_calls_used": 20,
+  "tropical_outlook": "No tropical threat to any Week 15 venue. Atlantic hurricane season ended Nov 30; NHC's final scheduled Tropical Weather Outlook (issued Nov 30, 2026) expected no tropical cyclone formation in the following 7 days across the North Atlantic, Caribbean and Gulf, routine outlooks resume May 15, 2027, and no special outlook was found for mid-December. (NHC page seen was a cached copy, not a live feed.) Source: https://www.nhc.noaa.gov/gtwo.php",
+  "games": {
+    "2026_15_SF_LAC": {
+      "venue": "SoFi Stadium, Inglewood, CA",
+      "roof": "dome",
+      "forecast_available": false,
+      "temp_f": null,
+      "wind_mph": 0,
+      "precip_chance_pct": 0,
+      "conditions": "Fixed roof; weather not a factor",
+      "roof_closed_expected": true,
+      "source_type": "climatology",
+      "confidence": "high",
+      "notes": "Fixed translucent roof (open-sided but covered); not searched per brief (fixed dome). No outdoor forecast collected; temp_f left null, wind 0 = no weather effect.",
+      "source": ""
+    },
+    "2026_15_SEA_PHI": {
+      "venue": "Lincoln Financial Field, Philadelphia, PA",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 42,
+      "wind_mph": 7,
+      "precip_chance_pct": 15,
+      "conditions": "Cold, mostly cloudy to overcast, dry at kickoff; light wind",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Sat 5:00 PM ET kickoff (around sunset). Day high 42-45F, low 28-32F. NFL weather roundups: sustained wind ~7 mph, gusts ~8-10 mph, rain chance ~19%; city forecasts give 0-23% precip (rain/snow) and max wind as low as 4 mph. No source shows a wind or precip problem.",
+      "source": "https://temperatures.com/weather/philadelphia/forecast",
+      "other_sources": [
+        "https://www.timeanddate.com/weather/usa/philadelphia/ext",
+        "https://www.weatherstreet.com/weather-forecast/Philadelphia-PA-19144.htm",
+        "https://www.rotoballer.com/week-15-nfl-weather-fantasy-football-start-sit-decisions-2026/2020909",
+        "https://bleacherreport.com/articles/25545302-latest-nfl-odds-and-picks-factoring-new-weather-forecasts-week-15-schedule"
+      ]
+    },
+    "2026_15_CHI_BUF": {
+      "venue": "Highmark Stadium, Orchard Park, NY",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 30,
+      "wind_mph": 12,
+      "precip_chance_pct": 30,
+      "conditions": "Below freezing, mostly cloudy, breezy with gusts; chance of light snow showers",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Sat 8:20 PM ET kickoff. NWS (via Yahoo Sports): ~28F Saturday night, mostly cloudy, day high ~34F; snow showers possible in WNY before the game, significant snow not expected during it. wind_mph is an estimate synthesized from a stated range: Kickoff Weather has 5-15 mph sustained with gusts to 24 mph; Bleacher Report has 'winds up to 25 mph' with a snow/rain mix and a 41F high (looks like an older/warmer run). Gusts ~24-25 mph. Sustained wind could reach the 15 mph threshold; windiest Saturday/Sunday game on the slate. precip_chance_pct is an estimate (no source gave a percent).",
+      "source": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-snow-094321201.html",
+      "other_sources": [
+        "https://www.kickoffweather.com/nfl-weather/week-15",
+        "https://bleacherreport.com/articles/25545302-latest-nfl-odds-and-picks-factoring-new-weather-forecasts-week-15-schedule",
+        "https://www.timeanddate.com/weather/@z-us-14127/ext",
+        "https://www.wgrz.com/weather"
+      ]
+    },
+    "2026_15_CIN_CAR": {
+      "venue": "Bank of America Stadium, Charlotte, NC",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 50,
+      "wind_mph": 7,
+      "precip_chance_pct": 0,
+      "conditions": "Sunny, cool, dry, light wind",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "high",
+      "notes": "Sun 1:00 PM ET. NWS point forecast (updated Dec 15): sunny, high near 52F, low 31F. WCNC: high 55F, 0% rain. Bleacher Report: sunny, 'winds up to 10 mph', high 54F. wind_mph is an estimate: only an upper bound (up to 10 mph) was stated. A few low-quality/stale pages showed rain; disregarded.",
+      "source": "https://forecast.weather.gov/MapClick.php?textField1=35.1975&textField2=-80.8345",
+      "other_sources": [
+        "https://www.wcnc.com/10-day",
+        "https://bleacherreport.com/articles/25545302-latest-nfl-odds-and-picks-factoring-new-weather-forecasts-week-15-schedule"
+      ]
+    },
+    "2026_15_MIA_GB": {
+      "venue": "Lambeau Field, Green Bay, WI",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 38,
+      "wind_mph": 11,
+      "precip_chance_pct": 19,
+      "conditions": "Upper 30s, mostly sunny to partly cloudy, moderate WSW breeze; slight chance of snow showers",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Sun 1:00 PM ET (noon CT). NFLWeather.com: 39F, wind 10 mph, gusts 13 rising to ~19 mph by Q4, mostly sunny. Covers (Dec 16): 37F, WSW 12 mph, 19% POP. Sharp Football Analysis: 35F, 9 mph, gusts 18, snow (outlier on precip). Milder than normal for the date (avg high ~29F) but cold for a warm-weather visitor (Miami).",
+      "source": "https://www.nflweather.com/games/2026/week-15/dolphins-at-packers",
+      "other_sources": [
+        "https://www.covers.com/sport/nfl/weather",
+        "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/"
+      ]
+    },
+    "2026_15_JAX_HOU": {
+      "venue": "NRG Stadium (listed as Reliant Stadium), Houston, TX",
+      "roof": "closed",
+      "forecast_available": true,
+      "temp_f": 58,
+      "wind_mph": 0,
+      "precip_chance_pct": 10,
+      "conditions": "Outside: sunny and cool, high near 61F; roof expected closed so no weather effect",
+      "roof_closed_expected": true,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Retractable roof; no roof announcement found, closed is assumed from the Texans' usual practice. wind_mph 0 is the in-stadium value with roof closed; temp_f is the outdoor value at the noon CT kickoff. Outdoor wind is an estimate of ~8 mph (no source stated a wind value for Dec 20). NWS point forecast (updated Dec 15): sunny, high near 61F, low 46F; timeanddate: mostly sunny 62/43F. The Weather Network showed showers/90% for Sunday (conflicts with NWS; treated as outlier), so precip_chance_pct is a low-confidence estimate. A Dec 10 Click2Houston article about a front with mid-20s mph gusts refers to the prior weekend.",
+      "outdoor_temp_f": 58,
+      "outdoor_wind_mph_est": 8,
+      "source": "https://forecast.weather.gov/MapClick.php?textField1=29.7687&textField2=-95.3867",
+      "other_sources": [
+        "https://www.timeanddate.com/weather/@z-us-77054/ext",
+        "https://www.theweathernetwork.com/en/city/us/texas/houston/14-days"
+      ]
+    },
+    "2026_15_CLE_NYG": {
+      "venue": "MetLife Stadium, East Rutherford, NJ",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 42,
+      "wind_mph": 7,
+      "precip_chance_pct": 5,
+      "conditions": "Low 40s, partly cloudy to mostly sunny, dry, light west wind",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "high",
+      "notes": "Sun 1:00 PM ET. CBS Sports: partly cloudy, high 42F, west wind 5-10 mph. StatChasers: 41F, 7 mph, 1% rain. Sharp Football Analysis (Dec 14): 42F, 7 mph, gusts 14. NWS (updated Dec 15): mostly sunny, high near 44F. AccuWeather daily shows 25% precip with clouds moving in late.",
+      "source": "https://www.cbssports.com/betting/news/browns-vs-giants-nfl-odds-trends-parlay-historic-matchup-of-bounce-back-playoff-contenders-sunday-on-cbs/",
+      "other_sources": [
+        "https://statchasers.com/nfl/game-preview/browns-vs-giants-week-15-2026/",
+        "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/",
+        "https://forecast.weather.gov/MapClick.php?CityName=East+Rutherford&state=NJ&site=OKX&textField1=40.8175&textField2=-74.0844&e=0"
+      ]
+    },
+    "2026_15_BAL_PIT": {
+      "venue": "Acrisure Stadium, Pittsburgh, PA",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 41,
+      "wind_mph": 10,
+      "precip_chance_pct": 15,
+      "conditions": "Around 40F, cloudy and breezy with gusts near 20 mph; slight chance of rain/snow showers",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Sun 1:00 PM ET. Sources for sustained wind range 8-14 mph, all with gusts 19-22 mph: newest (about 1 day old) 41F, 24% snow, 14 mph, gusts 20; Picks and Parlays (Dec 15) 40F, ~10 mph, gusts ~19 rising to 22, 5% precip; StatChasers 41F, cloudy, 8 mph, 4%; Sharp Football Analysis (Dec 14) 38F, 8 mph, gusts 19, rain. Precip type/chance disagrees (4% to 24%, rain vs snow).",
+      "source": "https://mysportsweather.com/nfl",
+      "other_sources": [
+        "https://picksandparlays.net/free-picks/nfl/baltimore-ravens-vs-pittsburgh-steelers-predictions-and-picks-for-sunday-december-20-2026",
+        "https://statchasers.com/nfl/game-preview/ravens-vs-steelers-week-15-2026/",
+        "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/"
+      ]
+    },
+    "2026_15_NO_TB": {
+      "venue": "Raymond James Stadium, Tampa, FL",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 61,
+      "wind_mph": 9,
+      "precip_chance_pct": 10,
+      "conditions": "Cool for Tampa (low 60s), mostly cloudy, light NNW wind, mainly dry",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "medium",
+      "notes": "Sun 1:00 PM ET. Weather.com (about 1 day old): cloudy, ~3% rain, highs in the low 60s, wind NNW 9 mph. The Weather Network: mix of sun and cloud, 20% POP in the afternoon. Strong-wind figures seen on WeatherBug/WTSP pages were over a year old and ignored.",
+      "source": "https://weather.com/us/florida/city/tampa/tenday",
+      "other_sources": [
+        "https://www.theweathernetwork.com/en/city/us/florida/tampa/7-days"
+      ]
+    },
+    "2026_15_IND_TEN": {
+      "venue": "Nissan Stadium, Nashville, TN",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 48,
+      "wind_mph": 9,
+      "precip_chance_pct": 15,
+      "conditions": "Upper 40s, partly to mostly cloudy, light-to-moderate wind, mostly dry",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "low",
+      "notes": "Sun 1:00 PM ET (noon CT). Only one source dated Dec 14 or later: Sharp Football Analysis (Dec 14) 50F, 8 mph, gusts 17. Older pages: WeatherBug (Dec 11) partly cloudy, high 48F, WSW 9 mph; Weatheo (about a week old) drizzle, 39% precip, 15 mph; AccuWeather snapshot 41/26F, SSE 6 mph. Temperature spread 41-50F across sources; precip_chance_pct is an estimate between the dry and drizzle views.",
+      "source": "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/",
+      "other_sources": [
+        "https://www.weatherbug.com/weather-forecast/10-day-weather/nashville-tn-37203",
+        "https://weatheo.com/en/us/tennessee/nashville/10-day-forecast",
+        "https://www.accuweather.com/en/us/nissan-stadium/37213/10-day-weather-forecast/53638_poi"
+      ]
+    },
+    "2026_15_ATL_WAS": {
+      "venue": "Northwest Stadium, Landover, MD",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 45,
+      "wind_mph": 8,
+      "precip_chance_pct": 3,
+      "conditions": "Mid 40s, mostly sunny, dry, light W/NW wind",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "high",
+      "notes": "Sun 1:00 PM ET. Four sources agree: Picks and Parlays (Dec 15) 45-46F, NW ~10 mph, gusts ~14, 3% precip; StatChasers 44F, ~9 mph, 1%; MySportsWeather hourly 47F, W 6 mph, gusts 10-12, 5%; Sharp Football Analysis 44F, 7 mph, gusts 15 (impact negligible).",
+      "source": "https://picksandparlays.net/free-picks/nfl/atlanta-falcons-vs-washington-commanders-predictions-and-picks-for-sunday-december-20-2026",
+      "other_sources": [
+        "https://statchasers.com/nfl/game-preview/falcons-vs-commanders-week-15-2026/",
+        "https://mysportsweather.com/nfl",
+        "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/"
+      ]
+    },
+    "2026_15_NYJ_ARI": {
+      "venue": "State Farm Stadium, Glendale, AZ",
+      "roof": "open",
+      "forecast_available": true,
+      "temp_f": 72,
+      "wind_mph": 3,
+      "precip_chance_pct": 1,
+      "conditions": "Sunny, low 70s, calm winds",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "high",
+      "notes": "Sun 4:05 PM ET (2:05 PM MST). Retractable roof; no roof announcement found, so roof status is a low-confidence guess (open is plausible in sunny 70s weather). Conditions are benign either way. NWS point forecast (updated 11:32 PM MST Dec 14): sunny, high near 74F, 'calm winds'; AccuWeather 74/46F, 1% precip. wind_mph is an estimate: NWS says calm, no number stated.",
+      "source": "https://forecast.weather.gov/zipcity.php?inputstring=Glendale%2CAZ&Go2=Go",
+      "other_sources": [
+        "https://www.accuweather.com/en/us/glendale/85301/10-day-weather-forecast/331843",
+        "https://weather.com/us/arizona/city/glendale/tenday"
+      ]
+    },
+    "2026_15_DAL_LA": {
+      "venue": "SoFi Stadium, Inglewood, CA",
+      "roof": "dome",
+      "forecast_available": false,
+      "temp_f": null,
+      "wind_mph": 0,
+      "precip_chance_pct": 0,
+      "conditions": "Fixed roof; weather not a factor",
+      "roof_closed_expected": true,
+      "source_type": "climatology",
+      "confidence": "high",
+      "notes": "Fixed translucent roof (open-sided but covered); not searched per brief (fixed dome). No outdoor forecast collected; temp_f left null, wind 0 = no weather effect.",
+      "source": ""
+    },
+    "2026_15_DEN_LV": {
+      "venue": "Allegiant Stadium, Las Vegas, NV",
+      "roof": "dome",
+      "forecast_available": false,
+      "temp_f": null,
+      "wind_mph": 0,
+      "precip_chance_pct": 0,
+      "conditions": "Fixed dome; weather not a factor",
+      "roof_closed_expected": true,
+      "source_type": "climatology",
+      "confidence": "high",
+      "notes": "Fixed-roof indoor stadium; not searched per brief. No outdoor forecast collected; temp_f left null, wind 0 = no weather effect.",
+      "source": ""
+    },
+    "2026_15_DET_MIN": {
+      "venue": "U.S. Bank Stadium, Minneapolis, MN",
+      "roof": "dome",
+      "forecast_available": false,
+      "temp_f": null,
+      "wind_mph": 0,
+      "precip_chance_pct": 0,
+      "conditions": "Fixed dome; weather not a factor",
+      "roof_closed_expected": true,
+      "source_type": "climatology",
+      "confidence": "high",
+      "notes": "Fixed-roof indoor stadium; not searched per brief. No outdoor forecast collected; temp_f left null, wind 0 = no weather effect.",
+      "source": ""
+    },
+    "2026_15_NE_KC": {
+      "venue": "GEHA Field at Arrowhead Stadium, Kansas City, MO",
+      "roof": "outdoors",
+      "forecast_available": true,
+      "temp_f": 53,
+      "wind_mph": 14,
+      "precip_chance_pct": 5,
+      "conditions": "Unseasonably mild (low 50s), partly cloudy, dry; breezy to windy from the southwest",
+      "roof_closed_expected": false,
+      "source_type": "forecast",
+      "confidence": "low",
+      "notes": "Mon 8:15 PM ET (7:15 PM CT), five days out. wind_mph is an estimate: sources disagree widely on sustained wind. RotoBaller ~5 mph (gusts ~10); AccuWeather daily SW ~12 mph; Sharp Football Analysis 53F, 13 mph, gusts 22; StatChasers 21 mph, 0% rain; Picks and Parlays (Dec 15) 19-21 mph with gusts 46-48 mph (gust figure looks implausible). 14 mph is the middle of that 5-21 mph range, so this game may cross 15 mph; gusts 22+ mph likely. Temperature also varies by source: 57F, 53F, or lower 40s; AccuWeather has a Monday high of 60F, low 42F. Precip 0-9% in every source.",
+      "source": "https://www.sharpfootballanalysis.com/betting/nfl-weather-betting/",
+      "other_sources": [
+        "https://www.rotoballer.com/week-15-nfl-weather-fantasy-football-start-sit-decisions-2026/2020909",
+        "https://statchasers.com/nfl/game-preview/patriots-vs-chiefs-week-15-2026/",
+        "https://picksandparlays.net/free-picks/nfl/new-england-patriots-vs-kansas-city-chiefs-predictions-and-picks-for-monday-december-21-2026",
+        "https://www.accuweather.com/en/us/kansas-city/64106/10-day-weather-forecast/329441"
+      ]
+    }
+  }
+}
