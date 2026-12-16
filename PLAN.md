@@ -283,3 +283,10 @@ Week 12 went 12-4 (log loss 0.580, market moneyline 0.583). Pooled over 178 game
 Week 13 went 9-5 (log loss 0.655, market moneyline 0.651). Pooled over 192 games the blend is
 0.616 and the market moneyline 0.615; all grids are flat, so no parameter changes. Details in
 `output/week13_2026_postmortem.md`.
+
+## Status (Dec 16, 2026): Week 14 scored, Week 15 in progress
+
+Week 14 went 10-5 (log loss 0.543, market moneyline 0.526). Pooled over 207 games the blend is
+0.611 and the market moneyline 0.608. Change: margin sd 12.7 to 12.0, supported in both halves
+of the season. Underdog value sides are 21 of 84 against a modelled 35 percent. Details in
+`output/week14_2026_postmortem.md`.

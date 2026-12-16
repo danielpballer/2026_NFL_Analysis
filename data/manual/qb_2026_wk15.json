@@ -1,0 +1,297 @@
+{
+ "season": 2026,
+ "week": 15,
+ "collected_on": "2026-12-16",
+ "teams": {
+  "LAC": {
+   "starter": "Justin Herbert",
+   "pbp_name": "J.Herbert",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Herbert led a 41-point game in the first week under interim play-caller Shane Day.",
+   "schedule_projected_starter": "Justin Herbert"
+  },
+  "SF": {
+   "starter": "Brock Purdy",
+   "pbp_name": "B.Purdy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Brock Purdy"
+  },
+  "PHI": {
+   "starter": "Joe Milton III",
+   "pbp_name": "J.Milton",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Milton was shut out by Indianapolis and pulled late; Sirianni says he remains the starter, with Tanner McKee behind him. His number is lowered from -1.8.",
+   "schedule_projected_starter": "Joe Milton III",
+   "value_override": -3.0,
+   "extra_sd": 1.0
+  },
+  "SEA": {
+   "starter": "Sam Darnold",
+   "pbp_name": "S.Darnold",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Darnold is not on the injury report.",
+   "schedule_projected_starter": "Sam Darnold",
+   "value_override": 1.8
+  },
+  "BUF": {
+   "starter": "Josh Allen",
+   "pbp_name": "J.Allen",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Josh Allen"
+  },
+  "CHI": {
+   "starter": "Caleb Williams",
+   "pbp_name": "C.Williams",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Williams continues to play through the finger injury.",
+   "schedule_projected_starter": "Caleb Williams"
+  },
+  "CAR": {
+   "starter": "Bryce Young",
+   "pbp_name": "B.Young",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bryce Young"
+  },
+  "CIN": {
+   "starter": "Joe Burrow",
+   "pbp_name": "J.Burrow",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Burrow practiced in full late last week and beat Kansas City.",
+   "schedule_projected_starter": "Joe Burrow",
+   "value_override": null,
+   "extra_sd": 0.25
+  },
+  "GB": {
+   "starter": "Jordan Love",
+   "pbp_name": "J.Love",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jordan Love"
+  },
+  "MIA": {
+   "starter": "Kyle McCord / Malik Willis (returning)",
+   "pbp_name": "K.McCord",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Willis was held out again last week and Hafley calls him day to day while saying he starts when healthy. McCord threw for a career-high 315 yards against Chicago. Priced 60/40 McCord over Willis.",
+   "value_override": -2.9,
+   "schedule_projected_starter": "Kyle McCord",
+   "extra_sd": 1.0
+  },
+  "HOU": {
+   "starter": "C.J. Stroud",
+   "pbp_name": "C.Stroud",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "C.J. Stroud"
+  },
+  "JAX": {
+   "starter": "Trevor Lawrence (concussion protocol) / Quinn Ewers",
+   "pbp_name": "T.Lawrence",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Lawrence entered the concussion protocol after Monday night's win and has six days to clear it; Coen called the timeline tight. Priced 40/60 Lawrence to rookie Quinn Ewers, who would make his first start.",
+   "schedule_projected_starter": "Trevor Lawrence",
+   "value_override": -2.6,
+   "extra_sd": 1.5
+  },
+  "NYG": {
+   "starter": "J.J. McCarthy",
+   "pbp_name": "J.McCarthy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "McCarthy remains the starter after the 38-10 loss in Seattle; his number is lowered from -2.5.",
+   "value_override": -2.8,
+   "schedule_projected_starter": "J.J. McCarthy",
+   "extra_sd": 0.5
+  },
+  "CLE": {
+   "starter": "Shedeur Sanders",
+   "pbp_name": "S.Sanders",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Sanders completed 30 of 33 in the win over Atlanta for his second straight win; his number is raised from -4.5.",
+   "schedule_projected_starter": "Shedeur Sanders",
+   "value_override": -3.5,
+   "extra_sd": 0.75
+  },
+  "PIT": {
+   "starter": "Mason Rudolph",
+   "pbp_name": "M.Rudolph",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "McCarthy confirmed Mason Rudolph against Baltimore.",
+   "schedule_projected_starter": "Mason Rudolph",
+   "value_override": -1.5
+  },
+  "BAL": {
+   "starter": "Jacoby Brissett",
+   "pbp_name": "J.Brissett",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Brissett is expected to start; Lamar Jackson has not been designated to return, though Minter has not ruled him out.",
+   "schedule_projected_starter": "Jacoby Brissett",
+   "value_override": -2.5
+  },
+  "TB": {
+   "starter": "Baker Mayfield",
+   "pbp_name": "B.Mayfield",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Mayfield is healthy and led the last-play win in Baltimore.",
+   "schedule_projected_starter": "Baker Mayfield",
+   "value_override": 0.3
+  },
+  "NO": {
+   "starter": "Spencer Rattler",
+   "pbp_name": "S.Rattler",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Rattler scored 35 in the loss to Carolina; his number is raised from -4.0. Tyler Shough is out again.",
+   "value_override": -3.5,
+   "schedule_projected_starter": "Spencer Rattler"
+  },
+  "TEN": {
+   "starter": "Cam Ward",
+   "pbp_name": "C.Ward",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Ward's number is nudged up from -4.5 after 24 points in Detroit.",
+   "value_override": -4.0,
+   "schedule_projected_starter": "Cam Ward"
+  },
+  "IND": {
+   "starter": "Anthony Richardson",
+   "pbp_name": "A.Richardson",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Richardson won 27-0 in Philadelphia; his number is raised from -3.0.",
+   "value_override": -2.5,
+   "schedule_projected_starter": "Anthony Richardson",
+   "extra_sd": 0.75
+  },
+  "WAS": {
+   "starter": "Jayden Daniels",
+   "pbp_name": "J.Daniels",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Daniels played the whole Houston game on the ankle and ran for 75 yards; back to his healthy number.",
+   "value_override": 0.1,
+   "schedule_projected_starter": "Jayden Daniels"
+  },
+  "ATL": {
+   "starter": "Andy Dalton",
+   "pbp_name": "A.Dalton",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Andy Dalton starts again; Michael Penix Jr. is on IR.",
+   "value_override": -3.0,
+   "schedule_projected_starter": "Andy Dalton",
+   "extra_sd": 0.5
+  },
+  "ARI": {
+   "starter": "Carson Beck (expected) / Kedon Slovis",
+   "pbp_name": "C.Beck",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Beck is listed first on the depth chart and is healthy after the bye, but LaFleur has not named a starter; Kedon Slovis beat Philadelphia 39-38 in Week 13.",
+   "schedule_projected_starter": "Kedon Slovis",
+   "value_override": -4.5,
+   "extra_sd": 1.25
+  },
+  "NYJ": {
+   "starter": "Geno Smith",
+   "pbp_name": "G.Smith",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Geno Smith"
+  },
+  "LA": {
+   "starter": "Matthew Stafford",
+   "pbp_name": "M.Stafford",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Stafford is playing through a UCL sprain in his throwing elbow and practicing in full; his number is marked down slightly.",
+   "schedule_projected_starter": "Matthew Stafford",
+   "value_override": 3.4,
+   "extra_sd": 0.5
+  },
+  "DAL": {
+   "starter": "Dak Prescott",
+   "pbp_name": "D.Prescott",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Dak Prescott"
+  },
+  "LV": {
+   "starter": "Fernando Mendoza (rookie)",
+   "pbp_name": "F.Mendoza",
+   "new_to_team": true,
+   "rookie": true,
+   "notes": "Mendoza was sacked five times in the 41-18 loss to the Chargers; no change at quarterback.",
+   "schedule_projected_starter": "Fernando Mendoza",
+   "value_override": -3.3,
+   "extra_sd": 0.75
+  },
+  "DEN": {
+   "starter": "Bo Nix",
+   "pbp_name": "B.Nix",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bo Nix"
+  },
+  "MIN": {
+   "starter": "Kirk Cousins",
+   "pbp_name": "K.Cousins",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Cousins had three turnovers in the 10-9 win at New England but remains the starter.",
+   "schedule_projected_starter": "Kirk Cousins",
+   "value_override": 0.0
+  },
+  "DET": {
+   "starter": "Jared Goff",
+   "pbp_name": "J.Goff",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jared Goff"
+  },
+  "KC": {
+   "starter": "Patrick Mahomes",
+   "pbp_name": "P.Mahomes",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Mahomes strained his left hamstring in Cincinnati and is expected to play Monday. His number is marked down for the injury and for a 15 percent chance he sits.",
+   "value_override": 0.7,
+   "schedule_projected_starter": "Patrick Mahomes",
+   "extra_sd": 0.75
+  },
+  "NE": {
+   "starter": "Tommy DeVito",
+   "pbp_name": "T.DeVito",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "DeVito hurt his ribs in the 10-9 loss to Minnesota and did not practice Tuesday but is expected to play; rookie Behren Morton is next. Drake Maye is out for a fourth straight game.",
+   "schedule_projected_starter": "Tommy DeVito",
+   "value_override": -3.0,
+   "extra_sd": 1.0
+  }
+ }
+}
