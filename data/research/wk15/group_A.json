@@ -1,0 +1,1256 @@
+{
+ "collected_on": "2026-12-16",
+ "search_calls_used": 40,
+ "unverified": [
+  "SF and LAC official Wednesday Dec 16 game designations (Out/Doubtful/Questionable) for the Thursday game were not indexed in search at collection time. Statuses for Lenoir (Doubtful), Evans, Puni, Greenlaw, Henley, Vidal, Harris, Burke, Matlock, Njoku and the limited 49ers are PROJECTIONS from Monday/Tuesday estimated reports and coach comments. A Dec 16 article exists (https://lastwordonsports.com/nfl/2026/12/16/mike-evans-injury-chargers/) whose headline says Evans' Thursday status was revealed, but its content was not retrievable.",
+  "LAC: whether Derwin James Jr. was activated from IR for Thursday (practice window opened Dec 14, limited Mon/Tue).",
+  "SEA, PHI, CHI, BUF: only Tuesday Dec 15 walkthrough ESTIMATES were available. Wednesday/Thursday practice reports and final Saturday designations are not yet out. All Questionable/Doubtful/Probable tags for these teams are projections, not official designations.",
+  "CIN and CAR: Week 15 Wednesday Dec 16 practice reports were not found. Joe Burrow (ankle/ribs) status is inferred from full participation late in Week 14 and playing Dec 13, not from a Week 15 report. Darren Waller questionable is from ESPN/SI listings, not the official report.",
+  "Backup QBs not confirmed for 2026 in search results: LAC, SEA, CHI, BUF, CIN, CAR. Confirmed: SF Mac Jones, PHI Tanner McKee.",
+  "Carried IR/NFI players with no update found since Dec 9 (presumed unchanged): SF Alfred Collins, Gracen Halton. LAC Tyler Biadasz, Trey Pipkins III, Branson Taylor, Isaiah World. SEA Bud Clark, Elijah Arroyo, George Holani, Irvin Charles, Jake Bobo, Julian Neal, Mason Richman, Robbie Ouzts. PHI Lane Johnson, Andre' Sam, Johnny Wilson, Tank Bigsby, Tucker Large. CHI Braxton Jones, Brittain Brown, Coby Bryant, Dallis Flowers, Dayo Odeyingbo, Kentavius Street, Nephi Sewell, Ray-Ray McCloud III, Ruben Hyppolite II, Tony Fields II, Zavier Scott. CIN Jalen Davis. CAR Mike Jackson, Nic Scourton, Brady Christensen, Cam Jackson, Isaiah Simmons, Kemoko Turay.",
+  "PHI Dontayvion Wicks: described only as already sidelined and absent from the practice report. Reserve-list type and injury not confirmed (entered as IR).",
+  "PHI Jalen Hurts IR: taken from the task brief plus a CBS snippet saying he was placed on injured reserve earlier in the season. Injury and return timeline not researched.",
+  "LAC Trevor Penning: CBS lists expected return Week 15 from IR (concussion) but no activation was found. LAC Alex Harkey questionable comes from a betting preview only.",
+  "BUF Dee Alford: conflicting timelines (six to eight weeks vs out for the season). IR placement itself is reported.",
+  "CIN Demetrius Knight Jr.: last information is from Dec 9 (DNP, day-to-day). Whether he played Week 14 and his Week 15 status are unknown. CIN Mitch Tinsley: sat out Week 14, injury unspecified.",
+  "SEA Week 14 score (38-10 over the Giants) comes from one live-blog source. SEA record 8-5 and PHI record 4-9 are from the Philadelphia Inquirer. A stale third-party listing of Jaxon Smith-Njigba (knee) and Devon Witherspoon (hamstring) as questionable was discarded because the official Tuesday report lists Smith-Njigba as rest only.",
+  "Starter true/false flags for carried IR players and several depth players (e.g. Tre' Harris, Travis Burke, Ozzy Trapilo, Austin Booker, Dee Alford, Ty Okada, Deebo Samuel Sr., Xavier Legette, Nic Scourton) are inferred, not verified against 2026 depth charts.",
+  "Home/away for some Week 14 games (LAC-LV, SEA-NYG, PHI-IND, CHI-MIA, CIN-KC, CAR-NO) was not explicitly confirmed. SF (home vs Rams) and BUF (at Green Bay) are confirmed."
+ ],
+ "teams": {
+  "SF": {
+   "week14_result": "W 27-12 vs LA Rams (Dec 13, home). Clinched the NFC West, record 12-1. CB Deommodore Lenoir left late in the 4th quarter with a knee injury (Nate Hobbs replaced him for 12 snaps).",
+   "qb": {
+    "starter": "Brock Purdy",
+    "backup": "Mac Jones",
+    "changed_from_week14": false,
+    "notes": "Purdy started the Week 14 win and spoke to media ahead of the Chargers game. He is not on the injury report. Backup Mac Jones was listed limited (ankle) on Tuesday's estimated report."
+   },
+   "injuries": [
+    {
+     "player": "Deommodore Lenoir",
+     "position": "CB",
+     "status": "Doubtful",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee sprain (MCL) suffered Dec 13 vs Rams. Estimated DNP Monday and did not practice Tuesday Dec 15. Shanahan: not ruling him out yet, has a chance this week, not long-term. Headlines call it not looking good and say SF will likely be without him.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Mike Evans",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): Achilles tendinitis. Estimated DNP Monday, limited Tuesday Dec 15. Shanahan called playing Thursday realistic but not sure yet. Has played each of the last four games through it.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/mike-evans-returns-limited-practice-035552288.html"
+    },
+    {
+     "player": "Dominick Puni",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee sprain, limited Tuesday Dec 15. Shanahan: not ruling him out yet, think we were fortunate with it.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/206211-transcripts-shanahan-raheem-updates-49ers-chargers/"
+    },
+    {
+     "player": "Dre Greenlaw",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): neck, limited on Tuesday Dec 15 report.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "position": "WR",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): shoulder, limited Tuesday Dec 15. No coach concern reported.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Upton Stout",
+     "position": "CB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): shoulder, limited Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Luke Gifford",
+     "position": "LB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): neck, limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Garret Wallow",
+     "position": "LB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle, limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Mac Jones",
+     "position": "QB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle, limited Tuesday Dec 15. Backup QB.",
+     "starter": false,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Siran Neal",
+     "position": "CB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee and foot, limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/"
+    },
+    {
+     "player": "Malik Mustapha",
+     "position": "S",
+     "status": "IR",
+     "injury": "Forearm fracture. Moved from Out (Week 14) to injured reserve. Shanahan expects him back in four to six weeks.",
+     "starter": true,
+     "source": "https://www.49erswebzone.com/articles/205976-49ers-announce-roster-moves-mustapha/"
+    },
+    {
+     "player": "Colton McKivitz",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Ankle. Placed on IR when Nate Hobbs was activated (about three weeks ago). Still on IR.",
+     "starter": true,
+     "source": "https://www.49ers.com/news/49ers-activate-cb-nate-hobbs-place-ol-colton-mckivitz-on-the-injured-reserve-list"
+    },
+    {
+     "player": "Ricky Pearsall",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Knee (PCL). Listed on IR in Yahoo injury table dated Dec 14. No return window reported.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/teams/san-francisco/injuries/"
+    },
+    {
+     "player": "Christian Kirk",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Knee (meniscus). Listed on IR in Yahoo injury table dated Dec 14. No return window reported.",
+     "starter": false,
+     "source": "https://sports.yahoo.com/nfl/teams/san-francisco/injuries/"
+    },
+    {
+     "player": "De'Zhaun Stribling",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Ankle surgery. Shanahan (Dec 15): no setbacks, practice window expected to open next week ahead of Dec 27 vs Chiefs. Not available Week 15.",
+     "starter": false,
+     "source": "https://heavy.com/sports/nfl/san-francisco-49ers/49ers-rookie-injury-update-chargers-game/"
+    },
+    {
+     "player": "CJ West",
+     "position": "DT",
+     "status": "IR",
+     "injury": "MCL sprain. On IR, must miss at least four games. No activation reported.",
+     "starter": false,
+     "source": "https://www.cbssports.com/fantasy/football/news/49ers-c-j-west-placed-on-injured-reserve/"
+    },
+    {
+     "player": "Alfred Collins",
+     "position": "DT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Gracen Halton",
+     "position": "DT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "Official Wednesday Dec 16 game designations (Out/Doubtful/Questionable) were NOT yet indexed in search at collection time. Statuses for Lenoir, Evans, Puni, Greenlaw and the limited group are projections from Monday/Tuesday estimated reports and Shanahan comments. Re-check before kickoff.",
+    "49ers are 12-1 and already clinched the NFC West with the Week 14 win over the Rams, so there is some rest/caution incentive on a 4-day turnaround (Evans, Lenoir, Puni all nursing injuries).",
+    "Carried Week 14 absences: Nate Hobbs (CB) was ACTIVATED from IR about three weeks ago and played in Week 14, so he should not be carried as absent. Malik Mustapha moved from Out to IR (forearm fracture). McKivitz, Pearsall, Kirk, Stribling, CJ West still IR. Collins and Halton unknown (no update).",
+    "WR room is thin: Pearsall, Kirk and Stribling on IR, Evans (Achilles) and Deebo Samuel Sr. (shoulder) both limited. Brandin Cooks was promoted to the active roster earlier this month.",
+    "Short road trip to SoFi Stadium (Thursday 8:15 pm ET, Prime Video). Opponent Chargers are 2-11 and just changed offensive play-callers."
+   ],
+   "sources": [
+    "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
+    "https://www.49erswebzone.com/articles/206211-transcripts-shanahan-raheem-updates-49ers-chargers/",
+    "https://www.49erswebzone.com/articles/206200-injury-updates-deommodore-lenoir-chargers/",
+    "https://sports.yahoo.com/nfl/articles/mike-evans-returns-limited-practice-035552288.html",
+    "https://ninersnation.com/san-francisco-49ers-injuries/167317/49ers-cb-deommodore-lenoir-avoided-a-long-term-knee-injury",
+    "https://www.si.com/nfl/49ers/onsi/49ers-chargers-injury-report-not-looking-good-deommodore-lenoir",
+    "https://ca.sports.yahoo.com/news/49ers-likely-without-key-starter-154213792.html",
+    "https://www.foxsports.com/nfl/week-14-los-angeles-rams-vs-san-francisco-49ers-dec-13-2026-game-boxscore-11323",
+    "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html",
+    "https://www.49ers.com/news/49ers-activate-cb-nate-hobbs-place-ol-colton-mckivitz-on-the-injured-reserve-list",
+    "https://www.49erswebzone.com/articles/205976-49ers-announce-roster-moves-mustapha/",
+    "https://sports.yahoo.com/nfl/teams/san-francisco/injuries/",
+    "https://www.cbssports.com/fantasy/football/news/49ers-c-j-west-placed-on-injured-reserve/",
+    "https://heavy.com/sports/nfl/san-francisco-49ers/49ers-rookie-injury-update-chargers-game/",
+    "https://www.ninersnation.com/san-francisco-49ers-injuries/167019/49ers-sign-2-to-the-practice-squad-promote-brandin-cooks-to-the-active-roster",
+    "https://www.therx.com/nfl/49ers-vs-chargers-nfl-prediction-week-15-2026/57319/",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "LAC": {
+   "week14_result": "W 41-18 vs Las Vegas Raiders (Dec 13). First game after firing OC Mike McDaniel on Dec 7, offense had been averaging 15.8 points per game. Record now 2-11, already eliminated from the playoffs.",
+   "qb": {
+    "starter": "Justin Herbert",
+    "backup": "unverified (Trey Lance was the 2025 backup, 2026 depth chart not confirmed in search)",
+    "changed_from_week14": false,
+    "notes": "Herbert is not on the Monday/Tuesday injury reports. He is in the worst season of his career (2,040 yards, 8 TD, 13 INT through 11 games as of Dec 7) but the offense scored 41 in its first game under interim OC Shane Day."
+   },
+   "injuries": [
+    {
+     "player": "Derwin James Jr.",
+     "position": "S",
+     "status": "IR",
+     "injury": "Hamstring. On IR since about Oct 31. Designated to return Dec 14 (21-day window), estimated limited Monday and limited Tuesday. Must be activated to play Thursday. Harbaugh was optimistic but activation was NOT confirmed as of collection.",
+     "starter": true,
+     "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/chargers-designate-derwin-james-to-return-from-ir"
+    },
+    {
+     "player": "Daiyan Henley",
+     "position": "LB",
+     "status": "Doubtful",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee. Ruled Out for Week 14. Estimated DNP Monday and DNP Tuesday Dec 15. Third-party previews list him questionable.",
+     "starter": true,
+     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "player": "Kimani Vidal",
+     "position": "RB",
+     "status": "Doubtful",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee. Missed Week 14 vs Raiders. Estimated DNP Monday and DNP Tuesday Dec 15. One third-party listing has him doubtful.",
+     "starter": false,
+     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "player": "Scott Matlock",
+     "position": "DL",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): illness, did not practice Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "player": "Tre' Harris",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): back. Missed Week 14 after being questionable. Limited Monday and Tuesday.",
+     "starter": true,
+     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "player": "Travis Burke",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "Shoulder. Questionable in Week 14, limited Monday and Tuesday. CBS lists him Questionable for Week 15 vs San Francisco. Currently the right tackle with Slater and Pipkins on IR.",
+     "starter": true,
+     "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"
+    },
+    {
+     "player": "David Njoku",
+     "position": "TE",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): shoulder, limited Monday and Tuesday.",
+     "starter": true,
+     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "player": "Alex Harkey",
+     "position": "OL",
+     "status": "Questionable",
+     "injury": "Listed questionable in SI betting preview for Week 15. Injury not specified, not confirmed on the team report snippets.",
+     "starter": false,
+     "source": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+    },
+    {
+     "player": "Rashawn Slater",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Ankle. Still on IR. CBS lists expected return Week 16. Harbaugh has said he has a really good chance of playing again this season.",
+     "starter": true,
+     "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"
+    },
+    {
+     "player": "Trevor Penning",
+     "position": "OL",
+     "status": "IR",
+     "injury": "Concussion. On IR. CBS lists expected return Week 15 but no activation was found.",
+     "starter": false,
+     "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"
+    },
+    {
+     "player": "Tyler Biadasz",
+     "position": "C",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Trey Pipkins III",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Branson Taylor",
+     "position": "OL",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Isaiah World",
+     "position": "OT",
+     "status": "NFI",
+     "injury": "Carried from Week 14 NFI list. No update found.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "COACHING CHANGE: offensive coordinator Mike McDaniel was fired Dec 7 after a 1-11 start. Passing game coordinator/QB coach Shane Day is interim OC and play-caller. Week 14 (41 points vs LV) was his first game. Head coach is Jim Harbaugh.",
+    "Official Wednesday Dec 16 game designations were NOT found in search. Henley, Vidal, Harris, Burke, Matlock and Njoku statuses are projections from Monday/Tuesday estimated reports. Derwin James Jr. could be activated from IR before kickoff.",
+    "Offensive line is badly depleted: Slater, Pipkins, Biadasz, Penning and Branson Taylor on IR and right tackle Travis Burke questionable (shoulder).",
+    "Carried Week 14 absences: Derwin James Jr. had his practice window opened Dec 14 (still IR until activated). Slater and Penning still IR. Biadasz, Pipkins, Branson Taylor, Isaiah World unknown (no update). Chargers also waived Bud Dupree on Dec 14.",
+    "Team is 2-11 and eliminated. Home game on a 4-day turnaround (Thursday 8:15 pm ET at SoFi Stadium)."
+   ],
+   "sources": [
+    "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+    "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/chargers-designate-derwin-james-to-return-from-ir",
+    "https://sports.yahoo.com/nfl/articles/chargers-derwin-james-gets-optimistic-002725835.html",
+    "https://bytewire.news/chargers-open-derwin-james-21-day-practice-window-waive-bud-dupree/",
+    "https://www.chargers.com/news/raiders-injury-report-xxx",
+    "https://www.upi.com/Sports_News/NFL/2026/12/07/Los-Angeles-Chargers-fire-Mike-McDaniel/2671796666076",
+    "https://www.cbssports.com/nfl/news/chargers-fire-offensive-coordinator-mike-mcdaniel/",
+    "https://heavy.com/sports/nfl/los-angeles-chargers/jim-harbaugh-mike-mcdaniel-firing/",
+    "https://bleacherreport.com/liveblogs/25544735-nfl-week-14-live-updates-and-highlights-sunday-dec-13",
+    "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "https://theplayoffs.news/en/los-angeles-chargers-vs-san-francisco-49ers-prediction-nfl/",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "SEA": {
+   "week14_result": "W 38-10 vs New York Giants (Dec 13), a blowout. Record 8-5. Score comes from a single live-blog source.",
+   "qb": {
+    "starter": "Sam Darnold",
+    "backup": "unverified (Drew Lock was the 2025 backup, 2026 depth chart not confirmed in search)",
+    "changed_from_week14": false,
+    "notes": "Darnold is not on the Week 15 injury report. CBS profile: 24-of-32 for 371 yards and no turnovers over his last two games. No benching or injury news."
+   },
+   "injuries": [
+    {
+     "player": "Ty Okada",
+     "position": "S",
+     "status": "Out",
+     "injury": "Knee. Head coach Mike Macdonald said Dec 15 that Okada will not play Saturday at Philadelphia. Timeline suggests a regular-season return is possible.",
+     "starter": true,
+     "source": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles"
+    },
+    {
+     "player": "Nehemiah Pritchett",
+     "position": "CB",
+     "status": "Doubtful",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): hamstring. Missed Week 14. Did not practice in Tuesday Dec 15 walkthrough estimate.",
+     "starter": false,
+     "source": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles"
+    },
+    {
+     "player": "Rashid Shaheed",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle, new addition. Did not practice in Tuesday Dec 15 walkthrough estimate.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/rashid-shaheed-added-seahawks-injury-040836666.html"
+    },
+    {
+     "player": "Quenton Nelson",
+     "position": "G",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee (managing after a procedure). Did not practice Tuesday. Macdonald says he follows the same plan as last week when he sat Thursday and Friday but played.",
+     "starter": true,
+     "source": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles"
+    },
+    {
+     "player": "Abraham Lucas",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle. Limited in Tuesday Dec 15 walkthrough estimate, described as progress.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/seahawks-injury-report-features-progress-023814912.html"
+    },
+    {
+     "player": "Jarran Reed",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): toe. Reported as making progress on the Tuesday Dec 15 report, participation level not clear from snippets.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/seahawks-injury-report-features-progress-023814912.html"
+    },
+    {
+     "player": "Anthony Bradford",
+     "position": "G",
+     "status": "IR",
+     "injury": "Knee. Placed on IR Dec 9, needs season-ending surgery (injured Week 12 vs 49ers). Was the right guard, Grey Zabel expected to take over there.",
+     "starter": true,
+     "source": "https://www.cbssports.com/fantasy/football/news/seahawks-anthony-bradford-moved-to-injured-reserve/"
+    },
+    {
+     "player": "Jadarian Price",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Torn ACL in Dec 3 practice. Placed on season-ending IR around Dec 9.",
+     "starter": false,
+     "source": "https://sports.yahoo.com/nfl/articles/seahawks-put-price-bradford-ir-190058822.html"
+    },
+    {
+     "player": "Bud Clark",
+     "position": "S",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Elijah Arroyo",
+     "position": "TE",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "George Holani",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Irvin Charles",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Jake Bobo",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Julian Neal",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Mason Richman",
+     "position": "OL",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Robbie Ouzts",
+     "position": "FB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "Only the Tuesday Dec 15 walkthrough ESTIMATE was available. Wednesday and Thursday reports plus final designations were not yet published at collection time. Zach Charbonnet, Jaxon Smith-Njigba and Ernest Jones IV were listed as resting (not injury related).",
+    "Carried Week 14 absences: Anthony Bradford and Jadarian Price both moved from Out to season-ending IR (around Dec 9). Bud Clark, Arroyo, Holani, Charles, Bobo, Neal, Richman and Ouzts have no update (presumed still IR).",
+    "Roster moves before Week 14: signed DT Deven Eastern and LS Jacob Bobenmoyer to the active roster. RB Joe Mixon, CB Tyrone Broden and LB Josh Ross added to the practice squad (RB depth after Price's ACL).",
+    "Cross-country road trip on a short week (Saturday 5:00 pm ET at Lincoln Financial Field). Seattle is about a 10.5-point favorite with a total near 38.5 against a 4-9 Eagles team starting Joe Milton III.",
+    "Secondary depth is tested: S Ty Okada out, CB Pritchett not practicing, S Bud Clark and CB Julian Neal on IR."
+   ],
+   "sources": [
+    "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+    "https://sports.yahoo.com/nfl/articles/seahawks-injury-report-features-progress-023814912.html",
+    "https://sports.yahoo.com/nfl/articles/seahawks-put-price-bradford-ir-190058822.html",
+    "https://sports.yahoo.com/nfl/articles/rashid-shaheed-added-seahawks-injury-040836666.html",
+    "https://sports.yahoo.com/nfl/articles/seahawks-ty-okada-injury-timeline-064954120.html",
+    "https://www.cbssports.com/fantasy/football/news/seahawks-anthony-bradford-moved-to-injured-reserve/",
+    "https://www.fieldgulls.com/seattle-seahawks-roster/181876/seahawks-several-moves-active-roster-practice-squad-week-14-vs-giants-nfl-news",
+    "https://bleacherreport.com/liveblogs/25544735-nfl-week-14-live-updates-and-highlights-sunday-dec-13",
+    "https://www.cbssports.com/nfl/players/2180320/sam-darnold/",
+    "https://www.covers.com/nfl/seahawks-vs-eagles-prediction-picks-odds-early-leans-week-15-2026",
+    "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "PHI": {
+   "week14_result": "L 0-27 vs Indianapolis Colts (Dec 13), shut out. Joe Milton III went 10-of-18 for 69 yards and an interception and was replaced by Tanner McKee for the final drive. OLB Jalyx Hunt broke his hand. Record 4-9.",
+   "qb": {
+    "starter": "Joe Milton III",
+    "backup": "Tanner McKee",
+    "changed_from_week14": false,
+    "notes": "Nick Sirianni said Tuesday Dec 15 that Milton remains the starter vs Seattle. He said Milton was pulled late against the Colts because of the score (other starters also came out), not as a benching. Jalen Hurts is on injured reserve. McKee started first after Hurts went down, then Milton took over. Milton has 5 starts: 75-of-132, 865 yards, 5 TD, 4 INT. CBS notes he may have a short leash after two straight poor games."
+   },
+   "injuries": [
+    {
+     "player": "Jalen Hurts",
+     "position": "QB",
+     "status": "IR",
+     "injury": "On injured reserve (placed earlier in the season, which led to McKee and then Milton starting). No return news found.",
+     "starter": true,
+     "source": "https://www.cbssports.com/fantasy/football/news/eagles-joe-milton-hanging-on-to-starting-gig/"
+    },
+    {
+     "player": "Jonathan Greenard",
+     "position": "OLB",
+     "status": "IR",
+     "injury": "Placed on IR Dec 15. Season-ending ankle surgery after playing through an ankle injury all season.",
+     "starter": true,
+     "source": "https://www.inquirer.com/eagles/linebacker-jonathan-greenard-season-ending-injured-reserve-2026-season-20261215.html"
+    },
+    {
+     "player": "Jalyx Hunt",
+     "position": "OLB",
+     "status": "IR",
+     "injury": "Placed on IR Dec 15. Broken hand suffered Dec 13 vs Colts. Season over.",
+     "starter": true,
+     "source": "https://www.inquirer.com/eagles/linebacker-jonathan-greenard-season-ending-injured-reserve-2026-season-20261215.html"
+    },
+    {
+     "player": "Dallas Goedert",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): shoulder (injured Thanksgiving at Dallas, missed the last two games, called week-to-week by Rapoport). Estimated limited Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-dallas-goedert-193801270.html"
+    },
+    {
+     "player": "Jalen Carter",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): neck. Estimated limited Tuesday Dec 15. Snap count could be limited.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Riq Woolen",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): quad. Estimated DNP Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Kelee Ringo",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): hamstring. Estimated DNP Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Darius Cooper",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee (one outlet says shoulder). Estimated DNP Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Drew Kendall",
+     "position": "C",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee and heel. Estimated DNP Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Jihaad Campbell",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee and hip. Estimated limited Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Michael Carter II",
+     "position": "DB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): abdomen. Estimated limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Jonathan Jones",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle. Estimated limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Jeremiah Trotter Jr.",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): concussion. Estimated limited Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "DeVonta Smith",
+     "position": "WR",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): glute. Estimated full participant Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Jake Elliott",
+     "position": "K",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): abdomen. Estimated full participant Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Marcus Epps",
+     "position": "S",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): foot. Estimated full participant Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Smael Mondon Jr.",
+     "position": "LB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): ankle. Estimated full participant Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Kenny Moore II",
+     "position": "DB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): foot. Estimated full participant Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Moro Ojomo",
+     "position": "DT",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): elbow and knee. Estimated full participant Tuesday Dec 15.",
+     "starter": true,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Byron Young",
+     "position": "DT",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee and groin. Estimated full participant Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game"
+    },
+    {
+     "player": "Dontayvion Wicks",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Described as already sidelined and absent from the 17-player practice report, which implies a reserve list. Exact list and injury unverified.",
+     "starter": false,
+     "source": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
+    },
+    {
+     "player": "Lane Johnson",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. Not on the 17-player practice report and no activation found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Andre' Sam",
+     "position": "S",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Johnny Wilson",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Tank Bigsby",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Tucker Large",
+     "position": "DB",
+     "status": "NFI",
+     "injury": "Carried from Week 14 NFI list. No update found.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "QB: no change. Sirianni confirmed Joe Milton III starts Saturday despite the 27-0 shutout loss. Tanner McKee is the backup, Jalen Hurts is on IR.",
+    "Both starting edge rushers were lost on Dec 15: Jonathan Greenard (ankle surgery) and Jalyx Hunt (broken hand) went to season-ending IR. The Eagles signed OLB A.J. Epenesa.",
+    "Eagles listed 17 players on the Tuesday Dec 15 estimated (walkthrough) report: 4 DNP, 6 limited, 7 full. Wednesday and Thursday reports and final designations were not yet published at collection time. Saquon Barkley was NOT listed.",
+    "Carried Week 14 absences: Lane Johnson, Andre' Sam, Johnny Wilson, Tank Bigsby (IR) and Tucker Large (NFI) have no update and are presumed unchanged.",
+    "Team is 4-9 and roughly a 10.5-point home underdog. Cornerback depth is a concern (Woolen quad, Ringo hamstring both DNP) and WR depth is thin (Wicks sidelined, Cooper DNP)."
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/nick-sirianni-announces-eagles-arent-192328609.html",
+    "https://sports.yahoo.com/nfl/articles/eagles-decision-qb-joe-milton-204954233.html",
+    "https://www.cbssports.com/fantasy/football/news/eagles-joe-milton-hanging-on-to-starting-gig/",
+    "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193908/eagles-issue-estimated-injury-report-ahead-of-seahawks-game",
+    "https://sports.yahoo.com/nfl/articles/eagles-list-17-players-first-001319019.html",
+    "https://www.insidethebirds.com/inside-the-birds-philadelphia-eagles-injury-report-week-15-seattle-seahawks/",
+    "https://www.inquirer.com/eagles/linebacker-jonathan-greenard-season-ending-injured-reserve-2026-season-20261215.html",
+    "https://sports.yahoo.com/nfl/articles/eagles-place-jonathan-greenard-jalyx-220209900.html",
+    "https://sports.yahoo.com/nfl/articles/eagles-injury-report-dallas-goedert-193801270.html",
+    "https://insidetheiggles.com/eagles-first-injury-report-saquon-barkley-good-news-dallas-goedert-practices",
+    "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/",
+    "https://www.footballdb.com/scores/index.html",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "CHI": {
+   "week14_result": "W 29-23 vs Miami Dolphins (Dec 13). Record 11-2. Costly win: LB Devin Bush (torn ACL and lateral meniscus) and TE Stephen Carlson (torn ACL) were lost for the season and CB Cam Lewis suffered a high ankle sprain.",
+   "qb": {
+    "starter": "Caleb Williams",
+    "backup": "unverified (Tyson Bagent presumed, not confirmed in this week's search results)",
+    "changed_from_week14": false,
+    "notes": "Williams is playing through a finger injury and is expected to do so for the rest of the season. Described as minimal impact. No change at QB."
+   },
+   "injuries": [
+    {
+     "player": "Colston Loveland",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Left knee MCL sprain, week-to-week. Coach Ben Johnson said he will not practice this week, on track for a third straight missed game. Not placed on IR.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/bears-week-15-tuesday-injury-005635301.html"
+    },
+    {
+     "player": "Devin Bush",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Torn ACL and torn lateral meniscus Dec 13 vs Dolphins. Placed on IR Dec 15, season over.",
+     "starter": true,
+     "source": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-2026-december-15"
+    },
+    {
+     "player": "Stephen Carlson",
+     "position": "TE",
+     "status": "IR",
+     "injury": "Torn ACL Dec 13 vs Dolphins. Placed on IR Dec 15, season over.",
+     "starter": false,
+     "source": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-2026-december-15"
+    },
+    {
+     "player": "Cam Lewis",
+     "position": "CB",
+     "status": "Doubtful",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): high ankle sprain from Week 14, considered week-to-week (Jeremy Fowler). DNP on Tuesday Dec 15 estimate.",
+     "starter": false,
+     "source": "https://sports.yahoo.com/nfl/articles/bears-week-15-tuesday-injury-005635301.html"
+    },
+    {
+     "player": "Ozzy Trapilo",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): foot. DNP on Tuesday Dec 15 estimate. Described as a potentially notable setback after his return from offseason patellar surgery. Starter flag inferred.",
+     "starter": true,
+     "source": "https://www.bleachernation.com/bears/2026/12/15/bears-injury-report-121526/"
+    },
+    {
+     "player": "Austin Booker",
+     "position": "DE",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): oblique (hurt Week 14). DNP on Tuesday Dec 15 estimate. Starter flag inferred with Odeyingbo on IR.",
+     "starter": true,
+     "source": "https://www.bleachernation.com/bears/2026/12/15/bears-injury-report-121526/"
+    },
+    {
+     "player": "Clark Phillips III",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee. DNP on Tuesday Dec 15 estimate.",
+     "starter": false,
+     "source": "https://www.bleachernation.com/bears/2026/12/15/bears-injury-report-121526/"
+    },
+    {
+     "player": "Caleb Williams",
+     "position": "QB",
+     "status": "Probable",
+     "injury": "Finger. Playing through it for the rest of the year, minimal impact.",
+     "starter": true,
+     "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+    },
+    {
+     "player": "D'Andre Swift",
+     "position": "RB",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee. Full participant on Tuesday Dec 15 estimate, called encouraging.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/dandre-swift-colston-loveland-more-003253693.html"
+    },
+    {
+     "player": "Cole Kmet",
+     "position": "TE",
+     "status": "IR",
+     "injury": "On IR and confirmed out for the season.",
+     "starter": true,
+     "source": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0"
+    },
+    {
+     "player": "Braxton Jones",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Brittain Brown",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Coby Bryant",
+     "position": "S",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Dallis Flowers",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Dayo Odeyingbo",
+     "position": "DE",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Kentavius Street",
+     "position": "DT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Nephi Sewell",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Ray-Ray McCloud III",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Ruben Hyppolite II",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Tony Fields II",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Zavier Scott",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "Tight end room is gutted: Kmet (IR, season), Carlson (IR Dec 15, ACL) and Loveland (MCL, will not practice this week). TE Qadir Ismail was signed to the 53-man roster Monday Dec 14.",
+    "Linebacker depth: Devin Bush to IR on Dec 15 joins Sewell, Hyppolite and Fields on IR. LB Buddy Johnson was signed to the active roster from the practice squad.",
+    "Only the Tuesday Dec 15 ESTIMATED report was available (5 DNP: Loveland, Trapilo, Booker, Lewis, Phillips). Wednesday and Thursday reports and final designations were not yet published at collection time.",
+    "Carried Week 14 absences: Loveland still out (not on IR). Kmet confirmed out for the season. All other carried IR players have no update and are presumed unchanged.",
+    "Marquee game: 11-2 Bears at 11-2 Bills, Saturday 8:20 pm ET in Orchard Park, road trip on 6 days rest."
+   ],
+   "sources": [
+    "https://www.bleachernation.com/bears/2026/12/15/bears-injury-report-121526/",
+    "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-2026-december-15",
+    "https://sports.yahoo.com/nfl/articles/bears-week-15-tuesday-injury-005635301.html",
+    "https://sports.yahoo.com/nfl/articles/dandre-swift-colston-loveland-more-003253693.html",
+    "https://www.windycitygridiron.com/chicago-bears-injuries/129778/bears-injury-updates-for-devin-bush-cam-lewis-and-stephen-carlson-clark-phillips-austin-booker",
+    "https://nfltraderumors.co/bears-made-three-moves-put-two-on-ir/",
+    "https://heavy.com/sports/nfl/chicago-bears/bears-devin-bush-injury-update-bills/",
+    "https://www.cbssports.com/nfl/scoreboard/2026/regular/14/",
+    "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "BUF": {
+   "week14_result": "W 40-37 at Green Bay Packers (Sunday night, Dec 13). Came back from 17 down. Record 11-2. CB Dee Alford broke his forearm. Connor McGovern and Christian Benford needed medical attention in-game but are not on the Week 15 report.",
+   "qb": {
+    "starter": "Josh Allen",
+    "backup": "unverified (2026 backup not confirmed in search results)",
+    "changed_from_week14": false,
+    "notes": "Allen is not on the Bills injury report (only three players listed Tuesday). Led a 17-point comeback at Green Bay. No change."
+   },
+   "injuries": [
+    {
+     "player": "Dee Alford",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Broken forearm suffered Dec 13 at Green Bay, seen in a cast. Placed on injured reserve this week. Timeline conflict: one report says six to eight weeks, another says out for the season.",
+     "starter": true,
+     "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/147798/bills-vs-bears-injury-report-greg-rousseau-returns-to-practice"
+    },
+    {
+     "player": "Greg Rousseau",
+     "position": "OLB",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): knee. Did not practice at all last week. Estimated limited in Tuesday Dec 15 walkthrough, called encouraging. Wednesday full practice is the real test.",
+     "starter": true,
+     "source": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-vs-bears-one-new-addition-to-short-list"
+    },
+    {
+     "player": "Keleki Latu",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): thumb, new addition. Estimated DNP Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-vs-bears-one-new-addition-to-short-list"
+    },
+    {
+     "player": "T.J. Sanders",
+     "position": "DL",
+     "status": "Probable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): shoulder. Estimated full participant Tuesday Dec 15.",
+     "starter": false,
+     "source": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-vs-bears-one-new-addition-to-short-list"
+    },
+    {
+     "player": "Joshua Palmer",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Hamstring. Still on injured reserve per SI preview and DraftKings tracker.",
+     "starter": false,
+     "source": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0"
+    }
+   ],
+   "context_notes": [
+    "Very healthy roster: only three players (Latu, Rousseau, Sanders) on the first Week 15 report. Connor McGovern and Christian Benford were notably absent from it despite in-game scares at Green Bay.",
+    "New loss: CB Dee Alford (broken forearm) to IR. Starter flag for Alford is inferred (nickel role).",
+    "Only the Tuesday Dec 15 walkthrough ESTIMATE was available. Wednesday and Thursday reports and final designations were not yet published at collection time.",
+    "Short week after a Sunday night road game: played at Green Bay Dec 13 (night), hosts Chicago Saturday Dec 19 at 8:20 pm ET. Both teams are 11-2.",
+    "Carried Week 14 absence: Joshua Palmer still on IR."
+   ],
+   "sources": [
+    "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-vs-bears-one-new-addition-to-short-list",
+    "https://www.buffalorumblings.com/buffalo-bills-injuries/147798/bills-vs-bears-injury-report-greg-rousseau-returns-to-practice",
+    "https://sports.yahoo.com/nfl/articles/bills-vs-bears-injury-buffalo-144531632.html",
+    "https://sports.yahoo.com/nfl/articles/bills-vs-bears-tuesday-injury-124537065.html",
+    "https://heavy.com/sports/nfl/buffalo-bills/encouraging-injury-news-greg-rousseau/",
+    "https://www.packers.com/news/in-game-updates-week-14-bills-2026",
+    "https://www.yardbarker.com/nfl/articles/collapse_green_bay_packers_blow_17_point_lead_and_fall_to_the_buffalo_bills_40_37_in_week_14/s1_17293_44709524",
+    "https://www.footballdb.com/scores/index.html",
+    "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "CIN": {
+   "week14_result": "W 30-20 vs Kansas City Chiefs (Dec 13). Record 9-4. Zac Taylor said Monday no notable injuries came out of the game.",
+   "qb": {
+    "starter": "Joe Burrow",
+    "backup": "unverified (2026 backup not confirmed in search results)",
+    "changed_from_week14": false,
+    "notes": "Burrow has started all 13 games. He sprained an ankle in Week 12 vs New Orleans and was listed with ankle and ribs in Week 14: limited Wednesday Dec 9, full Thursday and Friday, no game designation, then played and beat the Chiefs. The Week 15 Wednesday practice report was not yet available at collection time, so his current practice status is unverified, but nothing reported suggests he is in doubt."
+   },
+   "injuries": [
+    {
+     "player": "Joe Burrow",
+     "position": "QB",
+     "status": "Probable",
+     "injury": "Ankle (sprained Week 12) and ribs. Full participant Thursday and Friday of Week 14 and played the full game Dec 13. Week 15 practice report not yet published, status carried from Week 14 pattern.",
+     "starter": true,
+     "source": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals"
+    },
+    {
+     "player": "Tee Higgins",
+     "position": "WR",
+     "status": "Probable",
+     "injury": "Hamstring. Progressed to full participation Thursday and Friday of Week 14 and was off the final report. Week 15 practice report not yet published.",
+     "starter": true,
+     "source": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals"
+    },
+    {
+     "player": "Mitch Tinsley",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "PROJECTED from practice participation (official game designation not found as of Dec 16): sat out Week 14, injury not specified in snippets. Week 15 designation pending.",
+     "starter": false,
+     "source": "https://statchasers.com/nfl/game-preview/bengals-vs-panthers-week-15-2026/"
+    },
+    {
+     "player": "Demetrius Knight Jr.",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "UNVERIFIED: did not practice Wednesday Dec 9 and was called day-to-day by Zac Taylor before the Chiefs game. Week 14 game status and Week 15 status not found.",
+     "starter": true,
+     "source": "https://www.wlwt.com/article/cincinnati-bengals-burrow-higgins-knight-injury-update-chiefs/74654251"
+    },
+    {
+     "player": "Erick All Jr.",
+     "position": "TE",
+     "status": "IR",
+     "injury": "Torn right ACL, season-ending. Still on IR.",
+     "starter": false,
+     "source": "https://statchasers.com/nfl/game-preview/bengals-vs-panthers-week-15-2026/"
+    },
+    {
+     "player": "Tanner Hudson",
+     "position": "TE",
+     "status": "IR",
+     "injury": "Still on IR per ESPN game page and StatChasers preview.",
+     "starter": false,
+     "source": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers"
+    },
+    {
+     "player": "Oren Burks",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Groin. On IR, listed as eligible to return in Week 15 but no activation or practice window found.",
+     "starter": false,
+     "source": "https://statchasers.com/nfl/game-preview/bengals-vs-panthers-week-15-2026/"
+    },
+    {
+     "player": "Cashius Howell",
+     "position": "DE",
+     "status": "IR",
+     "injury": "Listed injured/IR on ESPN and SI previews. No return news found.",
+     "starter": false,
+     "source": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers"
+    },
+    {
+     "player": "Ja'Sir Taylor",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Listed injured/IR on ESPN and SI previews. No return news found.",
+     "starter": false,
+     "source": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers"
+    },
+    {
+     "player": "Jalen Davis",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "Bengals are 9-4 and healthy: SI (Zac Taylor, Monday Dec 14) describes strong health entering the final stretch with no notable injuries from the Chiefs game.",
+    "The Week 15 Wednesday Dec 16 practice report was NOT found at collection time (Sunday game, first report is published Wednesday afternoon). Burrow, Higgins, Tinsley and Knight statuses should be re-checked.",
+    "Matchup edge: Carolina will be without leading tackler LB Devin Lloyd (adductor) and both starting corners are on IR, which helps the Bengals' recently revived run game and passing attack.",
+    "Carried Week 14 absences: All, Hudson, Burks, Howell and Ja'Sir Taylor still listed on IR. Jalen Davis unknown (no update).",
+    "Road game Sunday Dec 20, 1:00 pm ET in Charlotte. DT Jonathan Allen has been getting veteran rest days on Wednesdays (not an injury)."
+   ],
+   "sources": [
+    "https://www.si.com/nfl/bengals/onsi/zac-taylor-details-bengals-strong-health-entering-final-stretch-of-2026-season-01m9te53z324",
+    "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals",
+    "https://statchasers.com/nfl/game-preview/bengals-vs-panthers-week-15-2026/",
+    "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers",
+    "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html",
+    "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218997/chiefs-bengals-week-14-final-injury-report-ljarius-sneed-wont-return-yet",
+    "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/rapoport-burrow-dealing-with-a-sprained-ankle",
+    "https://www.wlwt.com/article/cincinnati-bengals-burrow-higgins-knight-injury-update-chiefs/74654251",
+    "https://atozsports.com/nfl/cincinnati-bengals-news/devin-lloyd-injury-update-bengals-panthers-nfl-week-15/",
+    "https://www.si.com/betting/bengals-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9tr6b52a3",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  },
+  "CAR": {
+   "week14_result": "W 52-35 vs New Orleans Saints (Dec 13), a shootout. Bryce Young threw for 312 yards. Record 7-6. LB Devin Lloyd left early with a groin/adductor injury and did not return.",
+   "qb": {
+    "starter": "Bryce Young",
+    "backup": "unverified (2026 backup not confirmed in search results, Andy Dalton is no longer with Carolina per the schedule file)",
+    "changed_from_week14": false,
+    "notes": "Young had been listed with a foot injury earlier but practiced fully all three days before Week 14, carried no designation, and threw for 312 yards vs New Orleans. No change. Week 15 Wednesday practice report not yet available."
+   },
+   "injuries": [
+    {
+     "player": "Devin Lloyd",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Grade 2 adductor (groin) strain from Dec 13 vs Saints. Coach Dave Canales said he does not expect Lloyd to play Sunday, out about two weeks, not going on IR. Team's leading tackler.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/panthers-expected-without-starting-linebacker-184853915.html"
+    },
+    {
+     "player": "Darren Waller",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Knee. Missed Week 14 vs Saints. ESPN and SI list him questionable for Week 15, official practice report not yet published.",
+     "starter": true,
+     "source": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers"
+    },
+    {
+     "player": "Jaycee Horn",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Quad, has missed 10 games. Canales said Horn returns to practice this week (21-day window). Only an outside chance to play Sunday, a return this fast is unlikely.",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/articles/panthers-expected-without-starting-linebacker-184853915.html"
+    },
+    {
+     "player": "Ikem Ekwonu",
+     "position": "OT",
+     "status": "PUP",
+     "injury": "Knee. Remains on reserve/PUP after the Panthers did not activate him Saturday Dec 12. Plan is to activate him before the end of the regular season.",
+     "starter": true,
+     "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+    },
+    {
+     "player": "Xavier Legette",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Knee. On IR, CBS lists expected return Week 17.",
+     "starter": true,
+     "source": "https://www.cbssports.com/nfl/teams/car/carolina-panthers/injuries/"
+    },
+    {
+     "player": "Taylor Moton",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Lower leg. On IR since about Oct 26. No return news found.",
+     "starter": true,
+     "source": "https://www.cbssports.com/nfl/teams/car/carolina-panthers/injuries/"
+    },
+    {
+     "player": "Mike Jackson",
+     "position": "CB",
+     "status": "IR",
+     "injury": "Groin. On IR (placed same week as Horn). No return news found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Nic Scourton",
+     "position": "EDGE",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": true,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Brady Christensen",
+     "position": "OL",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Cam Jackson",
+     "position": "DT",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Isaiah Simmons",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    },
+    {
+     "player": "Kemoko Turay",
+     "position": "EDGE",
+     "status": "IR",
+     "injury": "Carried from Week 14 IR list. No update found, presumed still on IR.",
+     "starter": false,
+     "source": "unverified - no update found in Dec 9-16 reporting (carried from Week 14 list)"
+    }
+   ],
+   "context_notes": [
+    "New for Week 15: starting LB and leading tackler Devin Lloyd is out (Grade 2 adductor strain, about two weeks).",
+    "CB Jaycee Horn is returning to practice this week (21-day IR window) but is unlikely to play Sunday. OT Ikem Ekwonu remains on PUP. Both starting tackles (Moton IR, Ekwonu PUP) and both starting corners (Horn, Mike Jackson) are on reserve lists.",
+    "The Week 15 Wednesday Dec 16 practice report was NOT found at collection time. Waller's status (questionable per ESPN/SI) and Young's practice participation should be re-checked.",
+    "Carried Week 14 absences: Horn (window opening), Ekwonu (PUP), Legette (IR, Week 17 target) and Moton (IR) confirmed still out. Mike Jackson, Scourton, Christensen, Cam Jackson, Simmons and Turay have no update.",
+    "Panthers are 7-6 and in the playoff race, home game Sunday Dec 20 at 1:00 pm ET. Defense allowed 35 to New Orleans in Week 14 while the offense scored 52."
+   ],
+   "sources": [
+    "https://sports.yahoo.com/nfl/articles/panthers-expected-without-starting-linebacker-184853915.html",
+    "https://www.cbssports.com/nfl/teams/car/carolina-panthers/injuries/",
+    "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers",
+    "https://www.yardbarker.com/nfl/articles/panthers_rule_out_lb_devin_lloyd_groin_for_week_15_vs_bengals/s1_17668_44711735",
+    "https://www.si.com/nfl/bengals/onsi/star-carolina-panthers-defender-ruled-out-of-bengals-matchup-01m9x70f49r8",
+    "https://heavy.com/sports/nfl/cincinnati-bengals/devin-lloyd-panthers-injury-news-bengals/",
+    "https://www.foxsports.com/nfl/week-14-new-orleans-saints-vs-carolina-panthers-dec-13-2026-game-boxscore-11318",
+    "https://sports.yahoo.com/nfl/articles/bryce-young-not-week-14-183335929.html",
+    "https://statchasers.com/nfl/game-preview/bengals-vs-panthers-week-15-2026/",
+    "https://www.si.com/betting/bengals-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9tr6b52a3",
+    "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+   ]
+  }
+ }
+}
