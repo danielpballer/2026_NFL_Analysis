@@ -1,0 +1,6 @@
+method,accuracy,log_loss,brier,margin_mae,margin_bias
+blend,0.6667,0.5433,0.1815,10.506,2.778
+pure_model,0.7333,0.5368,0.1791,10.83,3.1247
+market_spread,0.6667,0.5525,0.1863,10.4667,2.4667
+market_ml,0.6667,0.5257,0.1746,,
+coin_flip,0.5,0.6931,0.25,,

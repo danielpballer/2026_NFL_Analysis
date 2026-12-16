@@ -10,7 +10,7 @@ OUTPUT = ROOT / "output"
 import os
 
 SEASON = int(os.environ.get("NFLSIM_SEASON", 2026))
-WEEK = int(os.environ.get("NFLSIM_WEEK", 14))
+WEEK = int(os.environ.get("NFLSIM_WEEK", 15))
 PRIOR_SEASON = SEASON - 1
 
 NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
@@ -94,7 +94,7 @@ MARKET_WEIGHT_LATE_FROM = 10
 VALUE_EV_THRESHOLD = 0.05      # value-table cut from Week 10 (0.02 through Week 9)
 VALUE_EV_THRESHOLD_EARLY = 0.02
 VALUE_EV_THRESHOLD_FROM = 10
-MARGIN_SD = 12.7               # back to the 2023-25 closing-line value after Week 9: the 13.5/14.0 steps chased two upset weeks and the 135-game grid favours 12-12.7
+MARGIN_SD = 12.0               # after Week 14: 12 is at least as good as 12.7 in both halves of the season (Weeks 1-9 0.6248 v 0.6251, Weeks 10-14 0.5769 v 0.5787); was 12.7 since Week 9 (13.5/14.0 before that chased two upset weeks)
 EARLY_SEASON_SD = 1.0          # extra sd in Week 1, tapering to zero by Week 4 (team quality is less known)
 TOTAL_SD = 10.0
 N_SIMS = 20000
