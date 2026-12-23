@@ -1,0 +1,388 @@
+{
+  "collected_on": "2026-12-23",
+  "search_calls_used": 40,
+  "unverified": [
+    "Wednesday Dec 23 practice reports for the three Sunday games (TB-ATL, CLE-BAL, LAC-MIA) were not indexed at collection time. Every status for TB, ATL, CLE, BAL, LAC and MIA comes from Monday/Tuesday coach comments or aggregator listings (ESPN, CBS, SI, DraftKings Network, Statz), not from official game designations.",
+    "MIA starting QB is undecided as of Dec 23: Malik Willis started Week 15 after coming off IR, but Jeff Hafley would not commit to him for Week 16 (groin, Willis said about 75 percent). Kyle McCord starts if Willis cannot go. No official announcement found.",
+    "BAL: no report found that Lamar Jackson was designated to return or had a practice window opened. Jesse Minter said on Dec 22 that Brissett starts vs CLE. Absence of a designation is inferred from no report, not from the transaction wire.",
+    "Backup QBs not confirmed by any Dec 16+ source for TB, CLE, BAL, IND and LAC (LAC's Trey Lance is listed on IR with a groin injury by Statz only, CBS shows an expected Week 16 return).",
+    "TB: Bucky Irving and Antoine Winfield Jr. have conflicting listings (ESPN Out, CBS Questionable). No IR transaction found for Kameron Johnson (coach said season over). No Dec 16+ update on Benjamin Morrison. Home/away for the Week 15 Saints game not confirmed.",
+    "ATL: no Dec 16+ news found on A.J. Terrell, Jalon Walker, Samson Ebukam, Cameron Williams, Delarrin Turner-Yell, J.D. Bertrand, Malik Verdon, Michael Jerrell, Trey Sermon, DeAngelo Malone, Storm Norton or Anterio Thompson. The Falcons' Dec 18 report page mentioned Brian Robinson Jr., DeMarcco Hellams and LaCale London without detail visible, so whether Brian Robinson Jr. was designated to return is unknown. How and when Daniel Jones joined Atlanta was garbled in the search results and is not stated here.",
+    "CLE: Week 15 score vs the Giants is 21-13 per most outlets but one says 28-13. Timing of Deshaun Watson's knee injury and whether he has been formally placed on IR is unverified. No update found on Teven Jenkins or Joe Royer.",
+    "BAL: no Dec 16+ update on Durham Smythe, Ethan Pocic, Jovaughn Gwyn or Tavius Robinson. Chuma Edoga (knee, left the Dec 13 game) status unknown. Injury details for Keyon Martin and Roger Rosengarten not visible (listed questionable by ESPN/SI).",
+    "CIN: a search summary says CB Jalen Davis was activated from IR on Dec 3 (SI headline about a 'starting defensive back'), which conflicts with our Week 15 absent list. Not confirmed. No update on Erick All Jr. or Ja'Sir Taylor.",
+    "IND: exact date of Micheal Clemons' activation from IR is unclear (a Saturday in mid-December, most likely Dec 19). Arden Key and Drew Ogletree were limited on the official Tuesday estimate but one aggregator lists them Out. Sauce Gardner's IR date is reported as Dec 14, Dec 16 or Dec 17 by different outlets. Grover Stewart's specific injury not visible. No update on Carson Towt, D.J. Montgomery, Jaylon Carlies, Mo Alie-Cox or Will Musgrave.",
+    "LAC: no official Week 16 practice report yet (team practiced Tuesday without a required report). Daiyan Henley, Tre' Harris and Kimani Vidal are Questionable/Doubtful per CBS (Dec 21) but Out per Statz. No Dec 16+ update on Rashawn Slater, Tyler Biadasz, Trey Pipkins III, Trevor Penning or Branson Taylor. Justin Herbert's health status this week not reported (no report implies healthy).",
+    "MIA: Ollie Gordon II and Dante Trader Jr. are Out per Statz only. Jaylen Wright's injury is shoulder per one source and quadricep per another. No Dec 16+ update on most of the Week 15 IR list."
+  ],
+  "teams": {
+    "TB": {
+      "week15_result": "Lost 32-20 to the Saints on Sun Dec 20 after leading 17-6 in the third quarter. Four turnovers and two long TDs allowed. Baker Mayfield was 17-of-34 for 167 yards with 2 INT and a lost fumble. Loss dropped TB to 5-9 and eliminated them from the playoffs (Carolina clinched the NFC South).",
+      "qb": {
+        "starter": "Baker Mayfield",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "No report of a change or a new injury. Mayfield had three second-half turnovers in the Week 15 collapse. He was on the report in mid-November (foot, right thumb) but nothing dated Dec 16+ lists him. Wednesday Dec 23 practice report not yet available."
+      },
+      "injuries": [
+        {"player": "Bucky Irving", "position": "RB", "status": "Doubtful", "injury": "Ankle plus a personal matter. Ruled out for Week 15 vs NO. Todd Bowles said Mon Dec 21 he is 'doing better' and back in Tampa but would not say if he plays again this season. ESPN and SI list him Out for Week 16, CBS lists Questionable. No official designation yet.", "starter": true, "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-bucky-irving-doing-better-encouraging-that-hes-back-in-tampa"},
+        {"player": "Tristan Wirfs", "position": "OT", "status": "Questionable", "injury": "Knee. Bowles said Mon Dec 21 he is 'sore' and will be evaluated during the practice week. ESPN lists Questionable.", "starter": true, "source": "https://www.espn.com/nfl/team/injuries/_/name/tb/tampa-bay-buccaneers"},
+        {"player": "Antoine Winfield Jr.", "position": "S", "status": "Doubtful", "injury": "Ankle. Out for Week 15 vs NO. Bowles has said the team is uncertain whether he returns this season. ESPN lists Out, CBS lists Questionable (as of Dec 21-22).", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Kameron Johnson", "position": "WR", "status": "Out", "injury": "Fractured ankle. Bowles said he will miss the rest of the season (ESPN injury page, week of Dec 21). IR transaction not yet confirmed.", "starter": false, "source": "https://www.espn.com/nfl/team/injuries/_/name/tb/tampa-bay-buccaneers"},
+        {"player": "Kenny Gainwell", "position": "RB", "status": "IR", "injury": "Shoulder, hurt vs Carolina, placed on IR about Dec 2. Still on IR, no return designation found.", "starter": false, "source": "https://nfltraderumors.co/buccaneers-place-rb-kenneth-gainwell-on-ir-among-three-roster-moves/"},
+        {"player": "Benjamin Morrison", "position": "CB", "status": "IR", "injury": "Placed on IR in late November. No Dec 16+ update or return designation found, presumed still out (unverified).", "starter": false, "source": "https://nfltraderumors.co/buccaneers-place-rb-kenneth-gainwell-on-ir-among-three-roster-moves/"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Kenny Gainwell still on IR. Benjamin Morrison still on IR (no new report). Josh Hayes is no longer on the roster: he was activated from IR and waived the next day (about Dec 8-9 per Bucs Report), so he should be dropped from the absent list.",
+        "Eliminated from the playoffs at 5-9 after blowing a 17-6 lead to the Saints. Local coverage calls it the likely end of the Todd Bowles era. Motivation is a question for the final three games.",
+        "Backfield is thin: Irving has missed time with an ankle injury and a personal matter (unresolved retirement talk), Gainwell is on IR, and Sean Tucker scored both TDs in Week 15.",
+        "Left tackle Tristan Wirfs (knee) is the key line question this week. Chris Godwin Jr. returned to full practice before Week 15 after missing Week 14.",
+        "Faces a Falcons team making a QB change to Daniel Jones (first start for Atlanta)."
+      ],
+      "sources": [
+        "https://www.yardbarker.com/nfl/articles/why_the_buccaneers_lost_32_20_to_the_saints_in_week_15/s1_17615_44740803",
+        "https://www.buccaneers.com/news/takeaways-from-buccaneers-saints-week-15",
+        "https://www.bucsnation.com/tampa-bay-buccaneers-game-information/70464/week-15-game-recap-bucs-eliminated-how-can-todd-bowles-survive",
+        "https://www.pewterreport.com/bucs-vs-saints-most-disappointing-in-week-15/",
+        "https://sports.yahoo.com/nfl/articles/nfc-south-panthers-clinch-division-004523793.html",
+        "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-bucky-irving-doing-better-encouraging-that-hes-back-in-tampa",
+        "https://www.si.com/nfl/buccaneers/onsi/todd-bowles-gives-positive-new-update-on-buccaneers-star-bucky-irving-2026",
+        "https://www.espn.com/nfl/team/injuries/_/name/tb/tampa-bay-buccaneers",
+        "https://www.cbssports.com/nfl/teams/tb/tampa-bay-buccaneers/injuries/",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+        "https://www.si.com/betting/buccaneers-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+        "https://nfltraderumors.co/buccaneers-place-rb-kenneth-gainwell-on-ir-among-three-roster-moves/",
+        "https://bucsreport.com/2026/12/09/buccaneers-shuffle-roster-with-multiple-moves/",
+        "https://buccaneers.com/news/bucs-release-week-16-depth-chart-keionte-scott-role-continues-to-grow"
+      ]
+    },
+    "ATL": {
+      "week15_result": "Won 22-21 at Washington on Sun Dec 20. Andy Dalton threw for 309 yards and 3 TD in a late comeback. Bijan Robinson left with a knee injury and Drake London left with a concussion. Falcons are 4-10.",
+      "qb": {
+        "starter": "Daniel Jones",
+        "backup": "Andy Dalton",
+        "changed_from_week15": true,
+        "notes": "Head coach Kevin Stefanski announced Tue Dec 22 that Daniel Jones starts Sunday vs TB, replacing Andy Dalton despite Dalton's 309-yard, 3-TD win at Washington. It is a coaching decision, not an injury: Stefanski said the team feels 'really confident in Daniel and how he's gotten up to speed'. It is Jones' first start for Atlanta and his first game action since a torn Achilles. He is Atlanta's fourth starting QB this season. Michael Penix Jr. remains on IR (Grade 2 AC joint sprain, left throwing shoulder) and expects to play by Week 18 per The Athletic. The schedule file's Daniel Jones listing is correct."
+      },
+      "injuries": [
+        {"player": "Michael Penix Jr.", "position": "QB", "status": "IR", "injury": "Grade 2 AC joint sprain, left (throwing) shoulder. On IR, expects to be back by Week 18 per The Athletic (reported Dec 21-22).", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Bijan Robinson", "position": "RB", "status": "Questionable", "injury": "Knee, left the Dec 20 win at Washington. Stefanski said Mon Dec 21 there is 'nothing structurally wrong, nothing torn' but the knee is stiff and swollen. Day-to-day. The betting line moved against Atlanta on the news.", "starter": true, "source": "https://www.si.com/betting/concerning-bijan-robinson-injury-update-drops-falcons-odds-vs-buccaneers-in-nfl-week-16"},
+        {"player": "Drake London", "position": "WR", "status": "Questionable", "injury": "Concussion protocol after leaving the Dec 20 game at Washington. Must clear protocol before Sunday.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Divine Deablo", "position": "LB", "status": "IR", "injury": "Forearm. On IR, earliest possible return is Week 17 (DraftKings Network, Dec 22). Out for Week 16.", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Da'Shawn Hand", "position": "DT", "status": "IR", "injury": "Quadriceps, needs surgery. Season over (DraftKings Network, Dec 22).", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Brian Robinson Jr.", "position": "RB", "status": "IR", "injury": "On IR last week. He appears on the Falcons' Dec 18 injury report page, which may mean a practice window was opened, but no detail was visible. Treat as still out (unverified).", "starter": false, "source": "https://www.atlantafalcons.com/team/injury-report/"},
+        {"player": "A.J. Terrell", "position": "CB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Jalon Walker", "position": "OLB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Samson Ebukam", "position": "DE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Cameron Williams", "position": "OT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Delarrin Turner-Yell", "position": "S", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "J.D. Bertrand", "position": "LB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Malik Verdon", "position": "LB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Michael Jerrell", "position": "OT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Trey Sermon", "position": "RB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "DeAngelo Malone", "position": "LB", "status": "PUP", "injury": "Carried on PUP in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Storm Norton", "position": "OT", "status": "PUP", "injury": "Carried on PUP in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Anterio Thompson", "position": "DT", "status": "NFI", "injury": "Carried on NFI in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Divine Deablo and Da'Shawn Hand confirmed still on IR. Brian Robinson Jr. unclear (appears on the Dec 18 report page). All other carried IR/PUP/NFI players had no Dec 16+ news and are presumed still out. No activations found.",
+        "QB change by choice: Daniel Jones replaces Andy Dalton one week after Dalton's best game. Stefanski called the situation 'unique'. Jones has not played since a torn Achilles, so rust and mobility are open questions.",
+        "Both top skill players are in doubt: Bijan Robinson (knee, day-to-day) and Drake London (concussion protocol). If both sit, Jones starts with a depleted supporting cast.",
+        "Falcons are 4-10 and out of the division race (Carolina clinched the NFC South in Week 15). Tampa Bay at 5-9 is also eliminated, so this is an evaluation game for both sides.",
+        "Penix targeting Week 18 means Week 16 and possibly Week 17 belong to Jones."
+      ],
+      "sources": [
+        "https://www.usnews.com/news/sports/articles/2026-12-22/falcons-announce-jones-will-make-1st-start-at-quarterback-after-daltons-3-touchdown-game-in-win",
+        "https://www.atlantafalcons.com/news/kevin-stefanski-acknowledges-unique-quarterback-situation-as-daniel-jones-takes-over",
+        "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+        "https://www.nationalfootballpost.com/2026/12/22/report-falcons-to-start-qb-daniel-jones-vs-buccaneers",
+        "https://bleacherreport.com/articles/25548271-daniel-jones-reportedly-named-falcons-qb1-vs-bucs-over-dalton-teams-4th-starting-qb-season",
+        "https://sports.yahoo.com/nfl/articles/stefanski-defends-falcons-qb-change-225600715.html",
+        "https://www.si.com/betting/concerning-bijan-robinson-injury-update-drops-falcons-odds-vs-buccaneers-in-nfl-week-16",
+        "https://www.si.com/betting/buccaneers-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+        "https://www.forbes.com/sites/bryantoporek/2026/12/21/fantasy-football-week-16-injury-report-bijan-robinson-amon-ra-st-brown-mike-evans-and-more/",
+        "https://www.atlantafalcons.com/team/injury-report/"
+      ]
+    },
+    "CLE": {
+      "week15_result": "Lost to the Giants on Sun Dec 20, 21-13 per most outlets (one outlet says 28-13). Shedeur Sanders committed three turnovers. In-game injuries: RT Tytus Howard (knee, ruled out), CB Tyson Campbell (ankle), LB Quincy Williams (concussion evaluation).",
+      "qb": {
+        "starter": "Shedeur Sanders",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Sanders played the Week 15 loss to the Giants (three turnovers). Rumors that he was checked for a concussion were dismissed by head coach Todd Monken, who said there was no concussion check to his knowledge. NBC Sports (Dec 22) says Sanders will presumably start the rest of the season. Deshaun Watson is out after surgery Monday for a tibial plateau fracture and torn LCL in his left knee, with ACL surgery to follow in March. No Dec 16+ source names the current QB2. The schedule file's Sanders listing is correct."
+      },
+      "injuries": [
+        {"player": "Deshaun Watson", "position": "QB", "status": "Out", "injury": "Left knee: surgery Monday to repair a tibial plateau fracture and torn LCL, second surgery in March for a torn ACL. Season over and 2027 in jeopardy (NBC Sports roundup, Dec 22). Formal IR placement not confirmed.", "starter": false, "source": "https://sports.yahoo.com/fantasy/articles/nfl-week-16-injury-report-222502637.html"},
+        {"player": "Tytus Howard", "position": "OT", "status": "Questionable", "injury": "Knee, left the Dec 20 Giants game and was ruled out. Listed Questionable and day-to-day for Week 16 at BAL (CBS, Dec 20).", "starter": true, "source": "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/"},
+        {"player": "Quincy Williams", "position": "LB", "status": "Questionable", "injury": "Concussion protocol. Evaluated after the Dec 20 Giants game, Monken confirmed Mon Dec 21 he is in the protocol.", "starter": true, "source": "https://heavy.com/sports/nfl/cleveland-browns/more-bad-news-as-injury-hits-explosive-starter/"},
+        {"player": "Tyson Campbell", "position": "CB", "status": "Questionable", "injury": "Ankle, hurt Dec 20 vs the Giants. Described as week-to-week, listed Questionable by ESPN and SI. Lean toward missing Week 16.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/tyson-campbell-quincy-williams-headline-202917992.html"},
+        {"player": "Quinshon Judkins", "position": "RB", "status": "Questionable", "injury": "Concussion. Missed Week 14 (ATL) and Week 15 (NYG). Monken expects him to practice this week, which points to a Week 16 return.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/browns-good-quinshon-judkins-news-185613421.html"},
+        {"player": "Mike Hall Jr.", "position": "DT", "status": "Questionable", "injury": "Listed Questionable on ESPN and SI Week 16 listings (injury detail not visible).", "starter": false, "source": "https://www.espn.com/nfl/team/injuries/_/name/cle/cleveland-browns"},
+        {"player": "Carson Schwesinger", "position": "LB", "status": "IR", "injury": "Leg injury. Placed on IR Dec 8 and reported out for the season.", "starter": true, "source": "https://www.espn.com/nfl/team/transactions/_/name/cle/cleveland-browns"},
+        {"player": "Kalia Davis", "position": "DT", "status": "IR", "injury": "Quad. Will spend the rest of the 2026 season on IR.", "starter": false, "source": "https://www.espn.com/nfl/team/injuries/_/name/cle/cleveland-browns"},
+        {"player": "Jeremiah Owusu-Koramoah", "position": "LB", "status": "PUP", "injury": "On reserve/PUP since May 8. No change.", "starter": false, "source": "https://www.espn.com/nfl/team/transactions/_/name/cle/cleveland-browns"},
+        {"player": "Teven Jenkins", "position": "G", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Joe Royer", "position": "TE", "status": "NFI", "injury": "Carried on NFI in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Carson Schwesinger (IR, season over), Kalia Davis (IR, season over) and Jeremiah Owusu-Koramoah (PUP) are all still out. Teven Jenkins and Joe Royer had no new report and are presumed still out. No activations found.",
+        "Linebacker depth is very thin: Schwesinger is out for the year and Quincy Williams is in concussion protocol. LB Krys Barnes and RB Hassan Haskins were practice-squad elevations on Dec 19.",
+        "Offensive concerns: RT Tytus Howard (knee) is day-to-day, and RB Quinshon Judkins is trying to return from a two-game concussion absence. WR Denzel Boston cleared concussion protocol before Week 15.",
+        "Deshaun Watson's knee injury may have ended his time in Cleveland, leaving Sanders as the QB for the final three games under head coach Todd Monken.",
+        "Dec 22 practice-squad moves: signed CB Isaiah Johnson and DT Jay'viar Suggs, released RB Ulysses Bentley."
+      ],
+      "sources": [
+        "https://heavy.com/sports/nfl/cleveland-browns/shedeur-sanders-concussion-rumors-todd-monken-giants/",
+        "https://sports.yahoo.com/fantasy/articles/nfl-week-16-injury-report-222502637.html",
+        "https://www.espn.com/nfl/team/injuries/_/name/cle/cleveland-browns",
+        "https://www.espn.com/nfl/team/transactions/_/name/cle/cleveland-browns",
+        "https://www.cbssports.com/nfl/teams/cle/cleveland-browns/injuries/",
+        "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+        "https://sports.yahoo.com/nfl/articles/browns-good-quinshon-judkins-news-185613421.html",
+        "https://heavy.com/sports/nfl/cleveland-browns/more-bad-news-as-injury-hits-explosive-starter/",
+        "https://heavy.com/sports/nfl/cleveland-browns/tytus-howard-leg-injury-giants-nfl-news/",
+        "https://sports.yahoo.com/nfl/articles/tyson-campbell-quincy-williams-headline-202917992.html",
+        "https://www.dawgsbynature.com/cleveland-browns-news/141316/browns-make-2-roster-moves-plus-a-positive-denzel-boston-update-saturday"
+      ]
+    },
+    "BAL": {
+      "week15_result": "Tied the Steelers 13-13 in overtime at Pittsburgh on Sun Dec 20. The tie ended an eight-game losing streak but left Baltimore 4-9-1 and eliminated from the playoffs. Jacoby Brissett was 23-of-37 for 181 yards, 0 TD, 1 INT. Tyler Loop returned from IR and kicked the fourth-quarter field goals.",
+      "qb": {
+        "starter": "Jacoby Brissett",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Head coach Jesse Minter said Tue Dec 22 that Brissett will start vs the Browns (NBC Sports player news). Lamar Jackson is still on IR (right thumb fractured and dislocated Nov 1 vs Buffalo, surgery, 6-10 week timeline). No report found that he has been designated to return, had a practice window opened, or been activated. NBC's Dec 22 roundup says the thumb will likely sideline him for the rest of the regular season, and the team is now eliminated. The schedule file's Brissett listing is correct."
+      },
+      "injuries": [
+        {"player": "Lamar Jackson", "position": "QB", "status": "IR", "injury": "Right thumb fracture and dislocation (Nov 1), surgery. Still on IR as of Dec 22 with no designation to return reported. Minter named Brissett the Week 16 starter.", "starter": true, "source": "https://nbcsports.com/fantasy/football/player-news/2026-12-22/minter-brissett-will-start-against-browns"},
+        {"player": "Trey Hendrickson", "position": "OLB", "status": "IR", "injury": "Elbow, hurt in Week 12 at Houston and never returned to practice. Placed on IR about Dec 18-19, ending his season (3 sacks in 10 games).", "starter": true, "source": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88892/ravens-place-olb-trey-hendrickson-on-ir-ending-his-2026-season"},
+        {"player": "Devontez Walker", "position": "WR", "status": "IR", "injury": "Knee, hurt Dec 13 vs Tampa Bay. Placed on IR Sat Dec 19.", "starter": false, "source": "https://www.baltimoreravens.com/news/devontez-walker-injured-reserve-devin-duvernay-roster-moves-ravens-steelers"},
+        {"player": "Nate Wiggins", "position": "CB", "status": "Questionable", "injury": "Concussion protocol (reported mid-December). Listed Questionable for Week 16 by ESPN/SI.", "starter": true, "source": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
+        {"player": "Roger Rosengarten", "position": "OT", "status": "Questionable", "injury": "Listed Questionable for Week 16 by ESPN/SI (injury detail not visible).", "starter": true, "source": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
+        {"player": "Keyon Martin", "position": "CB", "status": "Questionable", "injury": "Listed Questionable for Week 16 by ESPN/SI (injury detail not visible).", "starter": false, "source": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
+        {"player": "Bilhal Kone", "position": "CB", "status": "IR", "injury": "Still on IR. He was not activated before Week 15 and the team's activation is expected this week, so he could return vs CLE. Not yet official.", "starter": false, "source": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88905/ravens-place-wr-devontez-walker-on-ir-activate-k-tyler-loop"},
+        {"player": "Tyler Loop", "position": "K", "status": "Probable", "injury": "ACTIVATED from IR on Sat Dec 19 (right groin, missed five games). Kicked in Week 15 at Pittsburgh. Fill-in kicker Riley Patterson was released. No longer an absence.", "starter": true, "source": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88905/ravens-place-wr-devontez-walker-on-ir-activate-k-tyler-loop"},
+        {"player": "Tavius Robinson", "position": "OLB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Ethan Pocic", "position": "C", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Durham Smythe", "position": "TE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Jovaughn Gwyn", "position": "G", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Tyler Loop was ACTIVATED (Dec 19) and kicked in Week 15, so remove him. Bilhal Kone is still on IR but expected to be activated this week. Durham Smythe, Ethan Pocic, Jovaughn Gwyn and Tavius Robinson had no new report and are presumed still on IR.",
+        "New IR placements since the last run: OLB Trey Hendrickson (elbow, season over) and WR Devontez Walker (knee). Adisa Isaac and Kaimon Rucker fill out the edge rotation with rookie Mike Green. WR Devin Duvernay was promoted.",
+        "Baltimore is 0-8-1 in its last nine and officially eliminated at 4-9-1. With nothing to play for, bringing Lamar Jackson back this season looks unlikely even though the team has not formally shut him down.",
+        "Brissett (acquired from Arizona after Jackson's injury) has thrown multiple TD passes in only one of his starts. The offense managed 13 points in Week 15.",
+        "Kicker stability is restored with Loop back from a five-game groin absence."
+      ],
+      "sources": [
+        "https://nbcsports.com/fantasy/football/player-news/2026-12-22/minter-brissett-will-start-against-browns",
+        "https://www.baltimoreravens.com/news/game-recap-ravens-tie-steelers-pittsburgh-week-15",
+        "https://www.rotowire.com/football/headlines/jacoby-brissett-news-held-without-td-in-week-15-654400",
+        "https://sports.yahoo.com/nfl/articles/why-ravens-steelers-finished-13-001000347.html",
+        "https://www.baltimorebeatdown.com/baltimore-ravens-news/88892/ravens-place-olb-trey-hendrickson-on-ir-ending-his-2026-season",
+        "https://www.baltimorebeatdown.com/baltimore-ravens-news/88905/ravens-place-wr-devontez-walker-on-ir-activate-k-tyler-loop",
+        "https://www.baltimoreravens.com/news/devontez-walker-injured-reserve-devin-duvernay-roster-moves-ravens-steelers",
+        "https://bvmsports.com/2026/12/19/ravens-releasing-k-riley-patterson-activating-k-tyler-loop/",
+        "https://nbcsports.com/fantasy/football/news/nfl-week-16-injury-report-davante-adams-to-return-to-practice-chase-brown-banged-up-plus-more",
+        "https://www.cbssports.com/fantasy/football/news/ravens-lamar-jackson-door-not-closed-on-return-this-season/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/pelissero-ravens-not-closing-door-on-jackson-return",
+        "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+        "https://www.espn.com/nfl/recap?gameId=401873116"
+      ]
+    },
+    "CIN": {
+      "week15_result": "Lost 45-20 at Carolina on Sun Dec 20 (blowout, trailed 45-13). Joe Burrow was 22-of-37 for 257 yards and 2 TD. Chase Brown (88 yards on 13 carries) hurt his ankle in the second half with starters still on the field. Bengals are 9-5.",
+      "qb": {
+        "starter": "Joe Burrow",
+        "backup": "Joe Flacco",
+        "changed_from_week15": false,
+        "notes": "Burrow was listed as limited (ribs, described by the team as general soreness) on Tuesday Dec 22's estimated report. Zac Taylor: 'He'll be one of the guys that's limited through the week and be ready to go on Saturday.' Expected to start Sat Dec 26 at IND."
+      },
+      "injuries": [
+        {"player": "Joe Burrow", "position": "QB", "status": "Probable", "injury": "Ribs/general soreness. Limited on Tue Dec 22 report. Taylor says he will be limited all week and play Saturday.", "starter": true, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Chase Brown", "position": "RB", "status": "Questionable", "injury": "Ankle, hurt in the second half Dec 20 at Carolina. Limited on Tue Dec 22 estimate. Ian Rapoport reported his Week 16 availability is in 'real doubt'. Taylor disputed that and said he has a chance to play Saturday. Short week works against him.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/bengals-concerning-chase-brown-rb-153657724.html"},
+        {"player": "Cedric Johnson", "position": "DE", "status": "Out", "injury": "Shoulder. Did not practice Tue Dec 22 and Taylor said he will be out this week.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/zac-taylor-provides-injury-updates-183342449.html"},
+        {"player": "Swayze Bozeman", "position": "LB", "status": "Questionable", "injury": "Neck. Did not practice Tue Dec 22.", "starter": false, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Jordan Battle", "position": "S", "status": "Probable", "injury": "Neck. Full participant on the official Tue Dec 22 report (one outlet said limited).", "starter": true, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Samaje Perine", "position": "RB", "status": "Questionable", "injury": "Hip. Limited Tue Dec 22. Matters because he is the next back up if Chase Brown sits.", "starter": false, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "PJ Jules", "position": "S", "status": "Questionable", "injury": "Ankle. Limited Tue Dec 22.", "starter": false, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Colbie Young", "position": "WR", "status": "Questionable", "injury": "Ribs. Limited Tue Dec 22.", "starter": false, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Oren Burks", "position": "LB", "status": "IR", "injury": "Groin. On IR since Nov 21, practice window opened last week, full participant Tue Dec 22 but still awaiting activation. Could be activated before Saturday.", "starter": false, "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"},
+        {"player": "Cashius Howell", "position": "DE", "status": "IR", "injury": "Wrist. On IR since Nov 3. No Dec 16+ update, presumed still out.", "starter": false, "source": "https://www.espn.com/nfl/team/transactions/_/name/cin/cincinnati-bengals"},
+        {"player": "Tanner Hudson", "position": "TE", "status": "IR", "injury": "On IR since Oct 19. No Dec 16+ update, presumed still out.", "starter": false, "source": "https://www.espn.com/nfl/team/transactions/_/name/cin/cincinnati-bengals"},
+        {"player": "Erick All Jr.", "position": "TE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Ja'Sir Taylor", "position": "CB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Oren Burks is still on IR but designated to return and practicing fully. Cashius Howell, Tanner Hudson, Erick All Jr. and Ja'Sir Taylor are presumed still on IR. Jalen Davis may already be off IR: a search summary says he was activated Dec 3 (unconfirmed), so he is left out of the injuries list and flagged in unverified.",
+        "Saturday road game on a six-day week after a 45-20 blowout loss. Tuesday's report was an estimate from a walk-through.",
+        "At 9-5 Cincinnati is still in the playoff race, so motivation is high. Zac Taylor was criticized for leaving starters in while down 45-13, which is when Chase Brown was hurt.",
+        "Run game is the question: Brown (ankle) is in doubt and Samaje Perine (hip) was limited too.",
+        "DT Jonathan Allen sat out Tuesday for rest only, not an injury."
+      ],
+      "sources": [
+        "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals",
+        "https://www.bengals.com/news/bengals-panthers-recap-postgame-notes-quotes-stats-week-15-2026",
+        "https://www.wlwt.com/article/bengals-panthers-week-15-live-updates-playoff-race-2026/74743926",
+        "https://www.cincyjungle.com/cincinnati-bengals-injuries/209392/bengals-vs-colts-injury-report-joe-burrow-chase-brown",
+        "https://sports.yahoo.com/nfl/articles/bengals-joe-burrow-limited-general-185709807.html",
+        "https://sports.yahoo.com/nfl/articles/bengals-concerning-chase-brown-rb-153657724.html",
+        "https://sports.yahoo.com/nfl/articles/zac-taylor-provides-injury-updates-183342449.html",
+        "https://www.yardbarker.com/nfl/articles/bengals_zac_taylor_disputes_chase_brown_injury_report_says_joe_burrow_will_play_vs_colts_despite_soreness/s1_13132_44748848",
+        "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-tuesday-injury-report-at-colts-nfl-week-16-joe-burrow-chase-brown/",
+        "https://www.espn.com/nfl/team/transactions/_/name/cin/cincinnati-bengals",
+        "https://www.si.com/nfl/bengals/onsi/bengals-activating-starting-defensive-back-from-injured-reserve-release-offensive-tackle-01m8yw2c0gnm"
+      ]
+    },
+    "IND": {
+      "week15_result": "Lost 20-14 to the Titans on Sun Dec 20 after trailing 20-0 at halftime. A fourth-and-18 pass fell incomplete with 17 seconds left. Anthony Richardson was 18-of-32 for 145 yards, 0 TD, 0 INT, plus 46 rushing yards and a rushing TD. Colts are 4-10 and were swept by Tennessee. CB Justin Walley (concussion), LB CJ Allen (hamstring) and DT Grover Stewart left the game.",
+      "qb": {
+        "starter": "Anthony Richardson",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Richardson started and finished Week 15 and is not on the Week 16 injury report. CBS/RotoWire (Dec 20-21) says he will look to bounce back in Week 16 against the Bengals. No report of a benching or injury. The orbital-fracture story that surfaces in searches is from a prior season and was discarded. The schedule file's Richardson listing is correct. Backup not named in any Dec 16+ source."
+      },
+      "injuries": [
+        {"player": "Justin Walley", "position": "CB", "status": "Doubtful", "injury": "Concussion, hurt Dec 20 vs Tennessee. Did not practice Tue Dec 22 and is in the protocol. Stampede Blue calls his availability on a short week highly unlikely.", "starter": true, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "CJ Allen", "position": "LB", "status": "IR", "injury": "Hamstring, hurt Dec 20 vs Tennessee. Placed on season-ending IR on Tue Dec 22.", "starter": true, "source": "https://www.washingtonpost.com/sports/nfl/2026/12/22/colts-cj-allen-grover-stewart-injured-reserve/ac46c816-fe37-11f1-80de-af242cb53285_story.html"},
+        {"player": "Grover Stewart", "position": "DT", "status": "IR", "injury": "Left the Dec 20 game and did not return (specific injury not visible). Placed on season-ending IR on Tue Dec 22.", "starter": true, "source": "https://www.washingtonpost.com/sports/nfl/2026/12/22/colts-cj-allen-grover-stewart-injured-reserve/ac46c816-fe37-11f1-80de-af242cb53285_story.html"},
+        {"player": "Sauce Gardner", "position": "CB", "status": "IR", "injury": "Neck. Moved from Out to IR in the week of Dec 14-17 (outlets differ on the day). Expected to miss the rest of the season per Ian Rapoport.", "starter": true, "source": "https://www.stampedeblue.com/indianapolis-colts-news/131024/colts-make-roster-moves-including-anticipated-one-regarding-cb-sauce-gardner"},
+        {"player": "Will Mallory", "position": "TE", "status": "IR", "injury": "Hamstring. Placed on IR on a Saturday in mid-December (most likely Dec 19).", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/indianapolis-makes-roster-moves-181159022.html"},
+        {"player": "Micheal Clemons", "position": "DE", "status": "Questionable", "injury": "ACTIVATED from IR (toe) in mid-December, so no longer an IR absence. Now on the report with an elbow injury and did not practice Tue Dec 22.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/indianapolis-makes-roster-moves-181159022.html"},
+        {"player": "Arden Key", "position": "DE", "status": "Questionable", "injury": "Ankle. Limited on Tue Dec 22 estimated report (one aggregator lists him Out).", "starter": false, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "Drew Ogletree", "position": "TE", "status": "Questionable", "injury": "Knee. Returned in a limited capacity Tue Dec 22 (one aggregator lists him Out).", "starter": false, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "Johnathan Edwards", "position": "CB", "status": "Questionable", "injury": "Listed Questionable by one aggregator on Dec 22 (injury detail not visible, low confidence).", "starter": false, "source": "https://news-usa.today/colts-bengals-release-injury-reports-walley-concussed-burrow-brown/"},
+        {"player": "Bernhard Raimann", "position": "OT", "status": "Probable", "injury": "Elbow. Full participant Tue Dec 22.", "starter": true, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "Anthony Gould", "position": "WR", "status": "Probable", "injury": "Knee. Full participant Tue Dec 22.", "starter": false, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "Akeem Davis-Gaither", "position": "LB", "status": "IR", "injury": "On IR since Nov 14. Designated to return on Tue Dec 22 (21-day window opened) but did not practice that day. Unlikely to be activated for Saturday.", "starter": false, "source": "https://sportsnewsreport.com/stories/colts-linebacker-akeem-davis-gaither-returns-to-practice-ahead-of-week-16-mxzhoxna-qhd0"},
+        {"player": "Alec Pierce", "position": "WR", "status": "IR", "injury": "Heel. On IR. Stampede Blue (Dec 22) says he is progressing well in rehab but a 2026 return remains unlikely.", "starter": true, "source": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday"},
+        {"player": "Mo Alie-Cox", "position": "TE", "status": "IR", "injury": "On IR since Nov 14. No Dec 16+ update, presumed still out.", "starter": false, "source": "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts"},
+        {"player": "Carson Towt", "position": "TE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "D.J. Montgomery", "position": "WR", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Jaylon Carlies", "position": "LB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Will Musgrave", "position": "TE", "status": "PUP", "injury": "Carried on PUP in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Micheal Clemons was ACTIVATED from IR (now Questionable, elbow). Sauce Gardner moved from Out to IR (season likely over). Akeem Davis-Gaither is still on IR but was designated to return Dec 22. Alec Pierce and Mo Alie-Cox are still on IR. Carson Towt, D.J. Montgomery, Jaylon Carlies and Will Musgrave had no new report.",
+        "Defense is being gutted: starters CJ Allen (LB) and Grover Stewart (DT) went to season-ending IR on Dec 22, Gardner is on IR, and CB Justin Walley is in concussion protocol on a short week.",
+        "Tight end room is depleted: Will Mallory, Mo Alie-Cox and Carson Towt are on IR and Drew Ogletree (knee) is limited.",
+        "Colts are 4-10 and playing out the string. Saturday game on a six-day week, with Tuesday's report an estimate from a walk-through.",
+        "Offense scored zero first-half points vs Tennessee. Richardson took responsibility for the offensive issues."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/recap/_/gameId/401873131",
+        "https://www.cbssports.com/fantasy/football/news/colts-anthony-richardson-poor-showing-in-week-15-loss/",
+        "https://www.colts.com/news/colts-comeback-falls-short-in-week-15-loss-to-titans",
+        "https://sports.yahoo.com/nfl/articles/colts-richardson-20-14-loss-232001467.html",
+        "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday",
+        "https://sports.yahoo.com/nfl/articles/indianapolis-colts-injury-report-week-234618483.html",
+        "https://www.washingtonpost.com/sports/nfl/2026/12/22/colts-cj-allen-grover-stewart-injured-reserve/ac46c816-fe37-11f1-80de-af242cb53285_story.html",
+        "https://foxsports.com/stories/nfl/colts-will-finish-the-season-with-two-more-defensive-starters-on-seasonending-injured-reserve",
+        "https://www.stampedeblue.com/indianapolis-colts-news/131024/colts-make-roster-moves-including-anticipated-one-regarding-cb-sauce-gardner",
+        "https://sports.yahoo.com/nfl/articles/indianapolis-makes-roster-moves-181159022.html",
+        "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts",
+        "https://sportsnewsreport.com/stories/colts-linebacker-akeem-davis-gaither-returns-to-practice-ahead-of-week-16-mxzhoxna-qhd0",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+        "https://news-usa.today/colts-bengals-release-injury-reports-walley-concussed-burrow-brown/"
+      ]
+    },
+    "LAC": {
+      "week15_result": "Lost 31-21 at home to the 49ers on Thursday night, Dec 17. Justin Herbert fumbles and receiver drops were blamed for the offense's problems. Derwin James Jr. returned from IR for the game. Chargers are 2-12 (eliminated since Dec 6).",
+      "qb": {
+        "starter": "Justin Herbert",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Herbert started Week 15 and is projected to start at Miami. He missed time earlier with a concussion (entered protocol after Week 11, back in early December) and nothing dated Dec 16+ lists a new injury. No official Week 16 practice report yet. Trey Lance is listed on IR with a groin injury by Statz (CBS shows an expected Week 16 return), so the QB2 is unconfirmed."
+      },
+      "injuries": [
+        {"player": "Kimani Vidal", "position": "RB", "status": "Questionable", "injury": "Knee (MCL sprain), out since Week 12 and inactive in Week 15. Returned to practice Tue Dec 22 (NBC Sports). CBS listed Doubtful on Dec 21, Statz lists Out.", "starter": false, "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/vidal-knee-returns-to-practice"},
+        {"player": "Tre' Harris", "position": "WR", "status": "Questionable", "injury": "Back. Inactive the past two games. Questionable per CBS (Dec 21), Out per Statz.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Daiyan Henley", "position": "LB", "status": "Questionable", "injury": "Knee. Has missed the past five games. Questionable per CBS (Dec 21), Out per Statz. Lean toward out.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Donte Jackson", "position": "CB", "status": "Questionable", "injury": "Hamstring. Questionable on CBS and DraftKings Network listings (Dec 21-22).", "starter": true, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "RJ Mickens", "position": "S", "status": "Questionable", "injury": "Fibula/lower leg. Questionable on CBS and DraftKings Network listings (Dec 21-22).", "starter": false, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Derwin James Jr.", "position": "S", "status": "Probable", "injury": "ACTIVATED from IR on Dec 17 (hamstring, out since Week 3) and played Week 15 vs the 49ers. Not on the Dec 21 CBS list. No longer an absence.", "starter": true, "source": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir"},
+        {"player": "Trey Lance", "position": "QB", "status": "IR", "injury": "Groin. Listed on IR by Statz (CBS shows an expected Week 16 return). Unconfirmed.", "starter": false, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Rashawn Slater", "position": "OT", "status": "IR", "injury": "Right ankle surgery. Still listed on IR (Statz preview). No return designation found.", "starter": true, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Isaiah World", "position": "OT", "status": "NFI", "injury": "Still out (listed Out in the Statz Week 16 preview).", "starter": false, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Tyler Biadasz", "position": "C", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Trey Pipkins III", "position": "OT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Trevor Penning", "position": "OL", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Branson Taylor", "position": "OL", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: Derwin James Jr. was ACTIVATED Dec 17 and played, so remove him. Rashawn Slater (IR) and Isaiah World (NFI) are still out. Tyler Biadasz, Trey Pipkins III, Trevor Penning and Branson Taylor had no new report and are presumed still on IR.",
+        "Draft-position game: the 2-12 Chargers visit the 1-13 Dolphins in what NFL.com frames as the race for the No. 1 pick. Local coverage calls it the 'Tank Bowl'. Motivation is suspect on both sides.",
+        "Ten days of rest after the Thursday Dec 17 loss, but a cross-country trip for a 1:00 pm ET kickoff.",
+        "Offensive line remains patched together with Slater, Biadasz, Pipkins and Penning all on IR. Herbert was blamed for fumbles in Week 15 behind that line.",
+        "No official practice report was required Tuesday. First Week 16 report is due Wednesday/Thursday."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/chargers-week-15-pff-grades-190153152.html",
+        "https://www.si.com/nfl/chargers/onsi/chargers-eliminated-tank-bowl-set-dolphins-draft-order",
+        "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
+        "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16",
+        "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
+        "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+        "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
+        "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/vidal-knee-returns-to-practice"
+      ]
+    },
+    "MIA": {
+      "week15_result": "Lost 28-7 at Green Bay on Sun Dec 20, the eighth straight loss. Malik Willis came off IR and started: 9-of-15 for 110 yards and 1 TD. Dolphins are 1-13.",
+      "qb": {
+        "starter": "Malik Willis (unconfirmed - Kyle McCord starts if Willis's groin keeps him out)",
+        "backup": "Kyle McCord",
+        "changed_from_week15": false,
+        "notes": "The schedule file's Kyle McCord listing is out of date for Week 15 and uncertain for Week 16. McCord started five games while Willis was on IR. Willis (groin) was activated Sat Dec 19 and started Week 15 at Green Bay, with McCord back to QB2 and Brady Cook QB3. Willis told the FOX crew he was about 75 percent. On Mon Dec 21 head coach Jeff Hafley would not commit to Willis for the Chargers game and could not say whether the groin would let him practice or play. Hafley's stated rule before Week 15 was 'If Malik can play, Malik is going to play.' The Statz preview projects McCord. If McCord starts, changed_from_week15 becomes true. Watch the Wednesday to Friday reports."
+      },
+      "injuries": [
+        {"player": "Malik Willis", "position": "QB", "status": "Questionable", "injury": "Groin. Activated from IR Dec 19 after five games out and started Week 15 at roughly 75 percent. Hafley non-committal on Mon Dec 21 about his availability for Week 16.", "starter": true, "source": "https://heavy.com/sports/nfl/miami-dolphins/hafley-malik-willis-status-questions-news/"},
+        {"player": "Ollie Gordon II", "position": "RB", "status": "Doubtful", "injury": "Ankle. Was expected out for Week 15 at Green Bay. Statz Week 16 preview lists him Out, DraftKings Network has him TBD.", "starter": false, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Dante Trader Jr.", "position": "S", "status": "Doubtful", "injury": "Groin. Out per the Statz Week 16 preview, Doubtful on another listing.", "starter": false, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Jaylen Wright", "position": "RB", "status": "Questionable", "injury": "Shoulder per one source, quadricep per another. Hafley said Mon Dec 21 he is day-to-day.", "starter": false, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Jonah Savaiinaea", "position": "G", "status": "Questionable", "injury": "Ankle. Questionable per the Statz Week 16 preview.", "starter": true, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "Jalen Reagor", "position": "WR", "status": "Questionable", "injury": "Quadricep. Questionable per the Statz Week 16 preview.", "starter": false, "source": "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026"},
+        {"player": "De'Von Achane", "position": "RB", "status": "IR", "injury": "Torn ACL (suffered vs Kansas City). On IR, out for the season.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/dolphins-injury-8-players-ir-174600005.html"},
+        {"player": "Malik Washington", "position": "WR", "status": "IR", "injury": "Torn ACL. Out for the season (NBC Sports and DraftKings Network, Dec 22).", "starter": true, "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"},
+        {"player": "Zach Sieler", "position": "DT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Bradley Pinion", "position": "P", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": true, "source": "none found (carried from Week 15 list)"},
+        {"player": "Jordan Phillips", "position": "DT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Chris Johnson", "position": "CB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Chukwuebuka Godrick", "position": "OT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Cole Turner", "position": "TE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Rodney McGraw", "position": "DE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Ronnie Harrison Jr.", "position": "LB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Seydou Traore", "position": "TE", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Trey Moore", "position": "LB", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Zeek Biggers", "position": "DT", "status": "IR", "injury": "Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"},
+        {"player": "Darrell Baker Jr.", "position": "CB", "status": "PUP", "injury": "Carried on PUP in Week 15. No Dec 16+ update found, presumed still out (unverified).", "starter": false, "source": "none found (carried from Week 15 list)"}
+      ],
+      "context_notes": [
+        "Week 15 absentee check: De'Von Achane and Malik Washington are confirmed out for the season (torn ACLs). All other carried IR/PUP players had no Dec 16+ news and are presumed still out. The only activation found is QB Malik Willis (Dec 19), who was not on our Week 15 absent list.",
+        "QB is a true toss-up: Willis at about 75 percent or Kyle McCord, who started the previous five games. The offense scored 7 points with Willis in Week 15.",
+        "Draft stakes: Miami is 1-13 and a loss to the 2-12 Chargers would push its odds of the No. 1 pick to about 96 percent per NFL.com. Jeff Hafley publicly shut down tanking talk.",
+        "Running back room is thin: Achane is on IR, Ollie Gordon II (ankle) is likely out and Jaylen Wright is day-to-day.",
+        "Home game on normal rest against a Chargers team coming off ten days of rest."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/takeaways-dolphins-brutal-loss-packers-215404558.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/malik-willis-completes-nine-passes-in-return",
+        "https://www.rotowire.com/football/headlines/kyle-mccord-news-returning-to-backup-duties-for-week-15-654045",
+        "https://sports.yahoo.com/nfl/articles/former-packers-qb-malik-willis-190117642.html",
+        "https://sports.yahoo.com/nfl/articles/dolphins-hc-jeff-hafley-raises-161328754.html",
+        "https://heavy.com/sports/nfl/miami-dolphins/hafley-malik-willis-status-questions-news/",
+        "https://dolphinstalk.com/2026/12/jeff-hafley-press-conference-tanking-malik-willis-injury",
+        "https://sports.yahoo.com/nfl/articles/why-willis-status-remains-mystery-205139682.html",
+        "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16",
+        "https://statz.ai/nfl/news/chargers-vs-dolphins-prediction-picks-odds-december-27-2026",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+        "https://lindyssports.com/nfl/miami-dolphins/dolphins-injury-report-malik-willis-back-vs-packers-as-ollie-gordon-ii-expected-out",
+        "https://sports.yahoo.com/nfl/articles/dolphins-injury-8-players-ir-174600005.html"
+      ]
+    }
+  }
+}

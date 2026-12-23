@@ -1,0 +1,1485 @@
+{
+  "collected_on": "2026-12-23",
+  "search_calls_used": 40,
+  "unverified": [
+    "TIMING: the session clock at collection was about 11:55 pm ET on Tue Dec 22 (Dec 23 UTC). No Wednesday Dec 23 report existed yet, so the official final game designations for HOU at PHI (Thursday) were NOT available. Every HOU and PHI status is inferred from the Monday/Tuesday estimated (walkthrough) practice reports and coach comments, and should be rechecked against the Wednesday report.",
+    "Friday games (GB at CHI, BUF at DEN, LA at SEA): only the Tue Dec 22 estimated walkthrough reports were available. Out/Doubtful/Questionable/Probable values are my mapping of participation (DNP, limited, full) plus coach comments, not official designations, which are due Thu Dec 24.",
+    "Backup quarterbacks for HOU, GB, CHI, BUF, DEN, LA and SEA were not confirmed by any search result and are recorded as unverified. Only PHI's backup (Cole Payton) is sourced.",
+    "LA Davante Adams: designated to return Dec 22 and limited in the walkthrough, but not activated from IR as of collection. Whether he is activated for Friday is unknown.",
+    "LA Myles Garrett: the Seahawks.com injury report lists a Rams LB Myles Garrett (knee, DNP). Recorded as reported, but his roster details were not independently confirmed.",
+    "HOU Henry To'oTo'o: carried as IR last week yet listed on the Week 16 practice report (DNP, hand/shoulder). Whether he was activated or is in a 21-day window is unconfirmed. Ed Ingram being out is from a Yahoo preview and an aggregator, not an official designation. The Tuesday Texans report was not retrieved in full (only Monday participation is itemised).",
+    "HOU Blake Fisher IR: date (about Dec 15) and the link to the Christian Barmore roster move come from search summaries and were not read in full.",
+    "PHI: injuries for several limited or DNP players (Cooper, Campbell, N. Smith, Ringo, J. Jones, Kendall, Stowers, Elliott) were not specified in snippets. Sources disagree on whether Monday had 7 or 9 non-participants. Lane Johnson's status is presumed IR.",
+    "GB: Collin Oliver's activation from IR is inferred from his listing as a full participant without an IR tag. Brandon Cisse's and Karl Brooks's starter flags are uncertain. No news found on Edgerrin Cooper, Jayden Reed, Javon Hargrave, Chris Brooks or Luke Musgrave.",
+    "CHI: Dayo Odeyingbo's return timeline conflicts across trackers. Whether Coby Bryant is activated this week is unknown. Ozzy Trapilo's IR date (Dec 17 or 19) and starter flag are uncertain. Clinch scenario (win vs win-or-tie) conflicts between outlets.",
+    "DEN: Tyler Badie's return-window outcome and Sai'vion Jones's status are unconfirmed. One source listed Singleton and Cooper as limited rather than DNP. Uwazurike's activation date is Dec 9-12 depending on source.",
+    "Carried IR/PUP/NFI players marked 'No update found' (HOU 8, PHI 5, GB 5, CHI 10, DEN 5, LA 12, SEA 9) are presumed unchanged because nothing surfaced. They were not individually verified, and their source URL is a team transaction or injury page rather than a player-specific article.",
+    "Week 15 home/away was not confirmed for GB vs MIA, BUF vs CHI, DEN vs LV and LA vs DAL. Scores are confirmed.",
+    "WebFetch to team sites is blocked, so all details come from search-result summaries. Starter flags for depth players are best judgement."
+  ],
+  "teams": {
+    "HOU": {
+      "week15_result": "Lost 16-10 at home to Jacksonville (Sun Dec 20). Dropped to 5-9, locked into the first losing season under DeMeco Ryans, and the result clinched the AFC South for the Jaguars, who started backup QB Quinn Ewers. C.J. Stroud went 27-of-45 for 235 yards, 1 TD, 2 INT plus a lost fumble on a strip-sack by Josh Hines-Allen. The offense was 1-of-13 on third down. No QB benching.",
+      "qb": {
+        "starter": "C.J. Stroud",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Stroud is the expected starter. He does not appear on the Texans practice report in any result found, called the last three losses embarrassing and vowed change at Philadelphia, and previews note he needs 279 passing yards to reach 4,000. No benching talk found. The backup QB name was not confirmed by any search result."
+      },
+      "injuries": [
+        {
+          "player": "Ed Ingram",
+          "position": "G",
+          "status": "Out",
+          "injury": "Ankle (hurt Week 14). Missed Week 15, did not practice on the Week 16 estimated reports. A Dec 22 Yahoo preview says he is out for a second straight game. Official game designation due Wed Dec 23 was not yet published at collection.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-face-major-injury-concerns-143439821.html"
+        },
+        {
+          "player": "Tommy Togiai",
+          "position": "DT",
+          "status": "Doubtful",
+          "injury": "Hip. Listed as did not practice on the Texans' estimated Week 16 report. One aggregator lists him as out. Official designation pending Wed Dec 23.",
+          "starter": true,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Henry To'oTo'o",
+          "position": "LB",
+          "status": "Doubtful",
+          "injury": "Hand/shoulder. Did not practice on the estimated Week 16 report. Was carried as IR last week (ESPN log shows IR on Sep 15) so his appearance on the practice report implies a return window or activation that was not confirmed. Outlets split between out and questionable.",
+          "starter": true,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Will Anderson Jr.",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Foot. Limited on the estimated Monday Dec 21 report. DraftKings lists status as to be determined.",
+          "starter": true,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Derek Stingley Jr.",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee. Limited on the estimated Monday Dec 21 report.",
+          "starter": true,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Jadeveon Clowney",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Ankle/foot. Limited on the estimated Monday Dec 21 report. A later update described him as trending toward playing.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/newest-texans-injury-report-ahead-032257018.html"
+        },
+        {
+          "player": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Abdomen. Limited on the estimated Monday Dec 21 report. Was cleared off the report before the Week 15 game and played.",
+          "starter": true,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Logan Hall",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Knee. Limited on the estimated Monday Dec 21 report.",
+          "starter": false,
+          "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+        },
+        {
+          "player": "Dominique Robinson",
+          "position": "DE",
+          "status": "IR",
+          "injury": "Placed on injured reserve Mon Dec 21 (new this week). Season over with three games left.",
+          "starter": false,
+          "source": "https://nfltraderumors.co/texans-place-de-dominique-robinson-on-injured-reserve"
+        },
+        {
+          "player": "Blake Fisher",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Hamstring. Placed on injured reserve around Dec 15 with a four-game minimum, which ends his season. Not on last week's carried list.",
+          "starter": false,
+          "source": "https://www.si.com/nfl/texans/onsi/texans-place-ot-on-season-ending-ir-to-make-space-for-christian-barmore"
+        },
+        {
+          "player": "David Montgomery",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Foot. Placed on IR Dec 8-9, season-ending. Still out.",
+          "starter": true,
+          "source": "https://nfltraderumors.co/texans-put-rb-david-montgomery-on-ir-among-other-moves/"
+        },
+        {
+          "player": "Azeez Al-Shaair",
+          "position": "LB",
+          "status": "IR",
+          "injury": "On IR since Nov 17 per ESPN transaction log. No return designation found. Still out.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "British Brooks",
+          "position": "FB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "E.J. Speed",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "Jake Hummel",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "James Neal III",
+          "position": "OL",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "Jayden Higgins",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "Jaylin Noel",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "K.C. Ossai",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        },
+        {
+          "player": "M.J. Stewart",
+          "position": "S",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans"
+        }
+      ],
+      "context_notes": [
+        "Shortest week of the slate: Sunday home game then Thursday night at Philadelphia on 4 days rest. Team sites and DraftKings list an 8:15 pm ET kickoff on Dec 24. Houston is about a 7-point road favorite with a total near 37 per previews.",
+        "Eliminated at 5-9 after three straight losses. Stroud publicly called the season embarrassing and local coverage says changes are needed and Ryans is under heat for clock management. Motivation is a question for both teams.",
+        "Offensive line is a problem: Houston Press called it a disaster vs Jacksonville, G Ed Ingram is set to miss a second straight game and OT Blake Fisher went to IR. Jacksonville ran 44 times for 161 yards on the defense.",
+        "Roster moves: DE Dominique Robinson to IR Dec 21 and DT Jaden Crumedy signed from the practice squad Dec 22. An SI headline says an offensive tackle went to season-ending IR to make room for DT Christian Barmore (details not read in full).",
+        "Carried-absence check: Montgomery and Al-Shaair confirmed still on IR. To'oTo'o is now on the practice report (DNP). Brooks, Speed, Hummel, Neal, Higgins, Noel, Ossai and Stewart had no news and are presumed still on IR."
+      ],
+      "sources": [
+        "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+        "https://sports.yahoo.com/nfl/articles/newest-texans-injury-report-ahead-032257018.html",
+        "https://sports.yahoo.com/nfl/articles/latest-texans-injury-report-ahead-010716786.html",
+        "https://www.si.com/nfl/texans/onsi/texans-practice-report-offers-first-look-at-who-could-miss-vs-eagles",
+        "https://sports.yahoo.com/nfl/articles/eagles-face-major-injury-concerns-143439821.html",
+        "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026",
+        "https://www.espn.com/nfl/team/transactions/_/name/hou/houston-texans",
+        "https://nfltraderumors.co/texans-place-de-dominique-robinson-on-injured-reserve",
+        "https://nfltraderumors.co/texans-put-rb-david-montgomery-on-ir-among-other-moves/",
+        "https://www.si.com/nfl/texans/onsi/texans-place-ot-on-season-ending-ir-to-make-space-for-christian-barmore",
+        "https://athlonsports.com/nfl/3-winners-and-4-losers-in-texans-16-10-loss-to-jaguars",
+        "https://www.houstonpress.com/news/nfl-week-15-recap-jacksonville-jaguars-16-houston-texans-10/",
+        "https://sports.yahoo.com/nfl/articles/texans-c-j-stroud-doubles-163138809.html",
+        "https://www.nfl.com/schedules/2026/by-week/week-15",
+        "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+      ]
+    },
+    "PHI": {
+      "week15_result": "Lost 25-17 at home to Seattle (Sat Dec 19). Fell to 4-10 and was eliminated from the playoffs, the first miss under Nick Sirianni. QB Joe Milton III (16-of-24, 235 yards, 2 total TD) was carted off late in the fourth quarter with a left ankle injury after a fourth-down sack. Tanner McKee finished and threw a game-ending interception on a Hail Mary. Saquon Barkley left with another stinger.",
+      "qb": {
+        "starter": "Tanner McKee",
+        "backup": "Cole Payton",
+        "changed_from_week15": true,
+        "notes": "QB CHANGE. Sirianni confirmed on 94 WIP on Tue Dec 22 that McKee starts vs Houston (ESPN, CBS, NBC Sports Philadelphia, UPI). Milton has a high left ankle sprain confirmed by MRI that could end his season and was a non-participant Mon and Tue. McKee is 63.3 percent for 704 yards, 2 TD, 3 INT in five appearances and started three games earlier this year after Jalen Hurts went on IR with blood clots. Milton had started since Week 9. Rookie fifth-round pick Cole Payton is the backup because no other QB has been added. The schedule file's Joe Milton III is wrong for Week 16."
+      },
+      "injuries": [
+        {
+          "player": "Joe Milton III",
+          "position": "QB",
+          "status": "Out",
+          "injury": "High left ankle sprain (Week 15 vs SEA, MRI confirmed). DNP Mon and Tue. Sirianni named McKee the starter on Dec 22. Could miss the rest of the season.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured"
+        },
+        {
+          "player": "Saquon Barkley",
+          "position": "RB",
+          "status": "Doubtful",
+          "injury": "Neck (stinger, recurrence in Week 15). DNP on both the Mon and Tue estimated reports. Team has not said whether it will shut him down. Final designation due Wed Dec 23.",
+          "starter": true,
+          "source": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/"
+        },
+        {
+          "player": "Jalen Carter",
+          "position": "DT",
+          "status": "Doubtful",
+          "injury": "Neck. Limited by it in Week 15, DNP Mon and Tue. Bleeding Green Nation expects him to be out.",
+          "starter": true,
+          "source": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/"
+        },
+        {
+          "player": "Riq Woolen",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Quad. Has missed the past two games and was DNP Mon and Tue. Expected to remain sidelined.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-issue-estimated-injury-report-015227867.html"
+        },
+        {
+          "player": "Byron Young",
+          "position": "DT",
+          "status": "Doubtful",
+          "injury": "Pectoral. DNP Mon and Tue. Expected out, leaving the Eagles thin at defensive tackle. (This is the Eagles defensive tackle, not the Rams edge rusher of the same name.)",
+          "starter": false,
+          "source": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/"
+        },
+        {
+          "player": "Will Shipley",
+          "position": "RB",
+          "status": "Doubtful",
+          "injury": "Abdomen. DNP Mon and Tue.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html"
+        },
+        {
+          "player": "Darius Cooper",
+          "position": "WR",
+          "status": "Doubtful",
+          "injury": "DNP Mon and Tue on the estimated reports. Injury not specified in the snippets found.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html"
+        },
+        {
+          "player": "Landon Dickerson",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Ankle. DNP Monday, upgraded to limited Tuesday (both estimates).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html"
+        },
+        {
+          "player": "Nolan Smith",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. Injury not specified in the snippets found.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Jihaad Campbell",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. Injury not specified in the snippets found.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Kelee Ringo",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. Injury not specified in the snippets found.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Jonathan Jones",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. One preview says he is unlikely to be the one who replaces Woolen.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Drew Kendall",
+          "position": "C",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. Injury not specified.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Eli Stowers",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Limited on the Monday estimated report. Injury not specified.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "DeVonta Smith",
+          "position": "WR",
+          "status": "Probable",
+          "injury": "Glute. Limited Monday, full participant Tuesday.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html"
+        },
+        {
+          "player": "Dallas Goedert",
+          "position": "TE",
+          "status": "Probable",
+          "injury": "Full participant by Tuesday.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html"
+        },
+        {
+          "player": "Jake Elliott",
+          "position": "K",
+          "status": "Probable",
+          "injury": "Listed on the report as a full participant Monday. Injury not specified.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Jeremiah Trotter Jr.",
+          "position": "LB",
+          "status": "Probable",
+          "injury": "Full participant Monday.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Mac McWilliams",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Full participant Monday.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Markel Bell",
+          "position": "OT",
+          "status": "Probable",
+          "injury": "Full participant Monday.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html"
+        },
+        {
+          "player": "Jalen Hurts",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Blood clots. On injured reserve since early in the season per Dec 22 previews. Not returning.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/eagles-face-major-injury-concerns-143439821.html"
+        },
+        {
+          "player": "Jonathan Greenard",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Placed on injured reserve Dec 15 per ESPN transaction log. Still out.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Jalyx Hunt",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Placed on injured reserve Dec 15 per ESPN transaction log. Still out.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Lane Johnson",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation or practice-window report found. One low-quality roster page was ambiguous. Presumed still out (unverified).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Andre' Sam",
+          "position": "S",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Dontayvion Wicks",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Johnny Wilson",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Tucker Large",
+          "position": "DB",
+          "status": "NFI",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles"
+        }
+      ],
+      "context_notes": [
+        "Eliminated at 4-10. Third different starting QB of the season (Hurts, McKee, Milton, now McKee again). Sirianni said the estimated reports reflect prioritising player health and coverage is openly discussing draft position, so veterans such as Barkley could be shut down.",
+        "The Eagles listed 20 players on the first report and 7 non-participants on Tuesday (Milton, Barkley, Carter, Woolen, Cooper, Shipley, Young). Both Mon and Tue were walkthroughs, so participation is estimated. Official game statuses come out Wed Dec 23 and were NOT yet available at collection.",
+        "Defensive front is depleted: OLBs Greenard and Hunt went to IR on Dec 15, and DTs Carter and Byron Young both look unlikely. CB Woolen is set to miss a third straight game.",
+        "Recent moves: Gabe Hall signed to the 53 on Dec 18. OLB Keyshawn James-Newby and WR Erik Ezukanma were practice-squad elevations for Week 15.",
+        "Carried-absence check: Greenard and Hunt confirmed still on IR. Johnson, Sam, Wicks, Wilson, Bigsby and Large had no news and are presumed unchanged."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/nick-sirianni-finally-announces-starting-qb-texans-game-tanner-mckee/776112/",
+        "https://www.upi.com/Sports_News/NFL/2026/12/22/Eagles-start-Tanner-McKee-Texans/7281797950889",
+        "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+        "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/",
+        "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194569/eagles-issue-estimated-injury-report-ahead-of-texans-game",
+        "https://sports.yahoo.com/nfl/articles/eagles-list-20-players-first-001805843.html",
+        "https://sports.yahoo.com/nfl/articles/eagles-injury-report-saquon-barkley-232647978.html",
+        "https://sports.yahoo.com/nfl/articles/eagles-issue-estimated-injury-report-015227867.html",
+        "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/",
+        "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-16-injury-report-christmas-eve-clash-texans-looms-01ma8xfsr7tw",
+        "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+        "https://www.bleedinggreennation.com/philadelphia-eagles-scores-results/194225/eagles-vs-seahawks-live-score-updates-highlights-injury-news",
+        "https://www.espn.com/nfl/team/transactions/_/name/phi/philadelphia-eagles",
+        "https://sports.yahoo.com/nfl/articles/eagles-face-major-injury-concerns-143439821.html",
+        "https://sportscalendar.io/article/177478",
+        "https://sports.yahoo.com/nfl/articles/quarterback-joe-milton-injures-left-025252954.html"
+      ]
+    },
+    "GB": {
+      "week15_result": "Beat Miami 28-7 (Sun Dec 20) despite being down six starters per pregame coverage. Improved to 8-6. Home/away not confirmed in snippets.",
+      "qb": {
+        "starter": "Jordan Love",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Love is the expected starter and is not listed on the Dec 22 Packers injury report in any result found. Previews note he threw for 367 yards and 2 TD in the Oct 11 win over Chicago. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Brandon Cisse",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Ankle. Did not participate Tue Dec 22 (estimated, walkthrough) and missed Week 15. Later updates list him as doubtful. Starter flag is uncertain.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/packers-injury-report-brandon-cisse-214130786.html"
+        },
+        {
+          "player": "Kamal Hadden",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Hamstring. Did not participate Tue Dec 22 (estimated).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/only-two-packers-players-defense-220941562.html"
+        },
+        {
+          "player": "Christian Watson",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Quadriceps. Limited Tue Dec 22 (estimated). Listed questionable by previews.",
+          "starter": true,
+          "source": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+        },
+        {
+          "player": "Josh Jacobs",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Finger and illness. Limited Tue Dec 22 (estimated). Listed questionable by previews.",
+          "starter": true,
+          "source": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+        },
+        {
+          "player": "Lukas Van Ness",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Toe. Limited Tue Dec 22 (estimated).",
+          "starter": true,
+          "source": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+        },
+        {
+          "player": "Warren Brinson",
+          "position": "DT",
+          "status": "IR",
+          "injury": "On IR and designated to return (21-day window open). Listed IR/groin, limited Tue Dec 22. Out since the preseason. Not yet activated.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/packers-injury-report-brandon-cisse-214130786.html"
+        },
+        {
+          "player": "Micah Parsons",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "Knee. Full participant Tue Dec 22 for the first time since his return, pointing to a larger snap count.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/packers-injury-report-brandon-cisse-214130786.html"
+        },
+        {
+          "player": "Aaron Banks",
+          "position": "G",
+          "status": "Probable",
+          "injury": "Elbow/shoulder. Full participant Tue Dec 22.",
+          "starter": true,
+          "source": "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026"
+        },
+        {
+          "player": "Skyy Moore",
+          "position": "WR",
+          "status": "Probable",
+          "injury": "Rib. Full participant Tue Dec 22.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/only-two-packers-players-defense-220941562.html"
+        },
+        {
+          "player": "Collin Oliver",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "Calf. Full participant Tue Dec 22 and listed without an IR tag, so he appears to be back on the active roster after being carried on IR last week (activation date not confirmed).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/only-two-packers-players-defense-220941562.html"
+        },
+        {
+          "player": "Tucker Kraft",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Left knee MCL tear (hurt vs Buffalo in Week 14). Placed on injured reserve Dec 16, season over. TE Tanner Arkin signed off New England's practice squad to replace him.",
+          "starter": true,
+          "source": "https://www.acmepackingcompany.com/green-bay-packers-news/91156/packers-place-te-tucker-kraft-on-the-injured-reserve"
+        },
+        {
+          "player": "Karl Brooks",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Knee (left the Week 14 loss to Buffalo). Placed on injured reserve Dec 19 (new).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        },
+        {
+          "player": "Edgerrin Cooper",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        },
+        {
+          "player": "Jayden Reed",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        },
+        {
+          "player": "Javon Hargrave",
+          "position": "DT",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        },
+        {
+          "player": "Chris Brooks",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        },
+        {
+          "player": "Luke Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers"
+        }
+      ],
+      "context_notes": [
+        "Packers are 8-6, last in the NFC North and ninth in the NFC, two spots behind Seattle (9-5) for the final wild card. The Athletic simulator gives them 18 percent to make the playoffs: 41 percent with a win in Chicago, 7 percent with a loss. Effectively a must-win.",
+        "Chicago opened as the favorite but the line has moved toward Green Bay since Sunday. Game is Christmas Day at Soldier Field, 1:00 pm ET on Netflix. Green Bay won the first meeting Oct 11 at Lambeau when Caleb Williams did not play.",
+        "Tuesday was a walkthrough so participation is estimated. Official designations come Thursday Dec 24.",
+        "DT Jonathan Ford (carried as IR last week) was activated from IR on Dec 12 along with C/G Jacob Monk, so Ford should no longer be carried as absent. Collin Oliver also appears to be back.",
+        "Interior defensive line depth is thin with Karl Brooks added to IR (Hargrave already out) and Brinson still in his return window. Tight end is Arkin and backups with Kraft done and Musgrave on PUP."
+      ],
+      "sources": [
+        "https://www.packers.com/news/packers-bears-injury-report-dec-22-2026",
+        "https://sports.yahoo.com/nfl/articles/packers-injury-report-brandon-cisse-214130786.html",
+        "https://sports.yahoo.com/nfl/articles/only-two-packers-players-defense-220941562.html",
+        "https://sports.yahoo.com/nfl/articles/packers-bears-tuesday-injury-report-214430570.html",
+        "https://www.packers.com/news/packers-announce-roster-moves-dec-16-2026",
+        "https://www.packers.com/news/packers-announce-roster-moves-dec-12-2026",
+        "https://www.acmepackingcompany.com/green-bay-packers-news/91156/packers-place-te-tucker-kraft-on-the-injured-reserve",
+        "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-packers",
+        "https://sports.yahoo.com/nfl/articles/packers-one-path-playoffs-even-185019327.html",
+        "https://fieldlevelmedia.com/preview/bears-push-for-north-repeat-packers-have-playoffs-on-christmas-list/",
+        "https://sports.yahoo.com/nfl/articles/saturdays-packers-roster-moves-down-023308804.html",
+        "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/",
+        "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+        "https://clutchpoints.com/nfl/green-bay-packers/packers-news-josh-jacobs-christian-watson-limited-at-practice-bears-clash"
+      ]
+    },
+    "CHI": {
+      "week15_result": "Lost 34-28 to Buffalo (Sat Dec 19). Caleb Williams threw for 391 yards in the loss. Bears are 11-3, tied with Detroit atop the NFC North. Home/away not confirmed in snippets.",
+      "qb": {
+        "starter": "Caleb Williams",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Williams is the expected starter and is not on the Tue Dec 22 injury report in any result found. He missed the Oct 11 meeting at Green Bay but has been playing and is chasing the first 4,000-yard season in team history. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Elijah Hicks",
+          "position": "S",
+          "status": "Out",
+          "injury": "Toe. Did not practice Tue Dec 22. Coach Ben Johnson said he is not expected to play on Christmas Day.",
+          "starter": true,
+          "source": "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-tuesday-gordon-hicks-thieneman-dnp-packers/"
+        },
+        {
+          "player": "Kyler Gordon",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Hamstring. Did not practice Tue Dec 22. Reported as expected to miss the Packers game although the injury is not considered major. Other outlets list doubtful or week-to-week.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/bears-kyler-gordon-injury-christmas-173959603.html"
+        },
+        {
+          "player": "Dillon Thieneman",
+          "position": "S",
+          "status": "Doubtful",
+          "injury": "Concussion (protocol). Did not practice Tue Dec 22 with only a six-day turnaround.",
+          "starter": true,
+          "source": "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers"
+        },
+        {
+          "player": "Clark Phillips III",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Knee. Did not practice Tue Dec 22.",
+          "starter": false,
+          "source": "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers"
+        },
+        {
+          "player": "Coby Bryant",
+          "position": "S",
+          "status": "IR",
+          "injury": "Knee (surgery). On IR since late August. 21-day practice window opened Dec 16 with an activation deadline of Jan 5. Was downgraded to out for Week 15, limited Tue Dec 22. Not yet activated and one report says out again.",
+          "starter": true,
+          "source": "https://www.chicagobears.com/news/bears-open-21-day-practice-window-for-safety-coby-bryant"
+        },
+        {
+          "player": "Colston Loveland",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Left knee MCL sprain (Thanksgiving vs Detroit). Limited Tue Dec 22 in his first practice since the injury. Out since Week 13.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/colston-loveland-coby-bryant-more-205337600.html"
+        },
+        {
+          "player": "Cam Lewis",
+          "position": "DB",
+          "status": "Questionable",
+          "injury": "Ankle. Limited Tue Dec 22.",
+          "starter": false,
+          "source": "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers"
+        },
+        {
+          "player": "Ozzy Trapilo",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Foot. Placed on injured reserve around Dec 17-19 before the Bills game (new). Reported out for the rest of the regular season.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/bears-multiple-ir-moves-ahead-223152729.html"
+        },
+        {
+          "player": "Cole Kmet",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Knee. Out for the rest of the season per injury trackers. Still out.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Braxton Jones",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Knee. Out for the rest of the season per Chicago Tribune report cited by trackers. Still out.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Dayo Odeyingbo",
+          "position": "DE",
+          "status": "IR",
+          "injury": "Quad. Still on IR. CBS tracker lists a possible Week 16 return but no practice-window move was found and trackers conflict (unverified).",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Brittain Brown",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Dallis Flowers",
+          "position": "CB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Devin Bush",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Kentavius Street",
+          "position": "DT",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Nephi Sewell",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Ray-Ray McCloud III",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Ruben Hyppolite II",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Stephen Carlson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Tony Fields II",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Zavier Scott",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        }
+      ],
+      "context_notes": [
+        "Bears are 11-3, tied with Detroit for the NFC North lead with a Week 18 rematch looming. A win over Green Bay clinches a playoff berth (one outlet says win or tie).",
+        "The secondary is the main concern: Gordon, Hicks, Thieneman and Phillips all sat out Tuesday and Coby Bryant has not been activated. Ben Johnson said there are a lot of moving parts on the short week. Buffalo just scored 34 on this defense.",
+        "Loveland returning to practice is the positive: he would be the first top tight end available since Thanksgiving with Kmet done for the year. TE Hayden Large was activated from IR before the Bills game.",
+        "Chicago acquired DT Jeffery Simmons after the first Packers meeting and had Caleb Williams and RB Kyle Monangai unavailable in that Oct 11 loss, so the first result understates this roster.",
+        "Offensive tackle depth is thin with Braxton Jones out for the season and Trapilo newly on IR. Official designations come Thursday Dec 24."
+      ],
+      "sources": [
+        "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers",
+        "https://sports.yahoo.com/nfl/articles/colston-loveland-coby-bryant-more-205337600.html",
+        "https://sports.yahoo.com/nfl/articles/bears-kyler-gordon-injury-christmas-173959603.html",
+        "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-tuesday-gordon-hicks-thieneman-dnp-packers/",
+        "https://www.chicagobears.com/news/bears-open-21-day-practice-window-for-safety-coby-bryant",
+        "https://sports.yahoo.com/nfl/articles/bears-multiple-ir-moves-ahead-223152729.html",
+        "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/",
+        "https://sports.yahoo.com/nfl/articles/packers-vs-bears-whats-changed-145243197.html",
+        "https://heavy.com/sports/nfl/chicago-bears/bears-coby-bryant-injury-update-packers/",
+        "https://fieldlevelmedia.com/preview/bears-push-for-north-repeat-packers-have-playoffs-on-christmas-list/",
+        "https://sports.yahoo.com/nfl/articles/packers-bears-tuesday-injury-report-214430570.html",
+        "https://www.thealmanac.co/football/scores/2026-12-20",
+        "https://www.nbcchicago.com/news/sports/nfl/chicago-bears/bears-announce-key-roster-moves-ahead-of-crucial-bills-matchup/4031260/"
+      ]
+    },
+    "BUF": {
+      "week15_result": "Beat Chicago 34-28 (Sat Dec 19). Josh Allen accounted for four touchdowns. Bills are 12-2 and hold the AFC's top seed. Home/away not confirmed in snippets.",
+      "qb": {
+        "starter": "Josh Allen",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Allen is the expected starter, is not on the Tue Dec 22 injury report in any result found, and is coming off a four-touchdown game. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Greg Rousseau",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Knee (hurt Week 13 vs New England). Missed the last two games. Limited on Tue Dec 22 (estimated, walkthrough). Leads the team with 12 sacks. Status described as up in the air.",
+          "starter": true,
+          "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
+        },
+        {
+          "player": "Landon Jackson",
+          "position": "DE",
+          "status": "Doubtful",
+          "injury": "Concussion. Did not participate Tue Dec 22. Coverage says there is unlikely to be enough time to clear protocol by Friday.",
+          "starter": false,
+          "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
+        },
+        {
+          "player": "Greg Gaines",
+          "position": "DT",
+          "status": "Doubtful",
+          "injury": "Ankle. Did not participate Tue Dec 22 (estimated).",
+          "starter": false,
+          "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
+        },
+        {
+          "player": "Keleki Latu",
+          "position": "TE",
+          "status": "Doubtful",
+          "injury": "Thumb. Did not participate Tue Dec 22 and has been sidelined.",
+          "starter": false,
+          "source": "https://www.si.com/nfl/bills/onsi/injuries-week-16-bills-outlook-will-greg-rousseau-keleki-latu-return-for-broncos"
+        },
+        {
+          "player": "T.J. Sanders",
+          "position": "DT",
+          "status": "Probable",
+          "injury": "Shoulder. Full participant Tue Dec 22.",
+          "starter": false,
+          "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
+        },
+        {
+          "player": "Zane Durant",
+          "position": "DT",
+          "status": "Probable",
+          "injury": "Neck. Full participant Tue Dec 22.",
+          "starter": false,
+          "source": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
+        },
+        {
+          "player": "Dee Alford",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Fractured right forearm and wrist (Week 14 vs Green Bay). Placed on injured reserve Dec 15, regular season over. Still out.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/bills-4-roster-moves-cornerback-173130682.html"
+        },
+        {
+          "player": "Joshua Palmer",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Hamstring (Nov 1 vs Baltimore). Eligible to return since early December but his 21-day window had not been opened as of the Bears game. Still out.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/bills-4-roster-moves-cornerback-173130682.html"
+        }
+      ],
+      "context_notes": [
+        "AFC top seed is at stake: Bills 12-2 at Broncos 11-3. Previews say Denver would take over the top spot with a win. It is a rematch of last January's divisional-round game that Denver won in overtime.",
+        "Buffalo is about a 3 to 3.5-point road favorite per SI. Previews expect James Cook and the run game to control tempo. Game is at altitude in Denver on six days rest (Saturday to Friday).",
+        "Defensive line depth is the injury story: Rousseau is trying to return after two missed games while Jackson (concussion) and Gaines (ankle) sat out Tuesday.",
+        "CB Te'Cory Couch was signed from the practice squad after Alford's injury. No new IR moves for the Bills were found this week.",
+        "Tuesday was a walkthrough so participation is estimated. Official designations come Thursday Dec 24."
+      ],
+      "sources": [
+        "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week",
+        "https://www.si.com/nfl/bills/onsi/injuries-week-16-bills-outlook-will-greg-rousseau-keleki-latu-return-for-broncos",
+        "https://clutchpoints.com/nfl/buffalo-bills/bills-news-initial-greg-rousseau-injury-update-no-clarity-broncos-showdown",
+        "https://sports.yahoo.com/nfl/articles/bills-4-roster-moves-cornerback-173130682.html",
+        "https://sports.yahoo.com/nfl/articles/bills-vs-broncos-injury-nfl-125413244.html",
+        "https://sports.yahoo.com/nfl/articles/christmas-rematch-denver-pits-broncos-234643895.html",
+        "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+        "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html",
+        "https://www.thealmanac.co/football/scores/2026-12-20",
+        "https://sports.yahoo.com/nfl/articles/mcglinchey-high-ankle-sprain-rousseau-002511392.html"
+      ]
+    },
+    "DEN": {
+      "week15_result": "Beat Las Vegas 31-30 (Sun Dec 20) on another Bo Nix comeback, moving to 18-0 in their last 18 one-score games. Broncos are 11-3. RT Mike McGlinchey left with a high ankle sprain and did not return. Home/away not confirmed in snippets.",
+      "qb": {
+        "starter": "Bo Nix",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Nix is the expected starter and is not on the Tue Dec 22 report in any result found. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Mike McGlinchey",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "High ankle sprain (left the Week 15 win over the Raiders). Estimated as limited on Tue Dec 22 (walkthrough). Not ruled out but beat coverage sees a real chance he misses Friday since these usually cost multiple weeks.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/broncos-mike-mcglinchey-injury-puts-224259984.html"
+        },
+        {
+          "player": "Alex Singleton",
+          "position": "ILB",
+          "status": "Questionable",
+          "injury": "Ankle. Estimated did not practice Tue Dec 22 and was not seen at practice. The NFL's leading tackler per Bills-side coverage.",
+          "starter": true,
+          "source": "https://www.milehighreport.com/denver-broncos-injuries/196908/broncos-vs-bills-practice-participation-report-tuesday"
+        },
+        {
+          "player": "Jonathon Cooper",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Ankle. Estimated did not practice Tue Dec 22 and was not seen at practice.",
+          "starter": true,
+          "source": "https://www.milehighreport.com/denver-broncos-injuries/196908/broncos-vs-bills-practice-participation-report-tuesday"
+        },
+        {
+          "player": "JL Skinner",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Illness. Estimated did not practice Tue Dec 22.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html"
+        },
+        {
+          "player": "Eyioma Uwazurike",
+          "position": "DL",
+          "status": "Questionable",
+          "injury": "Illness. Estimated did not practice Tue Dec 22. He was activated from injured reserve around Dec 12 so he is no longer an IR absence.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html"
+        },
+        {
+          "player": "Nik Bonitto",
+          "position": "OLB",
+          "status": "Probable",
+          "injury": "Knee. Estimated full participant Tue Dec 22.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html"
+        },
+        {
+          "player": "Jordan Turner",
+          "position": "LB",
+          "status": "Probable",
+          "injury": "Elbow. Estimated full participant Tue Dec 22.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html"
+        },
+        {
+          "player": "Jonah Elliss",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Ankle. Eligible to return since Week 12 but no practice-window move reported. Still out.",
+          "starter": false,
+          "source": "https://www.aol.com/articles/broncos-7-players-injured-going-160030000.html"
+        },
+        {
+          "player": "Caleb Lohner",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Practice window expired without activation, so he stays on IR for the rest of the season.",
+          "starter": false,
+          "source": "https://www.aol.com/articles/broncos-7-players-injured-going-160030000.html"
+        },
+        {
+          "player": "Sai'vion Jones",
+          "position": "DL",
+          "status": "IR",
+          "injury": "First eligible to return in Week 16 but no designation was found. Still out (unverified).",
+          "starter": false,
+          "source": "https://www.aol.com/articles/broncos-7-players-injured-going-160030000.html"
+        },
+        {
+          "player": "Tyler Badie",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Was designated to return about four weeks ago. No activation found and the 21-day window has likely lapsed (unverified).",
+          "starter": false,
+          "source": "https://www.denverbroncos.com/news/broncos-designate-rb-tyler-badie-for-return-from-ir"
+        },
+        {
+          "player": "Frank Crum",
+          "position": "OT",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        },
+        {
+          "player": "Levelle Bailey",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        },
+        {
+          "player": "Matt Henningsen",
+          "position": "DL",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        },
+        {
+          "player": "Michael Deiter",
+          "position": "OL",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        },
+        {
+          "player": "Nick Gargiulo",
+          "position": "G",
+          "status": "PUP",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        },
+        {
+          "player": "Drew Sanders",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried as IR last week. A search summary of ESPN's transaction log says he was waived from injured reserve on Sep 8, which would mean he is no longer on the roster. Conflict not resolved. Absent either way (unverified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        }
+      ],
+      "context_notes": [
+        "AFC top seed is at stake: Denver (11-3) hosts Buffalo (12-2) and would take over the No. 1 seed with a win. Rematch of last January's divisional-round overtime win by Denver.",
+        "Denver is on five days rest after a one-point win and starts back-to-back prime-time games (Christmas vs Buffalo, then Sunday night at New England).",
+        "Right tackle is the main lineup question with McGlinchey's high ankle sprain. On defense both the leading tackler (Singleton) and a starting edge (Cooper) have ankle injuries.",
+        "Carried-absence check: Uwazurike was activated around Dec 12 so he should not be carried as IR. ESPN's log reportedly shows LB Drew Sanders waived from IR on Sep 8 (unresolved conflict with last week's list). Lohner is done for the year. Others had no news.",
+        "Running back room: J.K. Dobbins was suspended and waived and RJ Harvey was activated from IR earlier in December. Tuesday was a walkthrough so participation is estimated. Official designations come Thursday Dec 24."
+      ],
+      "sources": [
+        "https://www.milehighreport.com/denver-broncos-injuries/196908/broncos-vs-bills-practice-participation-report-tuesday",
+        "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-practice-participation-233617031.html",
+        "https://sports.yahoo.com/nfl/articles/broncos-mike-mcglinchey-injury-puts-224259984.html",
+        "https://sports.yahoo.com/nfl/articles/broncos-injury-report-jonathon-cooper-220232063.html",
+        "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos",
+        "https://www.aol.com/articles/broncos-7-players-injured-going-160030000.html",
+        "https://www.denverbroncos.com/news/broncos-designate-rb-tyler-badie-for-return-from-ir",
+        "https://www.profootballrumors.com/2026/12/broncos-designate-rb-rj-harvey-for-return-from-ir",
+        "https://milehighsports.com/denver-broncos-will-be-in-primetime-spotlight-for-next-two-weeks/",
+        "https://sports.yahoo.com/nfl/articles/christmas-rematch-denver-pits-broncos-234643895.html",
+        "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+        "https://www.thealmanac.co/football/scores/2026-12-20",
+        "https://sportscalendar.io/article/177391"
+      ]
+    },
+    "LA": {
+      "week15_result": "Beat Dallas 30-23 (Sun Dec 20). No QB change and no major new in-game injury surfaced in results (Byron Young's thigh issue first appeared on Tuesday's report). Home/away not confirmed in snippets.",
+      "qb": {
+        "starter": "Matthew Stafford",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Stafford is expected to start. Ian Rapoport reported a sprained UCL in his right (throwing) elbow with offseason surgery possible if it worsens. He has not missed a game, was listed as a FULL participant (right elbow) on the Tue Dec 22 estimated report, and said the elbow will not limit his throws and he is not thinking about surgery. Previews note his passing production has been shrinking. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Matthew Stafford",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Right elbow (reported UCL sprain). Full participant on the Tue Dec 22 estimated report. Expected to play.",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
+        },
+        {
+          "player": "Davante Adams",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Hamstring (surgery, out since Week 6). Designated to return and back at practice Dec 22. Limited in Tuesday's walkthrough. NOT yet activated to the 53 as of late Dec 22. McVay hopes he can play Friday depending on how he feels this week, so activation by game day is possible.",
+          "starter": true,
+          "source": "https://www.cbssports.com/fantasy/football/news/rams-davante-adams-designated-to-return-from-ir/"
+        },
+        {
+          "player": "Myles Garrett",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Knee. Estimated did not practice Tue Dec 22 but has been managing the same knee listing while playing each of the last six games. Listed as Rams LB on the Seahawks.com report.",
+          "starter": true,
+          "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
+        },
+        {
+          "player": "Byron Young",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Thigh, a new listing this week. Estimated did not practice Tue Dec 22. (Rams edge rusher, not the Eagles DT of the same name.)",
+          "starter": true,
+          "source": "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16"
+        },
+        {
+          "player": "Omar Speights",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Knee. Estimated did not practice Tue Dec 22. McVay said he has a chance to make it and would not rule him out.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-adams-014325075.html"
+        },
+        {
+          "player": "Josh Wallace",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Hamstring. Limited Tue Dec 22 in his return to practice. McVay said he has a chance to play.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-adams-014325075.html"
+        },
+        {
+          "player": "Tyler Higbee",
+          "position": "TE",
+          "status": "Probable",
+          "injury": "Rest day (not injury related) on Tue Dec 22.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16"
+        },
+        {
+          "player": "Warren McClendon Jr.",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Ruptured triceps (final drive of Week 14 vs San Francisco). Placed on injured reserve between Dec 16 and Dec 19 depending on source, season over, needs surgery. He had started all 13 games at right tackle and David Quessenberry is the right tackle the rest of the way.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50783651/rams-warren-mcclendon-jr-season-ruptured-triceps"
+        },
+        {
+          "player": "Puka Nacua",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Season-ending IR after knee surgery per Fox Sports and Heavy. Still out.",
+          "starter": true,
+          "source": "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks"
+        },
+        {
+          "player": "Blake Grupe",
+          "position": "K",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Ethan Evans",
+          "position": "P",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Poona Ford",
+          "position": "DT",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Bill Murray",
+          "position": "G",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Davis Allen",
+          "position": "TE",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Dean Connors",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Dylan McMahon",
+          "position": "C",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Jaylen Watson",
+          "position": "CB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Justin Dedich",
+          "position": "G",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Keagen Trost",
+          "position": "OT",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Keir Thomas",
+          "position": "LB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        },
+        {
+          "player": "Terrance Ferguson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/"
+        }
+      ],
+      "context_notes": [
+        "Coverage frames this as a game with dire playoff implications for the Rams, who are chasing Seattle (9-5, currently the last NFC wild card). Kickoff is Friday 5:15 pm PT at Lumen Field on five days rest with travel.",
+        "Passing game is compromised: Stafford is playing through a UCL sprain in his throwing elbow, Nacua is out for the season, and Adams is only just back at practice and not yet activated. Seattle is described as the No. 1 pass defense.",
+        "Right tackle changed hands this month: McClendon (13 starts) is on IR and veteran David Quessenberry starts.",
+        "All three non-participants on Tuesday were front-seven starters (Garrett, Young, Speights). Tuesday was a walkthrough so the report is an estimate. Official designations come Thursday Dec 24.",
+        "Kicker Blake Grupe and punter Ethan Evans were both carried on IR last week. No update or replacement names were found this week. The McClendon IR move also brought CB Damarion Williams up to the 53."
+      ],
+      "sources": [
+        "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+        "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16",
+        "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-adams-014325075.html",
+        "https://www.cbssports.com/fantasy/football/news/rams-davante-adams-designated-to-return-from-ir/",
+        "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks",
+        "https://sports.yahoo.com/nfl/articles/rams-announce-major-davante-adams-022714159.html",
+        "https://www.espn.com/nfl/story/_/id/50783651/rams-warren-mcclendon-jr-season-ruptured-triceps",
+        "https://nfltraderumors.co/rams-place-ot-warren-mcclendon-on-ir-among-three-roster-moves/",
+        "https://sports.yahoo.com/nfl/articles/seahawks-significant-matthew-stafford-injury-191652621.html",
+        "https://sportsnewsreport.com/stories/matthew-stafford-practices-fully-as-rams-prepare-for-week-16-mxzish60-zvdt",
+        "https://sports.yahoo.com/nfl/articles/matthew-staffords-shrinking-passing-game-184900445.html",
+        "https://sports.yahoo.com/nfl/articles/rams-christmas-day-showdown-seattle-192700507.html",
+        "https://heavy.com/sports/nfl/seattle-seahawks/seahawks-rams-davante-adams-injury-return-christmas/",
+        "https://www.thealmanac.co/football/scores/2026-12-20",
+        "https://bytewire.news/seahawks-rams-release-week-16-injury-reports-ahead-christmas/"
+      ]
+    },
+    "SEA": {
+      "week15_result": "Won 25-17 at Philadelphia (Sat Dec 19) with a second-half comeback. Sam Darnold threw for about 221-227 yards and 2 TD. RB Zach Charbonnet left with a concussion and CB Josh Jobe hurt a knee. Seahawks are 9-5 and hold the final NFC wild-card spot.",
+      "qb": {
+        "starter": "Sam Darnold",
+        "backup": "unverified",
+        "changed_from_week15": false,
+        "notes": "Darnold is the expected starter, is not on the Tue Dec 22 report in any result found, and led the comeback at Philadelphia. Backup name not confirmed by search."
+      },
+      "injuries": [
+        {
+          "player": "Zach Charbonnet",
+          "position": "RB",
+          "status": "Doubtful",
+          "injury": "Concussion (Week 15 at PHI). In the protocol and an estimated non-participant Tue Dec 22. Mike Macdonald is unsure about his availability on the short week. Emanuel Wilson is next man up.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/seahawks-unsure-zach-charbonnets-availability-193033557.html"
+        },
+        {
+          "player": "Josh Jobe",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee, believed to be an MCL sprain per Macdonald (Week 15 at PHI). Estimated non-participant Tue Dec 22. Seen as having a better chance than Charbonnet. Nehemiah Pritchett would start if he cannot go.",
+          "starter": true,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-injury-updates-zach-charbonnet-josh-jobe-eagles"
+        },
+        {
+          "player": "Quenton Nelson",
+          "position": "G",
+          "status": "Probable",
+          "injury": "Knee. Estimated non-participant Tue Dec 22 but described as routine maintenance.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "DeMarcus Lawrence",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "Shoulder. Back to full participation Tue Dec 22.",
+          "starter": true,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence"
+        },
+        {
+          "player": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Hamstring. Back to full participation Tue Dec 22.",
+          "starter": false,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence"
+        },
+        {
+          "player": "Ty Okada",
+          "position": "S",
+          "status": "Probable",
+          "injury": "Full participant Tue Dec 22 after being out last week. Trending to return.",
+          "starter": false,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence"
+        },
+        {
+          "player": "Julian Neal",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Hamstring. On IR since Oct 10. Designated to return Mon Dec 21 (21-day window) and a full participant Tue Dec 22. Not yet activated.",
+          "starter": false,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir"
+        },
+        {
+          "player": "Anthony Bradford",
+          "position": "G",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": true,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Elijah Arroyo",
+          "position": "TE",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Jadarian Price",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Jake Bobo",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Bud Clark",
+          "position": "S",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Irvin Charles",
+          "position": "WR",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Mason Richman",
+          "position": "OL",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        },
+        {
+          "player": "Robbie Ouzts",
+          "position": "FB",
+          "status": "IR",
+          "injury": "No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged (unverified).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams"
+        }
+      ],
+      "context_notes": [
+        "Seattle is 9-5 and holds the last NFC wild-card spot with Green Bay (8-6) and the Rams chasing. Home game Friday 5:15 pm PT on six days rest after a cross-country trip to Philadelphia.",
+        "Running back depth is the issue if Charbonnet cannot clear concussion protocol, with Jadarian Price and George Holani already carried on IR. Emanuel Wilson would lead the backfield.",
+        "Cornerback is thin: Jobe has an MCL sprain, Pritchett is just back from a hamstring, and rookie Julian Neal only opened his return window on Dec 21.",
+        "Seattle is described as the No. 1 pass defense and faces a Rams passing game with Stafford's elbow sprain, no Nacua, and Adams not yet activated.",
+        "Tuesday was a walkthrough so participation is estimated and everyone other than Charbonnet, Jobe and Nelson was listed as full. Official designations come Thursday Dec 24."
+      ],
+      "sources": [
+        "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+        "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence",
+        "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-injury-updates-zach-charbonnet-josh-jobe-eagles",
+        "https://sports.yahoo.com/nfl/articles/seahawks-estimate-rb-zach-charbonnet-024956288.html",
+        "https://sports.yahoo.com/nfl/articles/seahawks-unsure-zach-charbonnets-availability-193033557.html",
+        "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir",
+        "https://www.xfnfootball.com/news/seahawks-rb-zach-charbonnet-dnp-concussion-tuesday-rams-christmas/",
+        "https://sports.yahoo.com/nfl/live/seahawks-eagles-score-live-updates-inactives-highlights-stats-where-to-watch-203000510.html",
+        "https://bleacherreport.com/articles/25547110-seahawks-beat-eagles-after-saquon-milton-injuries-box-score-stats-highlights-jsn-top-players",
+        "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-adams-014325075.html",
+        "https://sports.yahoo.com/nfl/articles/packers-one-path-playoffs-even-185019327.html",
+        "https://sports.yahoo.com/nfl/articles/seahawks-publish-first-injury-report-015347431.html"
+      ]
+    }
+  }
+}
