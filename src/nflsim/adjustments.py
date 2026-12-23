@@ -46,6 +46,27 @@ def head_coach_changes(season: int) -> dict[str, dict]:
 
 
 # ---------------------------------------------------------------- quarterbacks ---------------
+_ACTUAL_QB_CACHE: dict[int, dict] = {}
+
+
+def actual_starters(season: int) -> dict:
+    """(week, team) -> play-by-play name of the passer with the most dropbacks in that game. The
+    schedule file's quarterback columns are projections and are often stale for the latest week
+    (Week 15 2026 listed Trevor Lawrence and Kyle McCord for games Quinn Ewers and Malik Willis
+    played), so who actually played is read from the play-by-play when it is available."""
+    if season not in _ACTUAL_QB_CACHE:
+        out: dict = {}
+        path = RAW / f"play_by_play_{season}.csv.gz"
+        if path.exists():
+            p = pd.read_csv(path, low_memory=False, usecols=["season_type", "week", "posteam", "passer_player_name", "qb_dropback"])
+            p = p[(p.season_type == "REG") & (p.qb_dropback == 1) & p.passer_player_name.notna()]
+            c = p.groupby(["week", "posteam", "passer_player_name"]).size().reset_index(name="n")
+            c = c.sort_values("n", ascending=False).drop_duplicates(["week", "posteam"])
+            out = {(int(r.week), r.posteam): r.passer_player_name for r in c.itertuples()}
+        _ACTUAL_QB_CACHE[season] = out
+    return _ACTUAL_QB_CACHE[season]
+
+
 def qb_baseline(team: str, season: int, week: int, qb_vals: pd.DataFrame, team_qb: pd.DataFrame) -> float:
     """Quarterback value already inside the team rating entering `week`: the 2025 fielded value
     (worth PRIOR_GAMES games, like the rating prior) averaged with the value of whoever started each
@@ -57,14 +78,20 @@ def qb_baseline(team: str, season: int, week: int, qb_vals: pd.DataFrame, team_q
     g = g[(g.season == season) & (g.week < week) & g.result.notna() & ((g.home_team == team) | (g.away_team == team))]
     val = dict(zip(qb_vals.passer_player_name, qb_vals.value_pts))
     vals = []
+    actual = actual_starters(season)
     for _, r in g.iterrows():
         name = str(r.home_qb_name if r.home_team == team else r.away_qb_name)
         entry = load_week_json("qb", season, int(r.week)).get("teams", {}).get(team, {})
-        last = name.replace(" Jr.", "").replace(" Sr.", "").replace(" III", "").replace(" II", "").split()[-1].lower()
+        played = actual.get((int(r.week), team))
+        if played:      # play-by-play name, e.g. "Q.Ewers"
+            key, last = played, played.split(".")[-1].split()[0].lower()
+        else:           # game not in the play-by-play yet: fall back to the schedule file's name
+            key = _short_name(name)
+            last = name.replace(" Jr.", "").replace(" Sr.", "").replace(" III", "").replace(" II", "").split()[-1].lower()
         if entry.get("value_override") is not None and last in str(entry.get("starter", "")).lower():
             vals.append(float(entry["value_override"]))
         else:
-            vals.append(float(val.get(_short_name(name), -3.0)))
+            vals.append(float(val.get(key, -3.0)))
     return (C.PRIOR_GAMES * f25 + sum(vals)) / (C.PRIOR_GAMES + len(vals))
 
 

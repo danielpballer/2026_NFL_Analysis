@@ -22,8 +22,9 @@ in several losing favorites. The misses:
 - **Panthers 45, Bengals 20 (64% CIN).** The largest margin miss of the week (29 points).
 - **Falcons 22, Commanders 21 (65% WAS)** and **Lions 27, Vikings 24 (61% MIN).** Detroit won
   with practice-squad tackles.
-- **Jaguars 16, Texans 10 (53% HOU).** Trevor Lawrence cleared the concussion protocol (priced
-  at 40 percent); the pure model had Jacksonville.
+- **Jaguars 16, Texans 10 (53% HOU).** Trevor Lawrence did not clear the concussion protocol;
+  rookie Quinn Ewers started and won (priced at 60 percent to start). The pure model had
+  Jacksonville. Miami also started Malik Willis, not Kyle McCord, in its loss in Green Bay.
 
 The three Very High winners (49ers, Seahawks, Packers) and both winning coin flips (Giants,
 Titans) went the blend's way; the Broncos survived 31-30 in Las Vegas.
@@ -65,7 +66,14 @@ narrows the gap; it does not remove it.
 
 None. Every grid is flat at the current settings.
 
-The published page is now built as a complete HTML document with a search description, which the
-artifact service requires; the content is unchanged.
+Two fixes that are not parameter changes:
+
+- The quarterback baseline now reads who actually played each completed game from the
+  play-by-play. It had used the schedule file's quarterback columns, which are projections and
+  were stale for Week 15 (they listed Lawrence and McCord for games Ewers and Willis played) and
+  for some earlier weeks. Seven team baselines move, by 0.5 points at most (New England -0.5,
+  Seattle +0.3, Baltimore -0.3, Atlanta -0.3, Washington -0.2).
+- The published page is now built as a complete HTML document with a search description, which
+  the artifact service requires; the content is unchanged.
 
 Frozen: Weeks 1 to 15 outputs are the record.
