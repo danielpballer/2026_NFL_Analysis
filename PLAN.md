@@ -290,3 +290,12 @@ Week 14 went 10-5 (log loss 0.543, market moneyline 0.526). Pooled over 207 game
 0.611 and the market moneyline 0.608. Change: margin sd 12.7 to 12.0, supported in both halves
 of the season. Underdog value sides are 21 of 84 against a modelled 35 percent. Details in
 `output/week14_2026_postmortem.md`.
+
+## Status (Dec 23, 2026): Week 15 scored, Week 16 in progress
+
+Week 15 went 9-6 with a tie (log loss 0.676, market moneyline 0.714). Pooled over 222 games the
+blend is 0.615 and the market moneyline 0.616; all grids are flat, so no parameter changes.
+`qb_baseline` now takes actual starters from the play-by-play (`actual_starters`), because the
+schedule file's quarterback columns are projections and were stale for Week 15. The page is
+published with `publish_files` from `output/weekN_2026_slate.html` (a complete document).
+Details in `output/week15_2026_postmortem.md`.
