@@ -1,5 +1,5 @@
 PY ?= python3
-WEEK ?= 15
+WEEK ?= 16
 export PYTHONPATH := src
 export NFLSIM_WEEK := $(WEEK)
 

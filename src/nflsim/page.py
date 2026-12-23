@@ -179,8 +179,11 @@ def build(season: int = C.SEASON, week: int = C.WEEK, fragment: bool = False) ->
     if fragment:
         return page
     title_line, _, rest = page.partition("\n")   # template starts with the <title> tag
-    return ("<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
-            + title_line.strip() + "\n<style>[hidden]{display:none!important}</style>\n</head>\n<body>\n" + rest + "\n</body>\n</html>\n")
+    search = ("Weekly NFL game predictions for the 2026 season. It shows a moneyline pick, win probability and confidence tier for every "
+              "game of the week, a short write-up per game, a table of value sides against market prices and a season betting record. "
+              "It is a single scrolling report of cards and tables, like a football picks sheet or weekly slate.")
+    return ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+            + title_line.strip() + "\n<meta name=\"claude:search\" content=\"" + search + "\">\n<style>[hidden]{display:none!important}</style>\n</head>\n<body>\n" + rest + "\n</body>\n</html>\n")
 
 
 def main():
