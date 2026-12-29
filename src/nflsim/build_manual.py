@@ -94,6 +94,10 @@ def build(season: int = C.SEASON, week: int = C.WEEK) -> dict:
     week_ovr = C.MANUAL / f"player_overrides_{season}_wk{week}.json"
     if week_ovr.exists():
         extra = json.loads(week_ovr.read_text())
+        # Statuses in the base file are Week 1 snapshots. Once a weekly file exists only that file may
+        # set a status; a stale base status would otherwise override this week's research (in Week 17
+        # it turned Vita Vea's season-ending IR into "expected to play").
+        ovr["players"] = {k: {kk: vv for kk, vv in v.items() if kk != "status"} for k, v in ovr["players"].items()}
         ovr["players"].update(extra.get("players", {}))
         ovr["drop"] = ovr.get("drop", []) + extra.get("drop", [])
     roster = roster_index()

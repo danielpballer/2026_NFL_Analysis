@@ -59,6 +59,12 @@ Underdog value sides are 25 of 92 (27 percent) against a modelled 36 percent.
 
 ## Model changes for Week 17
 
-None. Every grid is flat at the current settings.
+No parameter changes: every grid is flat at the current settings.
+
+One fix: the base overrides file still carried injury statuses from Week 1 for 18 players, and a
+status there overrode the current week's research whenever one of them appeared (in Week 17 it
+turned Vita Vea's season-ending IR into "expected to play"). `build_manual` now ignores base
+statuses once a weekly overrides file exists. The effect on Week 17 lines is under 0.2 points;
+earlier weeks were affected only when one of those players was listed.
 
 Frozen: Weeks 1 to 16 outputs are the record.

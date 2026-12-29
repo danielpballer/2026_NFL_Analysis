@@ -299,3 +299,10 @@ blend is 0.615 and the market moneyline 0.616; all grids are flat, so no paramet
 schedule file's quarterback columns are projections and were stale for Week 15. The page is
 published with `publish_files` from `output/weekN_2026_slate.html` (a complete document).
 Details in `output/week15_2026_postmortem.md`.
+
+## Status (Dec 29, 2026): Week 16 scored, Week 17 in progress
+
+Week 16 went 13-3 (log loss 0.547, market moneyline 0.546). Pooled over 238 games the blend and
+the market moneyline are both at 0.611; all grids are flat, so no parameter changes.
+`build_manual` now ignores statuses in the base overrides file once a weekly file exists (they
+were Week 1 snapshots). Details in `output/week16_2026_postmortem.md`.

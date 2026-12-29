@@ -1,0 +1,299 @@
+{
+ "season": 2026,
+ "week": 17,
+ "collected_on": "2026-12-29",
+ "teams": {
+  "CIN": {
+   "starter": "Joe Burrow",
+   "pbp_name": "J.Burrow",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Burrow was a full participant Monday with the rib injury.",
+   "schedule_projected_starter": "Joe Burrow",
+   "value_override": null,
+   "extra_sd": 0.25
+  },
+  "BAL": {
+   "starter": "Jacoby Brissett",
+   "pbp_name": "J.Brissett",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Minter shut Lamar Jackson down for the season; Brissett starts.",
+   "schedule_projected_starter": "Jacoby Brissett",
+   "value_override": -2.5
+  },
+  "ATL": {
+   "starter": "Daniel Jones",
+   "pbp_name": "D.Jones",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Stefanski is staying with Daniel Jones after the 26-9 loss to Tampa Bay; his number is lowered from -2.0.",
+   "value_override": -2.8,
+   "schedule_projected_starter": "Daniel Jones",
+   "extra_sd": 0.75
+  },
+  "NO": {
+   "starter": "Spencer Rattler",
+   "pbp_name": "S.Rattler",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Rattler won 41-16 over Arizona; his number is raised from -3.0. Tyler Shough is out again.",
+   "value_override": -2.5,
+   "schedule_projected_starter": "Spencer Rattler"
+  },
+  "CAR": {
+   "starter": "Bryce Young",
+   "pbp_name": "B.Young",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bryce Young"
+  },
+  "SEA": {
+   "starter": "Sam Darnold",
+   "pbp_name": "S.Darnold",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Sam Darnold",
+   "value_override": 1.8
+  },
+  "CLE": {
+   "starter": "Shedeur Sanders",
+   "pbp_name": "S.Sanders",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Monken says he is not considering a change from Shedeur Sanders.",
+   "schedule_projected_starter": "Shedeur Sanders",
+   "value_override": -4.0
+  },
+  "IND": {
+   "starter": "Anthony Richardson",
+   "pbp_name": "A.Richardson",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Richardson committed five turnovers against Cincinnati; Steichen confirmed him for the last two games. His number is lowered from -3.0.",
+   "value_override": -3.8,
+   "schedule_projected_starter": "Anthony Richardson",
+   "extra_sd": 0.75
+  },
+  "DAL": {
+   "starter": "Dak Prescott",
+   "pbp_name": "D.Prescott",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Dak Prescott"
+  },
+  "NYG": {
+   "starter": "Jameis Winston",
+   "pbp_name": "J.Winston",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "J.J. McCarthy fractured his right thumb late in Monday's loss in Detroit and is out. Jameis Winston, who started four games in September and October, takes over.",
+   "value_override": -1.8,
+   "schedule_projected_starter": "J.J. McCarthy",
+   "extra_sd": 0.75
+  },
+  "JAX": {
+   "starter": "Trevor Lawrence",
+   "pbp_name": "T.Lawrence",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Lawrence returned from the concussion protocol and played all of the win in Dallas.",
+   "schedule_projected_starter": "Trevor Lawrence",
+   "extra_sd": 0.25
+  },
+  "WAS": {
+   "starter": "Jayden Daniels",
+   "pbp_name": "J.Daniels",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": 0.1,
+   "schedule_projected_starter": "Jayden Daniels"
+  },
+  "LAC": {
+   "starter": "Justin Herbert",
+   "pbp_name": "J.Herbert",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Justin Herbert"
+  },
+  "KC": {
+   "starter": "Patrick Mahomes",
+   "pbp_name": "P.Mahomes",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Mahomes played all of the win over San Francisco on the strained hamstring with no designation; his number moves back toward normal.",
+   "value_override": 1.2,
+   "schedule_projected_starter": "Patrick Mahomes",
+   "extra_sd": 0.5
+  },
+  "MIA": {
+   "starter": "Kyle McCord",
+   "pbp_name": "K.McCord",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Malik Willis is having season-ending core muscle surgery, so Kyle McCord starts the last two games.",
+   "value_override": -3.5,
+   "schedule_projected_starter": "Kyle McCord",
+   "extra_sd": 0.5
+  },
+  "BUF": {
+   "starter": "Josh Allen",
+   "pbp_name": "J.Allen",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Buffalo takes the AFC's top seed with a win, or earlier if Jacksonville loses on Saturday; in that case the Bills would have nothing at stake. Joe Brady says the starters play regardless. Allen's number is trimmed for a small chance he exits early.",
+   "schedule_projected_starter": "Josh Allen",
+   "value_override": 3.0,
+   "extra_sd": 1.0
+  },
+  "NE": {
+   "starter": "Tommy DeVito",
+   "pbp_name": "T.DeVito",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "DeVito was benched in the fourth quarter of the 34-0 loss to the Jets but starts again; Drake Maye is ruled out. His number is lowered from -2.5.",
+   "schedule_projected_starter": "Tommy DeVito",
+   "value_override": -3.2,
+   "extra_sd": 1.0
+  },
+  "DEN": {
+   "starter": "Bo Nix",
+   "pbp_name": "B.Nix",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Bo Nix"
+  },
+  "NYJ": {
+   "starter": "Geno Smith (questionable) / Cade Klubnik",
+   "pbp_name": "G.Smith",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Smith left the win over New England in the first quarter with a low-grade MCL sprain; Glenn says he starts if healthy. Rookie Cade Klubnik finished the 34-0 win. Priced as a coin flip between them.",
+   "schedule_projected_starter": "Geno Smith",
+   "value_override": -3.5,
+   "extra_sd": 1.0
+  },
+  "MIN": {
+   "starter": "Kirk Cousins",
+   "pbp_name": "K.Cousins",
+   "new_to_team": true,
+   "rookie": false,
+   "notes": "Cousins has thrown an interception in eight straight games; his number is lowered from 0.0.",
+   "schedule_projected_starter": "Kirk Cousins",
+   "value_override": -0.5
+  },
+  "TB": {
+   "starter": "Baker Mayfield",
+   "pbp_name": "B.Mayfield",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "",
+   "schedule_projected_starter": "Baker Mayfield",
+   "value_override": 0.3
+  },
+  "LA": {
+   "starter": "Matthew Stafford",
+   "pbp_name": "M.Stafford",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Stafford continues to play through the elbow sprain.",
+   "schedule_projected_starter": "Matthew Stafford",
+   "value_override": 3.4,
+   "extra_sd": 0.5
+  },
+  "TEN": {
+   "starter": "Cam Ward",
+   "pbp_name": "C.Ward",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "value_override": -4.0,
+   "schedule_projected_starter": "Cam Ward"
+  },
+  "PIT": {
+   "starter": "Drew Allar",
+   "pbp_name": "D.Allar",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "Will Howard threw four interceptions against Carolina and was benched; McCarthy named rookie Drew Allar for his first NFL start. Mason Rudolph is expected to miss the rest of the regular season.",
+   "schedule_projected_starter": "Will Howard",
+   "value_override": -4.5,
+   "extra_sd": 1.5
+  },
+  "ARI": {
+   "starter": "Carson Beck",
+   "pbp_name": "C.Beck",
+   "new_to_team": false,
+   "rookie": true,
+   "notes": "LaFleur confirmed Carson Beck after three interceptions in New Orleans.",
+   "schedule_projected_starter": "Kedon Slovis",
+   "value_override": -5.0,
+   "extra_sd": 1.0
+  },
+  "LV": {
+   "starter": "Fernando Mendoza (rookie)",
+   "pbp_name": "F.Mendoza",
+   "new_to_team": true,
+   "rookie": true,
+   "notes": "Mendoza completed 29 of 35 without a turnover in the win over Tennessee; his number is raised from -3.0.",
+   "schedule_projected_starter": "Fernando Mendoza",
+   "value_override": -2.5,
+   "extra_sd": 0.5
+  },
+  "CHI": {
+   "starter": "Caleb Williams",
+   "pbp_name": "C.Williams",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Caleb Williams"
+  },
+  "DET": {
+   "starter": "Jared Goff",
+   "pbp_name": "J.Goff",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jared Goff"
+  },
+  "SF": {
+   "starter": "Brock Purdy",
+   "pbp_name": "B.Purdy",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Brock Purdy"
+  },
+  "PHI": {
+   "starter": "Tanner McKee",
+   "pbp_name": "T.McKee",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Sirianni confirmed Tanner McKee; Milton and Hurts are both on IR.",
+   "schedule_projected_starter": "Joe Milton III",
+   "value_override": -2.0
+  },
+  "GB": {
+   "starter": "Jordan Love",
+   "pbp_name": "J.Love",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "",
+   "schedule_projected_starter": "Jordan Love"
+  },
+  "HOU": {
+   "starter": "C.J. Stroud",
+   "pbp_name": "C.Stroud",
+   "new_to_team": false,
+   "rookie": false,
+   "notes": "Stroud tweaked an ankle late in the win at Philadelphia and finished the game.",
+   "schedule_projected_starter": "C.J. Stroud"
+  }
+ }
+}

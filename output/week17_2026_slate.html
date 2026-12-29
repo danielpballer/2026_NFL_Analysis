@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 17 Slate 2026</title>
+<meta name="claude:search" content="Weekly NFL game predictions for the 2026 season. It shows a moneyline pick, win probability and confidence tier for every game of the week, a short write-up per game, a table of value sides against market prices and a season betting record. It is a single scrolling report of cards and tables, like a football picks sheet or weekly slate.">
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F2F4F6; --surface:#FFFFFF; --ink:#151E27; --ink-2:#4A5866; --ink-3:#7C8894; --rule:#D9DFE5;
+  --accent:#1B5FA6; --accent-ink:#FFFFFF; --meter-bg:#DDE3E9; --market:#6B7A8A;
+  --high:#1F7A4D; --mod:#2C7FB8; --lean:#B7791F; --flip:#9AA6B2;
+  --pos:#1F7A4D; --neg:#B4452B;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#101720; --surface:#17212C; --ink:#EEF2F5; --ink-2:#B4BEC8; --ink-3:#7E8B98; --rule:#2A3542;
+  --accent:#6FA8E6; --accent-ink:#0E1620; --meter-bg:#26313D; --market:#AAB6C2;
+  --high:#4CB57F; --mod:#6FA8E6; --lean:#D9A24B; --flip:#6F7B87; --pos:#4CB57F; --neg:#E0785C;
+}}
+:root[data-theme="dark"]{
+  --bg:#101720; --surface:#17212C; --ink:#EEF2F5; --ink-2:#B4BEC8; --ink-3:#7E8B98; --rule:#2A3542;
+  --accent:#6FA8E6; --accent-ink:#0E1620; --meter-bg:#26313D; --market:#AAB6C2;
+  --high:#4CB57F; --mod:#6FA8E6; --lean:#D9A24B; --flip:#6F7B87; --pos:#4CB57F; --neg:#E0785C;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,Segoe UI,sans-serif;font-size:15px;line-height:1.5;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:36px 24px 72px}
+h1,h2,.tm,.pk{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
+.num{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+.masthead{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:8px}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--ink-2);font-weight:600}
+h1{font-size:56px;line-height:.95;margin:6px 0 10px;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--ink-2);margin:0}
+.tiers{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.chip{display:inline-flex;gap:6px;align-items:baseline;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;font-size:13px;color:var(--ink-2);background:var(--surface)}
+.chip b{font-family:"Barlow Condensed",sans-serif;font-size:18px;color:var(--ink)}
+.chip.t-high b{color:var(--high)}.chip.t-mod b{color:var(--mod)}.chip.t-lean b{color:var(--lean)}.chip.t-flip b{color:var(--flip)}
+.legend{white-space:nowrap;display:grid;grid-template-columns:2.2fr 1fr 2.6fr 1.1fr 1.3fr .7fr;gap:14px;padding:10px 14px 6px;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);font-weight:600}
+.win{margin-top:26px}
+.split{margin:22px 0 6px;padding:16px 18px 14px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent)}
+.split-h{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;margin-bottom:10px}
+.split-h h2{font-family:"Barlow Condensed",sans-serif;font-size:22px;margin:0;font-weight:600}
+.split-h span{color:var(--ink-2);font-size:14px;max-width:70ch}
+.flips td:nth-child(2),.flips td:nth-child(3),.flips td:nth-child(4){white-space:nowrap}
+.flips b{font-family:"Barlow Condensed",sans-serif;font-size:17px;color:var(--accent)}
+.flips td:nth-child(5){color:var(--ink-2);min-width:26ch}
+.split-note{margin:10px 0 0;color:var(--ink-2);font-size:14px;max-width:80ch}
+.value{border-left-color:var(--high)}
+.vt td{white-space:nowrap}.vt td.num{text-align:right}.vt td.pos{color:var(--pos)}.vt td.neg{color:var(--neg)}
+.vt .pickmark{font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;margin-left:6px}
+@media (max-width:820px){.split-h{grid-template-columns:1fr}}
+.win-h{display:flex;align-items:baseline;gap:12px;padding:0 14px 6px;border-bottom:1px solid var(--rule)}
+.win-h h2{font-size:22px;margin:0;font-weight:600;letter-spacing:.01em}
+.win-h span{color:var(--ink-3);font-size:13px}
+details.game{background:var(--surface);border-bottom:1px solid var(--rule);border-left:4px solid var(--flip)}
+details.game.t-high{border-left-color:var(--high)}details.game.t-mod{border-left-color:var(--mod)}details.game.t-lean{border-left-color:var(--lean)}
+summary{list-style:none;display:grid;grid-template-columns:2.2fr 1fr 2.6fr 1.1fr 1.3fr .7fr;gap:14px;align-items:center;padding:14px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.teams{display:flex;align-items:center;gap:10px}
+.tm{font-size:26px;font-weight:700;line-height:1;display:flex;flex-direction:column;color:var(--ink-3)}
+.tm small{font-family:"IBM Plex Sans",sans-serif;font-size:11px;font-weight:500;letter-spacing:.02em;margin-top:3px}
+.tm.pick{color:var(--ink)}
+.at{color:var(--ink-3);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.pickcol{display:flex;flex-direction:column;line-height:1.1}
+.pk{font-size:24px;font-weight:700;color:var(--accent)}
+.tier{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);font-weight:600}
+.meter{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
+.meter .lbl{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar{position:relative;height:12px;background:var(--meter-bg);border-radius:2px;overflow:visible}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--accent);opacity:.85;border-radius:2px 0 0 2px}
+.fill.r{left:auto;right:0;border-radius:0 2px 2px 0}
+.meter .lbl.pick{color:var(--ink);font-weight:500}
+.mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink-3)}
+.mk{position:absolute;top:-4px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid var(--market);transform:translateX(-50%)}
+.odds{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:baseline;font-size:15px}
+.odds small{font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
+.odds .dim{color:var(--ink-2)}
+.score{font-size:13px;color:var(--ink-2);white-space:nowrap}
+.edge{text-align:right;font-size:13px;color:var(--ink-3)}.edge.pos{color:var(--pos)}.edge.neg{color:var(--neg)}
+.why{padding:4px 14px 18px 14px;border-top:1px dashed var(--rule);display:grid;gap:6px}
+.story{margin:8px 0 10px;max-width:72ch;font-size:15px;line-height:1.55;color:var(--ink)}
+.story+.kv{border-top:1px solid var(--rule);padding-top:8px}
+.kv{display:grid;grid-template-columns:230px 1fr;gap:14px;font-size:14px;line-height:1.45}
+.kv>span:first-child{color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;font-size:11px;font-weight:600;padding-top:3px}
+.kv.note>span:last-child{color:var(--ink-2)}
+.foot{margin-top:40px;border-top:2px solid var(--ink);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.foot h3{font-family:"Barlow Condensed",sans-serif;font-size:20px;margin:0 0 6px;font-weight:600}
+.foot p,.foot li{color:var(--ink-2);font-size:14px;max-width:60ch}
+.foot ul{padding-left:18px;margin:0}
+.bt{width:100%;border-collapse:collapse;font-size:13px}
+.bt th,.bt td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule)}
+.bt th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+.bt td.num{text-align:right}
+.tbl{overflow-x:auto}
+@media (max-width:820px){
+  .legend{display:none}
+  summary{grid-template-columns:1fr 1fr;grid-template-areas:"teams pick" "meter meter" "odds score" "edge edge"}
+  .teams{grid-area:teams}.pickcol{grid-area:pick;align-items:flex-end;text-align:right}.meter{grid-area:meter}.odds{grid-area:odds}.score{grid-area:score;text-align:right}.edge{grid-area:edge}
+  .kv{grid-template-columns:1fr}.masthead{grid-template-columns:1fr}.tiers{justify-content:flex-start}.foot{grid-template-columns:1fr}h1{font-size:44px}
+}
+@media (prefers-reduced-motion:no-preference){ .fill{transition:width .4s ease} }
+</style>
+<div class="wrap">
+ <header class="masthead">
+  <div>
+   <div class="eyebrow">2026 NFL season · moneyline simulation · built Dec 29, 2026</div>
+   <h1>Week 17 Slate</h1>
+   <p class="lede">16 games, each simulated 20,000 times from team ratings (opponent-adjusted 2025 efficiency, updated with every 2026 game played), this week's quarterbacks, injuries and player status, coaching changes, venue and weather, blended with the market line. The blue bar starts on the picked team's side and shows that team's win probability; the grey marker is the market's probability for the same team with the vig removed, so a bar that reaches past the marker means the model likes the pick more than the book does. Click any game for the reasoning.</p>
+  </div>
+  <div class="tiers"><span class="chip t-high"><b>3</b> High</span><span class="chip t-mod"><b>8</b> Moderate</span><span class="chip t-lean"><b>3</b> Lean</span><span class="chip t-flip"><b>0</b> Coin flip</span></div>
+ </header>
+ <section class="split">
+  <div class="split-h"><h2>If the market had no vote</h2><span>Every prediction blends the model's own margin (50%) with the market spread (50%); the market's share fell through Week 9 and was reset to half from Week 10. Run the data alone and no pick flips; the market only moves the probabilities.</span></div>
+  <div class="tbl"><table class="bt flips"><tr><th>Game</th><th>Published pick (blend)</th><th>Pure data</th><th>Market only</th><th>Why the data leans the other way</th></tr></table></div>
+  <p class="split-note">The other thirteen picks hold at any weighting, but their probabilities move. Pure data is more confident in SEA 69% to 77%, KC 80% to 84%, JAX 75% to 79%, and less confident in GB 57% to 51%, CHI 60% to 55%, where the market's number is the main reason the favorite is priced so heavily.</p>
+ </section>
+ <section class="split value">
+  <div class="split-h"><h2>Where the model sees value</h2><span>Every side priced at the opening moneyline, ranked by expected value per dollar. The value is mostly on underdogs, not on the picks: several teams the model expects to win are still priced above what their probability justifies. Stakes are quarter-Kelly, a conservative sizing for an unvalidated model.</span></div>
+  <div class="tbl"><table class="bt vt"><tr><th>Bet</th><th>Model</th><th>Market ML</th><th>Implied</th><th>EV per $1</th><th>¼ Kelly stake</th></tr><tr><td>ARI +230 (LV at ARI)<span class='pickmark'>underdog</span></td><td class='num'>34%</td><td class='num'>+230</td><td class='num'>30%</td><td class='num pos'>+11%</td><td class='num'>1.2%</td></tr><tr><td>SEA -172 (SEA at CAR)<span class='pickmark'>pick</span></td><td class='num'>69%</td><td class='num'>-172</td><td class='num'>63%</td><td class='num pos'>+9%</td><td class='num'>4.1%</td></tr><tr><td>DET +174 (DET at CHI)<span class='pickmark'>underdog</span></td><td class='num'>40%</td><td class='num'>+174</td><td class='num'>36%</td><td class='num pos'>+9%</td><td class='num'>1.4%</td></tr><tr><td>BAL +361 (BAL at CIN)<span class='pickmark'>underdog</span></td><td class='num'>23%</td><td class='num'>+361</td><td class='num'>22%</td><td class='num pos'>+7%</td><td class='num'>0.5%</td></tr><tr><td>NYG +150 (NYG at DAL)<span class='pickmark'>underdog</span></td><td class='num'>42%</td><td class='num'>+150</td><td class='num'>40%</td><td class='num pos'>+6%</td><td class='num'>1.0%</td></tr></table></div>
+  <p class="split-note">Everything not listed is negative expected value at the opening price, including most heavy favorites. A parlay of the 5 High-confidence picks (JAX, KC, BUF, SF, CIN) hits about 39% of the time and pays 1.3 to 1, an expected return of -10%: parlays multiply the book's margin and the model's error together. Prices here are the nflverse opening lines; compare with current odds before acting, because the largest edges come from injury news the opening line did not know about.</p>
+ </section>
+ <div class="legend"><span>Matchup (pick in dark)</span><span>Pick · confidence</span><span>Pick's win probability · ▾ market</span><span>Moneyline</span><span>Projected score</span><span style="text-align:right">vs market</span></div>
+ <section class="win"><header class="win-h"><h2>Thursday, Dec 31</h2><span>Thursday Night Football</span></header>
+    <details class="game t-high">
+     <summary>
+      <div class="teams"><span class="tm ">BAL<small>Ravens</small></span><span class="at">at</span><span class="tm pick">CIN<small>Bengals</small></span></div>
+      <div class="pickcol"><span class="pk">CIN</span><span class="tier">High</span></div>
+      <div class="meter" title="Model: CIN 76.7%. Market (vig removed): CIN 79.1%."><span class="lbl l ">BAL 23%</span><div class="bar"><i class="fill r" style="width:76.7%"></i><b class="mid"></b><b class="mk" style="left:20.9%"></b></div><span class="lbl r pick">77% CIN</span></div>
+      <div class="odds"><span class="num">-330</span><small>fair</small><span class="num dim">-466</span><small>market</small></div>
+      <div class="score num">BAL 22 · CIN 30</div>
+      <div class="edge num neg">-2.4%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Thursday night in Cincinnati, cold and dry. The Bengals are 10-5 and clinch the AFC North with a win; Joe Burrow practiced in full with the rib injury, Chase Brown is on track to return, Shemar Stewart is out and Dax Hill is doubtful in the concussion protocol. Baltimore is 5-9-1 and eliminated, has shut Lamar Jackson down for the season, and had Kyle Hamilton, Marlon Humphrey and Ronnie Stanley all sit out Monday, with three edge rushers on IR, a capped injury hit. Statuses are from Monday&#x27;s estimated report; the final designations were not out. Model: Bengals by 7.9; market 8.5; blend 8.2, a High on Cincinnati at 77 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">CIN +1.5 · BAL -1.7</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">CIN +0.8 · BAL -6.4</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>CIN Joe Burrow <span class="num">(+1.1)</span> · BAL Jacoby Brissett <span class="num">(-1.9)</span></span></div>
+      <div class="kv"><span>CIN injuries <span class="num">(-1.7)</span></span><span>Cashius Howell (DE, IR) -0.70; Erick All Jr. (TE, IR) -0.50; Ja&#x27;Sir Taylor (CB, IR) -0.17; Shemar Stewart (DE, Out) -0.80; Cedric Johnson (DE, Doubtful) -0.15; Dax Hill (CB, Doubtful) -0.42; Chase Brown (RB, Questionable) -0.20; Dalton Risner (G, Questionable) -0.20</span></div>
+      <div class="kv"><span>BAL injuries <span class="num">(-3.0)</span></span><span>Jovaughn Gwyn (G, IR) -0.50; Mike Green (OLB, IR) -0.80; Tavius Robinson (OLB, IR) -0.80; Trey Hendrickson (OLB, IR) -1.40; Calais Campbell (DL, Questionable) -0.23; Kyle Hamilton (S, Questionable) -0.32; Marlon Humphrey (CB, Questionable) -0.67; Ronnie Stanley (OT, Questionable) -0.79</span></div>
+      <div class="kv"><span>New head coach</span><span>BAL (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>Paycor Stadium, outdoors; benign, 40°F, wind 5 mph, 5% precip (medium confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, CIN side</span><span class="num">model +7.9 · market +8.5 · blended +8.2 · sd 11.7</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market CIN -466 / BAL +361 · model CIN -330 / BAL +330</span></div>
+      <div class="kv note"><span>Note</span><span>Burrow was a full participant Monday with the rib injury.</span></div><div class="kv note"><span>Note</span><span>Minter shut Lamar Jackson down for the season; Brissett starts.</span></div>
+     </div>
+    </details></section><section class="win"><header class="win-h"><h2>Saturday, Jan 2</h2><span>Kickoff game</span></header>
+    <details class="game t-high">
+     <summary>
+      <div class="teams"><span class="tm ">WAS<small>Commanders</small></span><span class="at">at</span><span class="tm pick">JAX<small>Jaguars</small></span></div>
+      <div class="pickcol"><span class="pk">JAX</span><span class="tier">High</span></div>
+      <div class="meter" title="Model: JAX 75.5%. Market (vig removed): JAX 71.4%."><span class="lbl l ">WAS 25%</span><div class="bar"><i class="fill r" style="width:75.5%"></i><b class="mid"></b><b class="mk" style="left:28.6%"></b></div><span class="lbl r pick">75% JAX</span></div>
+      <div class="odds"><span class="num">-308</span><small>fair</small><span class="num dim">-288</span><small>market</small></div>
+      <div class="score num">WAS 19 · JAX 27</div>
+      <div class="edge num pos">+4.1%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Saturday in Jacksonville. The Jaguars are 11-4, have clinched the AFC South and must win to stay alive for the top seed; Trevor Lawrence played the whole win in Dallas, but Jessie Bates III is in the concussion protocol, Brian Thomas Jr. has a hamstring injury and all three tackles are on IR. Washington is 7-7-1 and still alive in the NFC East, but put Deatrich Wise Jr. on IR and remains without McLaurin, Tunsil and Payne. Both teams carry the capped injury hit. Model: Jaguars by 9.6; market 6.5; blend 8.0, a High on Jacksonville at 75 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">JAX +7.8 · WAS -1.6</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">JAX +4.9 · WAS -4.4</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>JAX Trevor Lawrence <span class="num">(+0.1)</span> · WAS Jayden Daniels <span class="num">(+0.3)</span></span></div>
+      <div class="kv"><span>JAX injuries <span class="num">(-3.0)</span></span><span>Anton Harrison (OT, IR) -1.00; B.J. Green II (DE, IR) -0.17; Cole Van Lanen (OT, IR) -1.00; DaVon Hamilton (DT, IR) -0.45; Eric Murray (S, IR) -0.40; Jarrian Jones (CB, IR) -0.35; Walker Little (OT, IR) -1.00; Brian Thomas Jr. (WR, Questionable) -0.79; Jessie Bates III (S, Questionable) -0.32; Travis Hunter (WR, Questionable) -0.25</span></div>
+      <div class="kv"><span>WAS injuries <span class="num">(-3.0)</span></span><span>Daron Payne (DT, IR) -0.79; Deatrich Wise Jr. (DE, IR) -0.17; Javon Kinlaw (DT, IR) -0.45; Jer&#x27;Zhan Newton (DT, IR) -0.45; Laremy Tunsil (OT, IR) -1.75; Leo Chenal (LB, IR) -0.35; Luke McCaffrey (WR, IR) -0.30; Terry McLaurin (WR, IR) -1.75; Charles Omenihu (DE, Questionable) -0.36; Quan Martin (S, Questionable) -0.18; Treylon Burks (WR, Questionable) -0.25</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>EverBank Stadium, outdoors; benign, 61°F, wind 6 mph, 3% precip (medium confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, JAX side</span><span class="num">model +9.6 · market +6.5 · blended +8.0 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market JAX -288 / WAS +236 · model JAX -308 / WAS +308</span></div>
+      <div class="kv note"><span>Note</span><span>Lawrence returned from the concussion protocol and played all of the win in Dallas.</span></div>
+     </div>
+    </details>
+    <details class="game t-high">
+     <summary>
+      <div class="teams"><span class="tm pick">KC<small>Chiefs</small></span><span class="at">at</span><span class="tm ">LAC<small>Chargers</small></span></div>
+      <div class="pickcol"><span class="pk">KC</span><span class="tier">High</span></div>
+      <div class="meter" title="Model: KC 79.7%. Market (vig removed): KC 76.5%."><span class="lbl l pick">KC 80%</span><div class="bar"><i class="fill " style="width:79.7%"></i><b class="mid"></b><b class="mk" style="left:76.5%"></b></div><span class="lbl r ">20% LAC</span></div>
+      <div class="odds"><span class="num">-394</span><small>fair</small><span class="num dim">-390</span><small>market</small></div>
+      <div class="score num">KC 26 · LAC 17</div>
+      <div class="edge num pos">+3.2%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Saturday night at SoFi. Kansas City is 10-5 and clinches a playoff spot with a win; Patrick Mahomes played all of the win over San Francisco on his hamstring and his number moves back toward normal, though Xavier Worthy has a new shoulder injury and Josh Simmons is still on IR. The Chargers are 3-12 and eliminated with Rashawn Slater and three other linemen on IR. Model: Chiefs by 11.5; market 7.5; blend 9.5, a High on Kansas City at 80 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">LAC -4.8 · KC +7.4</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">LAC -6.6 · KC +5.6</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>LAC Justin Herbert <span class="num">(+0.3)</span> · KC Patrick Mahomes <span class="num">(-0.2)</span></span></div>
+      <div class="kv"><span>LAC injuries <span class="num">(-2.1)</span></span><span>Rashawn Slater (OT, IR) -1.75; Trevor Penning (OL, IR) -0.45; Trey Pipkins III (OT, IR) -0.60; Tyler Biadasz (C, IR) -0.50; Isaiah World (OT, NFI) -0.20; Daiyan Henley (LB, Questionable) -0.16; Teair Tart (DT, Questionable) -0.20; Tre Harris (WR, Questionable) -0.25</span></div>
+      <div class="kv"><span>KC injuries <span class="num">(-1.6)</span></span><span>Josh Simmons (OT, IR) -1.75; Felix Anudike-Uzomah (DE, Doubtful) -0.15; Xavier Worthy (WR, Questionable) -0.43</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>SoFi Stadium, dome; indoor. Home edge <span class="num">+0.7</span></span></div>
+      <div class="kv"><span>Margin, LAC side</span><span class="num">model -11.5 · market -7.5 · blended -9.5 · sd 11.5</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market LAC +309 / KC -390 · model LAC +394 / KC -394</span></div>
+      <div class="kv note"><span>Note</span><span>Mahomes played all of the win over San Francisco on the strained hamstring with no designation; his number moves back toward normal.</span></div>
+     </div>
+    </details></section><section class="win"><header class="win-h"><h2>Sunday, Jan 3</h2><span>Early window, 1:00 ET</span></header>
+    <details class="game t-vhigh">
+     <summary>
+      <div class="teams"><span class="tm pick">BUF<small>Bills</small></span><span class="at">at</span><span class="tm ">MIA<small>Dolphins</small></span></div>
+      <div class="pickcol"><span class="pk">BUF</span><span class="tier">Very High</span></div>
+      <div class="meter" title="Model: BUF 92.3%. Market (vig removed): BUF 90.5%."><span class="lbl l pick">BUF 92%</span><div class="bar"><i class="fill " style="width:92.3%"></i><b class="mid"></b><b class="mk" style="left:90.5%"></b></div><span class="lbl r ">8% MIA</span></div>
+      <div class="odds"><span class="num">-1204</span><small>fair</small><span class="num dim">-1600</span><small>market</small></div>
+      <div class="score num">BUF 30 · MIA 14</div>
+      <div class="edge num ">+1.9%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Buffalo is 13-2 and takes the AFC&#x27;s top seed with a win, or on Saturday if Jacksonville loses, in which case the Bills would have nothing left to play for; Joe Brady says the starters play regardless, and Josh Allen&#x27;s number is trimmed slightly for the chance he exits early. Miami is 1-14, has lost Malik Willis to season-ending surgery and starts Kyle McCord, with a capped injury hit. Model: Bills by 16.7; market 16.5; blend 16.6, a Very High on Buffalo at 92 percent, the top confidence of the week.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">MIA -8.3 · BUF +7.7</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">MIA -11.6 · BUF +5.2</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>MIA Kyle McCord <span class="num">(-1.6)</span> · BUF Josh Allen <span class="num">(-0.6)</span></span></div>
+      <div class="kv"><span>MIA injuries <span class="num">(-2.5)</span></span><span>Chris Johnson (CB, IR) -0.50; Chukwuebuka Godrick (OT, IR) -1.00; De&#x27;Von Achane (RB, IR) -0.79; Jordan Phillips (DT, IR) -0.45; Malik Washington (WR, IR) -0.55; Rodney McGraw (DE, IR) -0.17; Zach Sieler (DT, IR) -0.79; Darrell Baker Jr. (CB, PUP) -0.17</span></div>
+      <div class="kv"><span>BUF injuries <span class="num">(-1.1)</span></span><span>Dee Alford (CB, IR) -0.50; Joshua Palmer (WR, IR) -0.55; DJ Moore (WR, Questionable) -0.45; Dalton Kincaid (TE, Questionable) -0.23</span></div>
+      <div class="kv"><span>New head coach</span><span>MIA, BUF (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>Hard Rock Stadium, outdoors; benign, 73°F, wind 9 mph, 5% precip (low confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, MIA side</span><span class="num">model -16.7 · market -16.5 · blended -16.6 · sd 11.7</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market MIA +910 / BUF -1600 · model MIA +1204 / BUF -1204</span></div>
+      <div class="kv note"><span>Note</span><span>Malik Willis is having season-ending core muscle surgery, so Kyle McCord starts the last two games.</span></div><div class="kv note"><span>Note</span><span>Buffalo takes the AFC&#x27;s top seed with a win, or earlier if Jacksonville loses on Saturday; in that case the Bills would have nothing at stake. Joe Brady says the starters play regardless. Allen&#x27;s number is trimmed for a small chance he exits early.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm ">IND<small>Colts</small></span><span class="at">at</span><span class="tm pick">CLE<small>Browns</small></span></div>
+      <div class="pickcol"><span class="pk">CLE</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: CLE 65.6%. Market (vig removed): CLE 67.5%."><span class="lbl l ">IND 34%</span><div class="bar"><i class="fill r" style="width:65.6%"></i><b class="mid"></b><b class="mk" style="left:32.5%"></b></div><span class="lbl r pick">66% CLE</span></div>
+      <div class="odds"><span class="num">-190</span><small>fair</small><span class="num dim">-236</span><small>market</small></div>
+      <div class="score num">IND 18 · CLE 23</div>
+      <div class="edge num ">-1.9%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Cleveland is 8-7 and must win out and get help; Shedeur Sanders keeps the job, and Maliek Collins was lost to a torn Achilles. Indianapolis is 4-11 and eliminated after Anthony Richardson&#x27;s five-turnover game, which lowers his number again, with Sauce Gardner, Grover Stewart and CJ Allen on IR and Bernhard Raimann nursing a hip injury. About 39 degrees by the lake. Model: Browns by 4.9; market 4.5; blend 4.7, a Moderate on Cleveland at 66 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">CLE -3.4 · IND -3.9</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">CLE -3.9 · IND -8.5</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>CLE Shedeur Sanders <span class="num">(+0.5)</span> · IND Anthony Richardson <span class="num">(-2.5)</span></span></div>
+      <div class="kv"><span>CLE injuries <span class="num">(-1.3)</span></span><span>Carson Schwesinger (LB, IR) -0.61; Maliek Collins (DT, IR) -0.45; Teven Jenkins (G, IR) -0.45; Jeremiah Owusu-Koramoah (LB, PUP) -0.35; Mike Hall Jr. (DT, Questionable) -0.20; Tyson Campbell (CB, Questionable) -0.38</span></div>
+      <div class="kv"><span>IND injuries <span class="num">(-2.2)</span></span><span>Alec Pierce (WR, IR) -0.55; CJ Allen (LB, IR) -0.35; Grover Stewart (DT, IR) -0.45; Sauce Gardner (CB, IR) -1.49; Bernhard Raimann (OT, Questionable) -0.79; Justin Walley (CB, Questionable) -0.16</span></div>
+      <div class="kv"><span>New head coach</span><span>CLE (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>Huntington Bank Field, outdoors; benign, 39°F, wind 7 mph, 6% precip (medium confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, CLE side</span><span class="num">model +4.9 · market +4.5 · blended +4.7 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market CLE -236 / IND +196 · model CLE -190 / IND +190</span></div>
+      <div class="kv note"><span>Note</span><span>Monken says he is not considering a change from Shedeur Sanders.</span></div><div class="kv note"><span>Note</span><span>Richardson committed five turnovers against Cincinnati; Steichen confirmed him for the last two games. His number is lowered from -3.0.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">LA<small>Rams</small></span><span class="at">at</span><span class="tm ">TB<small>Buccaneers</small></span></div>
+      <div class="pickcol"><span class="pk">LA</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: LA 63.3%. Market (vig removed): LA 63.1%."><span class="lbl l pick">LA 63%</span><div class="bar"><i class="fill " style="width:63.3%"></i><b class="mid"></b><b class="mk" style="left:63.1%"></b></div><span class="lbl r ">37% TB</span></div>
+      <div class="odds"><span class="num">-172</span><small>fair</small><span class="num dim">-191</span><small>market</small></div>
+      <div class="score num">LA 22 · TB 18</div>
+      <div class="edge num ">+0.2%</div>
+     </summary>
+     <div class="why">
+      <p class="story">The Rams are 8-7 and must win and get help; Davante Adams is unlikely to be activated, Puka Nacua is out for the season and Matthew Stafford plays through an elbow sprain, a capped injury hit. Tampa Bay is 6-9 and eliminated and put Tristan Wirfs and Vita Vea on season-ending IR; Bucky Irving is doubtful. Warm and dry in Tampa. Model: Rams by 4.8; market 3.5; blend 4.1, a Moderate on Los Angeles at 63 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">TB -0.3 · LA +6.8</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">TB -1.9 · LA +3.3</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>TB Baker Mayfield <span class="num">(+0.5)</span> · LA Matthew Stafford <span class="num">(-0.5)</span></span></div>
+      <div class="kv"><span>TB injuries <span class="num">(-2.1)</span></span><span>Benjamin Morrison (CB, IR) -0.50; Tristan Wirfs (LT, IR) -1.75; Vita Vea (NT, IR) -0.79; Bucky Irving (RB, Doubtful) -0.38; Antoine Winfield Jr. (S, Questionable) -0.32; Jacob Parrish (CB, Questionable) -0.23</span></div>
+      <div class="kv"><span>LA injuries <span class="num">(-3.0)</span></span><span>Blake Grupe (K, IR) -0.35; Davante Adams (WR, IR) -1.75; Jaylen Watson (CB, IR) -0.50; Keagen Trost (OT, IR) -0.20; Poona Ford (DT, IR) -0.45; Puka Nacua (WR, IR) -1.75; Terrance Ferguson (TE, IR) -0.50; Warren McClendon Jr. (OT, IR) -0.60; Emmanuel Forbes Jr. (CB, Questionable) -0.23; Nate Landman (LB, Questionable) -0.16</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Raymond James Stadium, outdoors; benign, 69°F, wind 7 mph, 5% precip (medium confidence). Home edge <span class="num">+0.8</span></span></div>
+      <div class="kv"><span>Margin, TB side</span><span class="num">model -4.8 · market -3.5 · blended -4.1 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market TB +160 / LA -191 · model TB +172 / LA -172</span></div>
+      <div class="kv note"><span>Note</span><span>Stafford continues to play through the elbow sprain.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">MIN<small>Vikings</small></span><span class="at">at</span><span class="tm ">NYJ<small>Jets</small></span></div>
+      <div class="pickcol"><span class="pk">MIN</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: MIN 64.2%. Market (vig removed): MIN 64.8%."><span class="lbl l pick">MIN 64%</span><div class="bar"><i class="fill " style="width:64.2%"></i><b class="mid"></b><b class="mk" style="left:64.8%"></b></div><span class="lbl r ">36% NYJ</span></div>
+      <div class="odds"><span class="num">-179</span><small>fair</small><span class="num dim">-207</span><small>market</small></div>
+      <div class="score num">MIN 21 · NYJ 17</div>
+      <div class="edge num ">-0.6%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Minnesota is 10-5 and clinches a playoff spot with a win, though Kirk Cousins has thrown an interception in eight straight games and his number is lowered. The Jets are 6-9 and eliminated after routing New England 34-0; Geno Smith left that game with a knee sprain and is a coin flip with rookie Cade Klubnik, and the interior line lost Jordan Meredith to IR with Dylan Parham doubtful. Cold and clear at MetLife. Model: Vikings by 4.3; market 4.5; blend 4.4, a Moderate on Minnesota at 64 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">NYJ -3.5 · MIN +0.4</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">NYJ -4.6 · MIN -0.0</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>NYJ Geno Smith (questionable) / Cade Klubnik <span class="num">(+0.1)</span> · MIN Kirk Cousins <span class="num">(+0.8)</span></span></div>
+      <div class="kv"><span>NYJ injuries <span class="num">(-1.2)</span></span><span>Blake Freeland (OT, IR) -0.20; Braiden McGregor (EDGE, IR) -0.20; Jordan Meredith (G, IR) -0.45; Kingsley Jonathan (EDGE, IR) -0.20; Tre Brown (CB, IR) -0.17; Dylan Parham (G, Doubtful) -0.38; Josh Myers (C, Questionable) -0.23; Garrett Wilson (WR, Probable) -0.18</span></div>
+      <div class="kv"><span>MIN injuries <span class="num">(-1.2)</span></span><span>Andrew Van Ginkel (OLB, IR) -1.05; Donovan Jackson (G, IR) -0.45; James Pierre (CB, Questionable) -0.23; Kyle Van Noy (OLB, Questionable) -0.27</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>MetLife Stadium, outdoors; benign, 37°F, wind 9 mph, 10% precip (low confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, NYJ side</span><span class="num">model -4.3 · market -4.5 · blended -4.4 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market NYJ +173 / MIN -207 · model NYJ +179 / MIN -179</span></div>
+      <div class="kv note"><span>Note</span><span>Smith left the win over New England in the first quarter with a low-grade MCL sprain; Glenn says he starts if healthy. Rookie Cade Klubnik finished the 34-0 win. Priced as a coin flip between them.</span></div><div class="kv note"><span>Note</span><span>Cousins has thrown an interception in eight straight games; his number is lowered from 0.0.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">NO<small>Saints</small></span><span class="at">at</span><span class="tm ">ATL<small>Falcons</small></span></div>
+      <div class="pickcol"><span class="pk">NO</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: NO 60.1%. Market (vig removed): NO 59.0%."><span class="lbl l pick">NO 60%</span><div class="bar"><i class="fill " style="width:60.1%"></i><b class="mid"></b><b class="mk" style="left:59.0%"></b></div><span class="lbl r ">40% ATL</span></div>
+      <div class="odds"><span class="num">-151</span><small>fair</small><span class="num dim">-159</span><small>market</small></div>
+      <div class="score num">NO 24 · ATL 21</div>
+      <div class="edge num ">+1.1%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Two eliminated teams under a closed roof. Spencer Rattler has won two straight for 5-10 New Orleans and his number is raised; Tyler Shough is out again. Atlanta is 4-11 and stays with Daniel Jones after a 26-9 loss, with Bijan Robinson and Drake London both day to day after missing last week. Model: Saints by 3.1; market 3; blend 3.1, a Moderate on New Orleans at 60 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">ATL -4.8 · NO -3.0</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">ATL -8.5 · NO -4.9</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>ATL Daniel Jones <span class="num">(-1.2)</span> · NO Spencer Rattler <span class="num">(-0.4)</span></span></div>
+      <div class="kv"><span>ATL injuries <span class="num">(-3.0)</span></span><span>A.J. Terrell (CB, IR) -1.49; Cameron Williams (OT, IR) -0.20; Divine Deablo (LB, IR) -0.35; Jalon Walker (OLB, IR) -0.80; Michael Jerrell (OT, IR) -0.20; Samson Ebukam (DE, IR) -0.80; Storm Norton (OT, PUP) -0.20; Bijan Robinson (RB, Questionable) -0.35; Drake London (WR, Questionable) -0.79</span></div>
+      <div class="kv"><span>NO injuries <span class="num">(-1.4)</span></span><span>Barry Wesley (OT, IR) -0.20; Bryan Bresee (DT, IR) -0.45; Dalys Beanum (CB, IR) -0.17; David Long Jr. (CB, IR) -0.17; Martin Emerson Jr. (CB, IR) -0.85; Mike Heldman (EDGE, IR) -0.20</span></div>
+      <div class="kv"><span>New head coach</span><span>ATL (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>Mercedes-Benz Stadium, closed; indoor. Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, ATL side</span><span class="num">model -3.1 · market -3.0 · blended -3.1 · sd 11.6</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market ATL +134 / NO -159 · model ATL +151 / NO -151</span></div>
+      <div class="kv note"><span>Note</span><span>Stefanski is staying with Daniel Jones after the 26-9 loss to Tampa Bay; his number is lowered from -2.0.</span></div><div class="kv note"><span>Note</span><span>Rattler won 41-16 over Arizona; his number is raised from -3.0. Tyler Shough is out again.</span></div>
+     </div>
+    </details>
+    <details class="game t-lean">
+     <summary>
+      <div class="teams"><span class="tm ">NYG<small>Giants</small></span><span class="at">at</span><span class="tm pick">DAL<small>Cowboys</small></span></div>
+      <div class="pickcol"><span class="pk">DAL</span><span class="tier">Lean</span></div>
+      <div class="meter" title="Model: DAL 57.6%. Market (vig removed): DAL 61.5%."><span class="lbl l ">NYG 42%</span><div class="bar"><i class="fill r" style="width:57.6%"></i><b class="mid"></b><b class="mk" style="left:38.5%"></b></div><span class="lbl r pick">58% DAL</span></div>
+      <div class="odds"><span class="num">-136</span><small>fair</small><span class="num dim">-177</span><small>market</small></div>
+      <div class="score num">NYG 26 · DAL 28</div>
+      <div class="edge num neg">-3.9%</div>
+     </summary>
+     <div class="why">
+      <p class="story">The Giants are 8-6-1 and lead the NFC East by a game, but J.J. McCarthy fractured his thumb on Monday night, so Jameis Winston starts on a short week; cornerbacks Paulson Adebo and Deonte Banks are uncertain and Burns, Edmunds and Newsome are on IR. Dallas is 5-10 and eliminated, with CeeDee Lamb in the concussion protocol and two cornerbacks and two tight ends out. The roof should be closed. Model: Cowboys by 0.7; market 3.5; blend 2.1, a Lean on Dallas at 58 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">DAL -1.3 · NYG -1.5</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">DAL -3.5 · NYG -3.5</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>DAL Dak Prescott <span class="num">(+0.0)</span> · NYG Jameis Winston <span class="num">(+0.1)</span></span></div>
+      <div class="kv"><span>DAL injuries <span class="num">(-2.2)</span></span><span>DaRon Bland (CB, IR) -0.85; Malachi Lawrence (LB, IR) -0.35; Jake Ferguson (TE, Out) -0.50; Shavon Revel Jr. (CB, Out) -0.85; CeeDee Lamb (WR, Questionable) -0.79; Jalen Thompson (S, Questionable) -0.18; Malik Hooker (S, Questionable) -0.18</span></div>
+      <div class="kv"><span>NYG injuries <span class="num">(-2.2)</span></span><span>Brian Burns (OLB, IR) -1.40; Greg Newsome II (CB, IR) -0.85; Roy Robertson-Harris (DL, IR) -0.50; Tremaine Edmunds (LB, IR) -0.61; Deonte Banks (CB, Questionable) -0.23; Paulson Adebo (CB, Questionable) -0.38</span></div>
+      <div class="kv"><span>New head coach</span><span>NYG (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>AT&amp;T Stadium, closed; indoor. Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, DAL side</span><span class="num">model +0.7 · market +3.5 · blended +2.1 · sd 11.6</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market DAL -177 / NYG +150 · model DAL -136 / NYG +136</span></div>
+      <div class="kv note"><span>Note</span><span>J.J. McCarthy fractured his right thumb late in Monday&#x27;s loss in Detroit and is out. Jameis Winston, who started four games in September and October, takes over.</span></div>
+     </div>
+    </details>
+    <details class="game t-lean">
+     <summary>
+      <div class="teams"><span class="tm pick">PIT<small>Steelers</small></span><span class="at">at</span><span class="tm ">TEN<small>Titans</small></span></div>
+      <div class="pickcol"><span class="pk">PIT</span><span class="tier">Lean</span></div>
+      <div class="meter" title="Model: PIT 56.1%. Market (vig removed): PIT 53.0%."><span class="lbl l pick">PIT 56%</span><div class="bar"><i class="fill " style="width:56.1%"></i><b class="mid"></b><b class="mk" style="left:53.0%"></b></div><span class="lbl r ">44% TEN</span></div>
+      <div class="odds"><span class="num">-128</span><small>fair</small><span class="num dim">-123</span><small>market</small></div>
+      <div class="score num">PIT 20 · TEN 18</div>
+      <div class="edge num pos">+3.1%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Pittsburgh is 8-6-1 and holds the sixth seed, but turns to rookie Drew Allar for his first NFL start after Will Howard threw four interceptions; the change costs 2.4 points, and Keeanu Benton joined Derrick Harmon on IR. Tennessee is 3-12 and eliminated, with Carnell Tate and John Franklin-Myers questionable. Rain is possible in Nashville. Model: Steelers by 2.3; market 1.5; blend 1.9, a Lean on Pittsburgh at 56 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">TEN -7.1 · PIT -0.4</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">TEN -7.5 · PIT -4.7</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>TEN Cam Ward <span class="num">(+0.7)</span> · PIT Drew Allar <span class="num">(-2.4)</span></span></div>
+      <div class="kv"><span>TEN injuries <span class="num">(-1.9)</span></span><span>Jackson Slater (G, IR) -0.45; James Williams Sr. (LB, IR) -0.50; Jaylen Harrell (EDGE, IR) -0.20; Nazeeh Johnson (CB, IR) -0.17; Tanoh Kpassagnon (DE, IR) -0.17; Wan&#x27;Dale Robinson (WR, IR) -0.55; Alontae Taylor (CB, Questionable) -0.38; Carnell Tate (WR, Questionable) -0.25; Cor&#x27;Dale Flott (CB, Questionable) -0.23; John Franklin-Myers (DL, Questionable) -0.23</span></div>
+      <div class="kv"><span>PIT injuries <span class="num">(-1.9)</span></span><span>Daequan Hardy (CB, IR) -0.17; DeShon Elliott (S, IR) -0.40; Derrick Harmon (DT, IR) -0.79; Jack Driscoll (OT, IR) -0.20; Keeanu Benton (DL, IR) -0.45; Mason McCormick (G, IR) -0.45; Sean Murphy-Bunting (CB, IR) -0.17; Donte Kent (CB, PUP) -0.17; Chris Boswell (K, Questionable) -0.16; Jamel Dean (CB, Questionable) -0.38; Pat Freiermuth (TE, Questionable) -0.23</span></div>
+      <div class="kv"><span>New head coach</span><span>TEN, PIT (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>Nissan Stadium, outdoors; benign, 50°F, wind 8 mph, 40% precip (low confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, TEN side</span><span class="num">model -2.3 · market -1.5 · blended -1.9 · sd 12.2</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market TEN +104 / PIT -123 · model TEN +128 / PIT -128</span></div>
+      <div class="kv note"><span>Note</span><span>Will Howard threw four interceptions against Carolina and was benched; McCarthy named rookie Drew Allar for his first NFL start. Mason Rudolph is expected to miss the rest of the regular season.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">SEA<small>Seahawks</small></span><span class="at">at</span><span class="tm ">CAR<small>Panthers</small></span></div>
+      <div class="pickcol"><span class="pk">SEA</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: SEA 69.2%. Market (vig removed): SEA 60.8%."><span class="lbl l pick">SEA 69%</span><div class="bar"><i class="fill " style="width:69.2%"></i><b class="mid"></b><b class="mk" style="left:60.8%"></b></div><span class="lbl r ">31% CAR</span></div>
+      <div class="odds"><span class="num">-225</span><small>fair</small><span class="num dim">-172</span><small>market</small></div>
+      <div class="score num">SEA 26 · CAR 20</div>
+      <div class="edge num pos">+8.4%</div>
+     </summary>
+     <div class="why">
+      <p class="story">The week&#x27;s largest gap between model and market. Seattle is 10-5 and clinches a playoff berth with a win; Zach Charbonnet and Josh Jobe may return. Carolina is 9-6, has clinched the NFC South and sits third in the conference; Jaycee Horn could be activated and Ikem Ekwonu is off PUP, but Damien Lewis is doubtful and the Panthers still carry a heavy injury hit. The model rates Seattle nine points better. Model: Seahawks by 8.9; market 3; blend 5.9, a Moderate on Seattle at 69 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">CAR +1.2 · SEA +7.9</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">CAR -1.7 · SEA +7.5</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>CAR Bryce Young <span class="num">(+0.0)</span> · SEA Sam Darnold <span class="num">(+0.7)</span></span></div>
+      <div class="kv"><span>CAR injuries <span class="num">(-2.9)</span></span><span>Jaycee Horn (CB, IR) -1.49; Kemoko Turay (EDGE, IR) -0.20; Mike Jackson (CB, IR) -0.50; Nic Scourton (EDGE, IR) -0.80; Taylor Moton (OT, IR) -1.05; Xavier Legette (WR, IR) -0.55; Damien Lewis (G, Doubtful) -0.38; Ikem Ekwonu (OT, Questionable) -0.45</span></div>
+      <div class="kv"><span>SEA injuries <span class="num">(-1.0)</span></span><span>Anthony Bradford (G, IR) -0.45; Elijah Arroyo (TE, IR) -0.50; Julian Neal (CB, IR) -0.17; Josh Jobe (CB, Questionable) -0.23</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Bank of America Stadium, outdoors; benign, 56°F, wind 7 mph, 30% precip (low confidence). Home edge <span class="num">+0.8</span></span></div>
+      <div class="kv"><span>Margin, CAR side</span><span class="num">model -8.9 · market -3.0 · blended -5.9 · sd 12.0</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market CAR +145 / SEA -172 · model CAR +225 / SEA -225</span></div>
+      
+     </div>
+    </details></section><section class="win"><header class="win-h"><h2>Sunday, Jan 3</h2><span>Late window, 4:05 and 4:25 ET</span></header>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">LV<small>Raiders</small></span><span class="at">at</span><span class="tm ">ARI<small>Cardinals</small></span></div>
+      <div class="pickcol"><span class="pk">LV</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: LV 66.4%. Market (vig removed): LV 70.9%."><span class="lbl l pick">LV 66%</span><div class="bar"><i class="fill " style="width:66.4%"></i><b class="mid"></b><b class="mk" style="left:70.9%"></b></div><span class="lbl r ">34% ARI</span></div>
+      <div class="odds"><span class="num">-198</span><small>fair</small><span class="num dim">-281</span><small>market</small></div>
+      <div class="score num">LV 26 · ARI 21</div>
+      <div class="edge num neg">-4.5%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Two eliminated teams. Las Vegas is 6-9 after Fernando Mendoza&#x27;s cleanest game, which raises his number, but lost center Tyler Linderbaum for the season, and Maxx Crosby is questionable. Arizona is 4-11 with Carson Beck confirmed after three interceptions, its third-string center starting and Paris Johnson Jr. on IR, a capped injury hit. Model: Raiders by 4.7; market 5.5; blend 5.1, a Moderate on Las Vegas at 66 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">ARI -8.1 · LV -6.1</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">ARI -12.2 · LV -7.0</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>ARI Carson Beck <span class="num">(-1.9)</span> · LV Fernando Mendoza (rookie) <span class="num">(-0.1)</span></span></div>
+      <div class="kv"><span>ARI injuries <span class="num">(-3.0)</span></span><span>Chase Bisontis (G, IR) -0.45; Hjalte Froholdt (C, IR) -0.50; James Conner (RB, IR) -0.45; Jeremiyah Love (RB, IR) -0.45; Jon Gaines II (C, IR) -0.45; Kendrick Bourne (WR, IR) -0.55; Paris Johnson Jr. (OT, IR) -1.75; Will Johnson (CB, IR) -0.85; Josh Sweat (OLB, Questionable) -0.63</span></div>
+      <div class="kv"><span>LV injuries <span class="num">(-1.4)</span></span><span>Jackson Powers-Johnson (G, IR) -0.45; Keyron Crawford (DE, IR) -0.17; Tyler Linderbaum (C, IR) -0.88; Jeremy Chinn (S, Questionable) -0.18; Maxx Crosby (DE, Questionable) -0.63; Taron Johnson (CB, Questionable) -0.16</span></div>
+      <div class="kv"><span>New head coach</span><span>ARI, LV (rating regressed, variance widened)</span></div>
+      <div class="kv"><span>Venue and weather</span><span>State Farm Stadium, closed; indoor. Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, ARI side</span><span class="num">model -4.7 · market -5.5 · blended -5.1 · sd 12.2</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market ARI +230 / LV -281 · model ARI +198 / LV -198</span></div>
+      <div class="kv note"><span>Note</span><span>LaFleur confirmed Carson Beck after three interceptions in New Orleans.</span></div><div class="kv note"><span>Note</span><span>Mendoza completed 29 of 35 without a turnover in the win over Tennessee; his number is raised from -3.0.</span></div>
+     </div>
+    </details>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm ">DET<small>Lions</small></span><span class="at">at</span><span class="tm pick">CHI<small>Bears</small></span></div>
+      <div class="pickcol"><span class="pk">CHI</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: CHI 60.1%. Market (vig removed): CHI 64.9%."><span class="lbl l ">DET 40%</span><div class="bar"><i class="fill r" style="width:60.1%"></i><b class="mid"></b><b class="mk" style="left:35.1%"></b></div><span class="lbl r pick">60% CHI</span></div>
+      <div class="odds"><span class="num">-150</span><small>fair</small><span class="num dim">-208</span><small>market</small></div>
+      <div class="score num">DET 22 · CHI 26</div>
+      <div class="edge num neg">-4.8%</div>
+     </summary>
+     <div class="why">
+      <p class="story">The NFC North title game between two 12-3 teams; Chicago holds the tiebreaker and clinches with a win. Detroit is on six days of rest without both starting tackles, and Brian Branch is doubtful in the concussion protocol, with Amon-Ra St. Brown playing through a broken rib and Jahmyr Gibbs nursing a hip. Chicago has nine days of rest but a thin secondary: Kyler Gordon is doubtful and Elijah Hicks is on IR. Both carry the capped injury hit. A 13 mph wind is forecast. Model: Bears by 1.4; market 4.5; blend 2.9, a Moderate on Chicago at 60 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">CHI +4.1 · DET +4.1</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">CHI +1.4 · DET +1.1</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>CHI Caleb Williams <span class="num">(+0.3)</span> · DET Jared Goff <span class="num">(+0.0)</span></span></div>
+      <div class="kv"><span>CHI injuries <span class="num">(-3.0)</span></span><span>Braxton Jones (OT, IR) -1.00; Cole Kmet (TE, IR) -0.50; Dallis Flowers (CB, IR) -0.17; Dayo Odeyingbo (DE, IR) -0.70; Devin Bush (LB, IR) -0.35; Elijah Hicks (S, IR) -0.40; Ozzy Trapilo (OT, IR) -1.00; Kyler Gordon (CB, Doubtful) -0.30; Dillon Thieneman (S, Questionable) -0.18; Jaylon Johnson (CB, Questionable) -0.67; Jonah Jackson (G, Questionable) -0.20</span></div>
+      <div class="kv"><span>DET injuries <span class="num">(-3.0)</span></span><span>Aidan Hutchinson (DE, IR) -1.40; Avonte Maddox (CB, IR) -0.35; Jack Campbell (LB, IR) -0.61; Malcolm Rodriguez (LB, IR) -0.35; Penei Sewell (OT, IR) -1.05; Giovanni Manu (OT, NFI) -0.20; Chuck Clark (S, Suspended) -0.40; Blake Miller (OT, Out) -0.60; Brian Branch (S, Doubtful) -0.60; Amon-Ra St. Brown (WR, Questionable) -0.79; Jahmyr Gibbs (RB, Questionable) -0.35</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Soldier Field, outdoors; wind 13 mph, 43°F, wind 13 mph, 25% precip (low confidence). Home edge <span class="num">+0.5</span></span></div>
+      <div class="kv"><span>Margin, CHI side</span><span class="num">model +1.4 · market +4.5 · blended +2.9 · sd 11.6</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market CHI -208 / DET +174 · model CHI -150 / DET +150</span></div>
+      
+     </div>
+    </details>
+    <details class="game t-vhigh">
+     <summary>
+      <div class="teams"><span class="tm ">PHI<small>Eagles</small></span><span class="at">at</span><span class="tm pick">SF<small>49ers</small></span></div>
+      <div class="pickcol"><span class="pk">SF</span><span class="tier">Very High</span></div>
+      <div class="meter" title="Model: SF 91.5%. Market (vig removed): SF 90.7%."><span class="lbl l ">PHI 8%</span><div class="bar"><i class="fill r" style="width:91.5%"></i><b class="mid"></b><b class="mk" style="left:9.3%"></b></div><span class="lbl r pick">92% SF</span></div>
+      <div class="odds"><span class="num">-1078</span><small>fair</small><span class="num dim">-1680</span><small>market</small></div>
+      <div class="score num">PHI 11 · SF 28</div>
+      <div class="edge num ">+0.8%</div>
+     </summary>
+     <div class="why">
+      <p class="story">San Francisco is 13-2 and still playing for the top seed; Mike Evans, Deebo Samuel and Deommodore Lenoir all sat out the loss in Kansas City and are questionable. Philadelphia is 4-11 with Tanner McKee at quarterback and Saquon Barkley, Lane Johnson and both edge rushers on IR. Rain is likely at the end of a week of Bay Area storms. Model: 49ers by 16.7; market 16.5; blend 16.1, a Very High on San Francisco at 92 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">SF +8.9 · PHI -5.6</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">SF +6.9 · PHI -9.6</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>SF Brock Purdy <span class="num">(+0.4)</span> · PHI Tanner McKee <span class="num">(-1.2)</span></span></div>
+      <div class="kv"><span>SF injuries <span class="num">(-2.4)</span></span><span>Christian Kirk (WR, IR) -0.55; Colton McKivitz (OT, IR) -0.60; Malik Mustapha (S, IR) -0.40; Ricky Pearsall (WR, IR) -0.30; Romello Height (DE, Out) -0.17; Deebo Samuel (WR, Questionable) -0.25; Deommodore Lenoir (CB, Questionable) -0.67; Dominick Puni (G, Questionable) -0.20; Mike Evans (WR, Questionable) -0.79; Mykel Williams (DE, Questionable) -0.32</span></div>
+      <div class="kv"><span>PHI injuries <span class="num">(-2.7)</span></span><span>Jalyx Hunt (OLB, IR) -0.80; Jonathan Greenard (OLB, IR) -0.80; Lane Johnson (OT, IR) -1.05; Saquon Barkley (RB, IR) -0.79; Zack Baun (LB, IR) -0.61; Jeremiah Trotter Jr. (LB, Out) -0.35; Riq Woolen (CB, Questionable) -0.23</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Levi&#x27;s Stadium, outdoors; rain/storm chance 60%, 55°F, wind 10 mph, 60% precip (low confidence). Home edge <span class="num">+0.8</span></span></div>
+      <div class="kv"><span>Margin, SF side</span><span class="num">model +16.7 · market +16.5 · blended +16.1 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market SF -1680 / PHI +930 · model SF -1078 / PHI +1078</span></div>
+      <div class="kv note"><span>Note</span><span>Sirianni confirmed Tanner McKee; Milton and Hurts are both on IR.</span></div>
+     </div>
+    </details></section><section class="win"><header class="win-h"><h2>Sunday, Jan 3</h2><span>Sunday Night Football</span></header>
+    <details class="game t-mod">
+     <summary>
+      <div class="teams"><span class="tm pick">DEN<small>Broncos</small></span><span class="at">at</span><span class="tm ">NE<small>Patriots</small></span></div>
+      <div class="pickcol"><span class="pk">DEN</span><span class="tier">Moderate</span></div>
+      <div class="meter" title="Model: DEN 63.2%. Market (vig removed): DEN 58.1%."><span class="lbl l pick">DEN 63%</span><div class="bar"><i class="fill " style="width:63.2%"></i><b class="mid"></b><b class="mk" style="left:58.1%"></b></div><span class="lbl r ">37% NE</span></div>
+      <div class="odds"><span class="num">-172</span><small>fair</small><span class="num dim">-153</span><small>market</small></div>
+      <div class="score num">DEN 21 · NE 17</div>
+      <div class="edge num pos">+5.1%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Sunday night in Foxborough, about 35 degrees. Denver is 11-4, has clinched a playoff berth and is the second seed, but lost Alex Singleton to ankle surgery and Jonathon Cooper is doubtful. New England is 8-7 and holding the last AFC wild card after a 34-0 loss in which Tommy DeVito was benched; he starts again with Drake Maye ruled out, which costs 3.2 points, and A.J. Brown and Caleb Lomu are on IR. Model: Broncos by 5.2; market 3; blend 4.1, a Moderate on Denver at 63 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">NE +1.3 · DEN +1.9</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">NE -4.8 · DEN +0.7</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>NE Tommy DeVito <span class="num">(-3.2)</span> · DEN Bo Nix <span class="num">(+0.1)</span></span></div>
+      <div class="kv"><span>NE injuries <span class="num">(-2.9)</span></span><span>A.J. Brown (WR, IR) -1.75; Caleb Lomu (OT, IR) -1.00; Henry Anderson (DE, IR) -0.17; Mike Onwenu (G, IR) -0.45; TreVeyon Henderson (RB, IR) -0.45; Harold Landry III (LB, PUP) -0.80; Christian Elliss (LB, Questionable) -0.16; Rhamondre Stevenson (RB, Questionable) -0.20; Christian Gonzalez (CB, Probable) -0.15</span></div>
+      <div class="kv"><span>DEN injuries <span class="num">(-1.3)</span></span><span>Frank Crum (OT, IR) -0.20; Jonah Elliss (LB, IR) -0.20; Alex Singleton (LB, Out) -0.61; Jonathon Cooper (OLB, Doubtful) -0.68</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Gillette Stadium, outdoors; benign, 35°F, wind 7 mph, 15% precip (low confidence). Home edge <span class="num">+0.7</span></span></div>
+      <div class="kv"><span>Margin, NE side</span><span class="num">model -5.2 · market -3.0 · blended -4.1 · sd 12.1</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market NE +129 / DEN -153 · model NE +172 / DEN -172</span></div>
+      <div class="kv note"><span>Note</span><span>DeVito was benched in the fourth quarter of the 34-0 loss to the Jets but starts again; Drake Maye is ruled out. His number is lowered from -2.5.</span></div>
+     </div>
+    </details></section><section class="win"><header class="win-h"><h2>Monday, Jan 4</h2><span>Monday Night Football</span></header>
+    <details class="game t-lean">
+     <summary>
+      <div class="teams"><span class="tm ">HOU<small>Texans</small></span><span class="at">at</span><span class="tm pick">GB<small>Packers</small></span></div>
+      <div class="pickcol"><span class="pk">GB</span><span class="tier">Lean</span></div>
+      <div class="meter" title="Model: GB 56.6%. Market (vig removed): GB 60.2%."><span class="lbl l ">HOU 43%</span><div class="bar"><i class="fill r" style="width:56.6%"></i><b class="mid"></b><b class="mk" style="left:39.8%"></b></div><span class="lbl r pick">57% GB</span></div>
+      <div class="odds"><span class="num">-131</span><small>fair</small><span class="num dim">-168</span><small>market</small></div>
+      <div class="score num">HOU 20 · GB 22</div>
+      <div class="edge num neg">-3.5%</div>
+     </summary>
+     <div class="why">
+      <p class="story">Monday night at Lambeau. Green Bay is 8-7 and could be eliminated before kickoff if Seattle wins on Sunday; Tucker Kraft and Karl Brooks are on IR and Kevin Zeitler is 50-50. Houston is 6-9 and eliminated, with C.J. Stroud nursing an ankle tweak and Ed Ingram still out. The ratings are level. Model: Packers by 0.2; market 3.5; blend 1.9, a Lean on Green Bay at 57 percent.</p>
+      <div class="kv"><span>Rating entering the week (pts vs avg)</span><span class="num">GB +2.5 · HOU +2.5</span></div>
+      <div class="kv"><span>After QB, coaching, injury adjustments</span><span class="num">GB +0.3 · HOU +0.6</span></div>
+      <div class="kv"><span>Quarterbacks</span><span>GB Jordan Love <span class="num">(+0.1)</span> · HOU C.J. Stroud <span class="num">(+0.2)</span></span></div>
+      <div class="kv"><span>GB injuries <span class="num">(-2.3)</span></span><span>Collin Oliver (DE, IR) -0.17; Edgerrin Cooper (LB, IR) -0.61; Javon Hargrave (DT, IR) -0.79; Jayden Reed (WR, IR) -0.55; Karl Brooks (DT, IR) -0.45; Tucker Kraft (TE, IR) -0.88; Kamal Hadden (CB, Out) -0.17; Brandon Cisse (CB, Doubtful) -0.42; Kevin Zeitler (G, Questionable) -0.20</span></div>
+      <div class="kv"><span>HOU injuries <span class="num">(-2.1)</span></span><span>Azeez Al-Shaair (LB, IR) -0.61; Blake Fisher (OT, IR) -0.20; David Montgomery (RB, IR) -0.45; Dominique Robinson (DE, IR) -0.17; E.J. Speed (LB, IR) -0.35; Henry To&#x27;oTo&#x27;o (LB, IR) -0.35; Jayden Higgins (WR, IR) -0.55; Ed Ingram (G, Out) -0.45; Tank Dell (WR, Questionable) -0.25; Woody Marks (RB, Questionable) -0.20</span></div>
+      
+      <div class="kv"><span>Venue and weather</span><span>Lambeau Field, outdoors; benign, 39°F, wind 9 mph, 40% precip (low confidence). Home edge <span class="num">+0.8</span></span></div>
+      <div class="kv"><span>Margin, GB side</span><span class="num">model +0.2 · market +3.5 · blended +1.9 · sd 12.0</span></div>
+      <div class="kv"><span>Moneylines</span><span class="num">market GB -168 / HOU +141 · model GB -131 / HOU +131</span></div>
+      <div class="kv note"><span>Note</span><span>Stroud tweaked an ankle late in the win at Philadelphia and finished the game.</span></div>
+     </div>
+    </details></section>
+ <footer class="foot">
+  <div>
+   <h3>Reading the numbers</h3>
+   <ul>
+    <li>Confidence: High is 70 percent or better, Moderate 60 to 70, Lean 55 to 60, Coin flip under 55. A High pick still loses about three times in ten.</li>
+    <li>Fair moneyline is what the simulated probability implies. Market is the nflverse line at build time; compare with current prices before acting.</li>
+    <li>"vs market" is the pick's model probability minus the market's vig-free probability. Positive means the model likes the pick more than the book does.</li>
+    <li>Injury and weather inputs come from web search summaries and, once published, the official injury report; refresh on game day.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Track record</h3>
+   <p>Each completed week scored against actual results. Lower is better for log loss and Brier. The 2025 row is the pre-season backtest (2024 data plus 2025 opening lines).</p>
+   <div class="tbl"><table class="bt"><tr><th>Week</th><th>Method</th><th>Log loss</th><th>Brier</th><th>Winners</th></tr><tr><td>2025 wk 1 (backtest)</td><td>Model + market blend</td><td class='num'>0.535</td><td class='num'>0.176</td><td class='num'>13 / 16</td></tr><tr><td>2025 wk 1 (backtest)</td><td>Model only</td><td class='num'>0.531</td><td class='num'>0.175</td><td class='num'>13 / 16</td></tr><tr><td>2025 wk 1 (backtest)</td><td>Market spread only</td><td class='num'>0.545</td><td class='num'>0.179</td><td class='num'>13 / 16</td></tr><tr><td>2025 wk 1 (backtest)</td><td>Market moneyline only</td><td class='num'>0.559</td><td class='num'>0.187</td><td class='num'>13 / 16</td></tr><tr><td>2026 wk 1</td><td>Model + market blend</td><td class='num'>0.628</td><td class='num'>0.218</td><td class='num'>12 / 16</td></tr><tr><td>2026 wk 1</td><td>Model only</td><td class='num'>0.640</td><td class='num'>0.225</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 1</td><td>Market spread only</td><td class='num'>0.626</td><td class='num'>0.214</td><td class='num'>12 / 16</td></tr><tr><td>2026 wk 1</td><td>Market moneyline only</td><td class='num'>0.638</td><td class='num'>0.219</td><td class='num'>12 / 16</td></tr><tr><td>2026 wk 2</td><td>Model + market blend</td><td class='num'>0.649</td><td class='num'>0.229</td><td class='num'>10 / 16</td></tr><tr><td>2026 wk 2</td><td>Model only</td><td class='num'>0.650</td><td class='num'>0.230</td><td class='num'>9 / 16</td></tr><tr><td>2026 wk 2</td><td>Market spread only</td><td class='num'>0.659</td><td class='num'>0.232</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 2</td><td>Market moneyline only</td><td class='num'>0.653</td><td class='num'>0.228</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 3</td><td>Model + market blend</td><td class='num'>0.676</td><td class='num'>0.242</td><td class='num'>8 / 16</td></tr><tr><td>2026 wk 3</td><td>Model only</td><td class='num'>0.663</td><td class='num'>0.232</td><td class='num'>10 / 16</td></tr><tr><td>2026 wk 3</td><td>Market spread only</td><td class='num'>0.697</td><td class='num'>0.254</td><td class='num'>8 / 16</td></tr><tr><td>2026 wk 3</td><td>Market moneyline only</td><td class='num'>0.707</td><td class='num'>0.260</td><td class='num'>8 / 16</td></tr><tr><td>2026 wk 4</td><td>Model + market blend</td><td class='num'>0.609</td><td class='num'>0.214</td><td class='num'>10 / 16</td></tr><tr><td>2026 wk 4</td><td>Model only</td><td class='num'>0.597</td><td class='num'>0.210</td><td class='num'>9 / 16</td></tr><tr><td>2026 wk 4</td><td>Market spread only</td><td class='num'>0.637</td><td class='num'>0.225</td><td class='num'>9 / 16</td></tr><tr><td>2026 wk 4</td><td>Market moneyline only</td><td class='num'>0.617</td><td class='num'>0.216</td><td class='num'>9 / 16</td></tr><tr><td>2026 wk 5</td><td>Model + market blend</td><td class='num'>0.641</td><td class='num'>0.226</td><td class='num'>8 / 14</td></tr><tr><td>2026 wk 5</td><td>Model only</td><td class='num'>0.644</td><td class='num'>0.230</td><td class='num'>7 / 14</td></tr><tr><td>2026 wk 5</td><td>Market spread only</td><td class='num'>0.647</td><td class='num'>0.226</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 5</td><td>Market moneyline only</td><td class='num'>0.642</td><td class='num'>0.224</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 6</td><td>Model + market blend</td><td class='num'>0.741</td><td class='num'>0.267</td><td class='num'>8 / 14</td></tr><tr><td>2026 wk 6</td><td>Model only</td><td class='num'>0.765</td><td class='num'>0.279</td><td class='num'>6 / 14</td></tr><tr><td>2026 wk 6</td><td>Market spread only</td><td class='num'>0.712</td><td class='num'>0.253</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 6</td><td>Market moneyline only</td><td class='num'>0.722</td><td class='num'>0.258</td><td class='num'>8 / 14</td></tr><tr><td>2026 wk 7</td><td>Model + market blend</td><td class='num'>0.710</td><td class='num'>0.254</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 7</td><td>Model only</td><td class='num'>0.722</td><td class='num'>0.259</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 7</td><td>Market spread only</td><td class='num'>0.693</td><td class='num'>0.247</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 7</td><td>Market moneyline only</td><td class='num'>0.701</td><td class='num'>0.250</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 8</td><td>Model + market blend</td><td class='num'>0.570</td><td class='num'>0.193</td><td class='num'>10 / 14</td></tr><tr><td>2026 wk 8</td><td>Model only</td><td class='num'>0.574</td><td class='num'>0.196</td><td class='num'>10 / 14</td></tr><tr><td>2026 wk 8</td><td>Market spread only</td><td class='num'>0.568</td><td class='num'>0.191</td><td class='num'>10 / 14</td></tr><tr><td>2026 wk 8</td><td>Market moneyline only</td><td class='num'>0.553</td><td class='num'>0.184</td><td class='num'>10 / 14</td></tr><tr><td>2026 wk 9</td><td>Model + market blend</td><td class='num'>0.438</td><td class='num'>0.130</td><td class='num'>14 / 15</td></tr><tr><td>2026 wk 9</td><td>Model only</td><td class='num'>0.431</td><td class='num'>0.128</td><td class='num'>14 / 15</td></tr><tr><td>2026 wk 9</td><td>Market spread only</td><td class='num'>0.455</td><td class='num'>0.137</td><td class='num'>14 / 15</td></tr><tr><td>2026 wk 9</td><td>Market moneyline only</td><td class='num'>0.412</td><td class='num'>0.120</td><td class='num'>14 / 15</td></tr><tr><td>2026 wk 10</td><td>Model + market blend</td><td class='num'>0.563</td><td class='num'>0.192</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 10</td><td>Model only</td><td class='num'>0.535</td><td class='num'>0.182</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 10</td><td>Market spread only</td><td class='num'>0.598</td><td class='num'>0.207</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 10</td><td>Market moneyline only</td><td class='num'>0.572</td><td class='num'>0.196</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 11</td><td>Model + market blend</td><td class='num'>0.548</td><td class='num'>0.189</td><td class='num'>9 / 13</td></tr><tr><td>2026 wk 11</td><td>Model only</td><td class='num'>0.583</td><td class='num'>0.202</td><td class='num'>9 / 13</td></tr><tr><td>2026 wk 11</td><td>Market spread only</td><td class='num'>0.519</td><td class='num'>0.178</td><td class='num'>9 / 13</td></tr><tr><td>2026 wk 11</td><td>Market moneyline only</td><td class='num'>0.533</td><td class='num'>0.184</td><td class='num'>9 / 13</td></tr><tr><td>2026 wk 12</td><td>Model + market blend</td><td class='num'>0.580</td><td class='num'>0.198</td><td class='num'>12 / 16</td></tr><tr><td>2026 wk 12</td><td>Model only</td><td class='num'>0.582</td><td class='num'>0.200</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 12</td><td>Market spread only</td><td class='num'>0.585</td><td class='num'>0.200</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 12</td><td>Market moneyline only</td><td class='num'>0.583</td><td class='num'>0.199</td><td class='num'>11 / 16</td></tr><tr><td>2026 wk 13</td><td>Model + market blend</td><td class='num'>0.655</td><td class='num'>0.232</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 13</td><td>Model only</td><td class='num'>0.678</td><td class='num'>0.243</td><td class='num'>7 / 14</td></tr><tr><td>2026 wk 13</td><td>Market spread only</td><td class='num'>0.640</td><td class='num'>0.226</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 13</td><td>Market moneyline only</td><td class='num'>0.651</td><td class='num'>0.229</td><td class='num'>9 / 14</td></tr><tr><td>2026 wk 14</td><td>Model + market blend</td><td class='num'>0.543</td><td class='num'>0.181</td><td class='num'>10 / 15</td></tr><tr><td>2026 wk 14</td><td>Model only</td><td class='num'>0.537</td><td class='num'>0.179</td><td class='num'>11 / 15</td></tr><tr><td>2026 wk 14</td><td>Market spread only</td><td class='num'>0.552</td><td class='num'>0.186</td><td class='num'>10 / 15</td></tr><tr><td>2026 wk 14</td><td>Market moneyline only</td><td class='num'>0.526</td><td class='num'>0.175</td><td class='num'>10 / 15</td></tr><tr><td>2026 wk 15</td><td>Model + market blend</td><td class='num'>0.676</td><td class='num'>0.244</td><td class='num'>9 / 15</td></tr><tr><td>2026 wk 15</td><td>Model only</td><td class='num'>0.664</td><td class='num'>0.240</td><td class='num'>8 / 15</td></tr><tr><td>2026 wk 15</td><td>Market spread only</td><td class='num'>0.695</td><td class='num'>0.251</td><td class='num'>9 / 15</td></tr><tr><td>2026 wk 15</td><td>Market moneyline only</td><td class='num'>0.714</td><td class='num'>0.259</td><td class='num'>9 / 15</td></tr><tr><td>2026 wk 16</td><td>Model + market blend</td><td class='num'>0.547</td><td class='num'>0.179</td><td class='num'>13 / 16</td></tr><tr><td>2026 wk 16</td><td>Model only</td><td class='num'>0.555</td><td class='num'>0.184</td><td class='num'>12 / 16</td></tr><tr><td>2026 wk 16</td><td>Market spread only</td><td class='num'>0.541</td><td class='num'>0.175</td><td class='num'>14 / 16</td></tr><tr><td>2026 wk 16</td><td>Market moneyline only</td><td class='num'>0.546</td><td class='num'>0.178</td><td class='num'>14 / 16</td></tr></table></div>
+   <h3 style="margin-top:14px">What changed after Week 16</h3>
+<ul>
+ <li>Week 16 went 13-3, the best week since Week 9. Log loss was 0.547 for the blend, 0.546 for the market moneyline and 0.555 for the pure model. The worst miss was the one pick against the market, New England, which lost 34-0 to the Jets.</li>
+ <li>Sixteen weeks pooled (238 games): the blend has 160 winners and the market moneyline 161, both at 0.611. Every setting was re-tested and is flat at its current value, so there are no parameter changes.</li>
+ <li>Value bets went 0 of 2 (Patriots +107 and Eagles +291 lost). The season record is 44-77-2, down $93.48 at flat $10; quarter-Kelly stands at $1,017.57 from $1,000. Underdog value sides are 25 of 92 against a modelled 36 percent.</li>
+ <li>Fix: injury statuses left over from Week 1 in the base file could override this week's research for 18 named players. This week it would have treated Vita Vea, now on season-ending IR, as expected to play. Only the weekly file can set a status now. The effect on this week's lines is under 0.2 points.</li>
+ <li>Quarterbacks for Week 17: Jameis Winston starts for the Giants (McCarthy has a fractured thumb), rookie Drew Allar for Pittsburgh and Kyle McCord for Miami. The Jets are a coin flip between Geno Smith and Cade Klubnik. Trevor Lawrence is back as a full starter.</li>
+ <li>The model does not adjust for motivation. Eliminated teams and teams that could lock their seeding before kickoff (Buffalo if Jacksonville loses Saturday, Green Bay if Seattle wins Sunday) are noted in each game's write-up.</li>
+ <li>No team has final injury designations yet; all statuses are projections from early-week reports.</li>
+</ul>
+
+   <h3 style="margin-top:18px">Value-table betting record</h3>
+   <p>Every side the value table listed when the week was first published (the Tuesday build), graded at those opening moneylines. Flat is $10 on every side. Quarter-Kelly starts from a $1,000 bankroll, stakes a quarter of the Kelly fraction of the bankroll as it stood at the start of each week, and compounds. Pushes (ties) return the stake.</p>
+   <div class="tbl"><table class="bt"><tr><th>Week</th><th>Bets</th><th>W-L-P</th><th>Flat $10</th><th>Flat to date</th><th>¼ Kelly staked</th><th>¼ Kelly result</th><th>Bankroll</th></tr><tr><td>2026 wk 1</td><td class='num'>9</td><td class='num'>4-5-0</td><td class='num'>+20.96</td><td class='num'>+20.96</td><td class='num'>205.10</td><td class='num'>+75.48</td><td class='num'>1,075.48</td></tr><tr><td>2026 wk 2</td><td class='num'>12</td><td class='num'>4-8-0</td><td class='num'>+28.50</td><td class='num'>+49.46</td><td class='num'>198.32</td><td class='num'>+48.58</td><td class='num'>1,124.06</td></tr><tr><td>2026 wk 3</td><td class='num'>10</td><td class='num'>5-5-0</td><td class='num'>+15.15</td><td class='num'>+64.61</td><td class='num'>181.87</td><td class='num'>+24.73</td><td class='num'>1,148.79</td></tr><tr><td>2026 wk 4</td><td class='num'>7</td><td class='num'>3-4-0</td><td class='num'>-19.30</td><td class='num'>+45.31</td><td class='num'>253.54</td><td class='num'>+31.81</td><td class='num'>1,180.60</td></tr><tr><td>2026 wk 5</td><td class='num'>11</td><td class='num'>3-7-1</td><td class='num'>-21.49</td><td class='num'>+23.82</td><td class='num'>296.57</td><td class='num'>+97.55</td><td class='num'>1,278.15</td></tr><tr><td>2026 wk 6</td><td class='num'>8</td><td class='num'>3-5-0</td><td class='num'>-20.00</td><td class='num'>+3.82</td><td class='num'>224.44</td><td class='num'>-37.43</td><td class='num'>1,240.72</td></tr><tr><td>2026 wk 7</td><td class='num'>7</td><td class='num'>3-4-0</td><td class='num'>-1.34</td><td class='num'>+2.48</td><td class='num'>167.38</td><td class='num'>-34.53</td><td class='num'>1,206.19</td></tr><tr><td>2026 wk 8</td><td class='num'>8</td><td class='num'>2-6-0</td><td class='num'>-27.91</td><td class='num'>-25.43</td><td class='num'>167.18</td><td class='num'>-51.28</td><td class='num'>1,154.91</td></tr><tr><td>2026 wk 9</td><td class='num'>12</td><td class='num'>3-9-0</td><td class='num'>-72.02</td><td class='num'>-97.45</td><td class='num'>199.33</td><td class='num'>-127.59</td><td class='num'>1,027.32</td></tr><tr><td>2026 wk 10</td><td class='num'>2</td><td class='num'>2-0-0</td><td class='num'>+21.88</td><td class='num'>-75.57</td><td class='num'>41.92</td><td class='num'>+37.14</td><td class='num'>1,064.46</td></tr><tr><td>2026 wk 11</td><td class='num'>7</td><td class='num'>1-6-0</td><td class='num'>-42.00</td><td class='num'>-117.57</td><td class='num'>77.28</td><td class='num'>-53.73</td><td class='num'>1,010.73</td></tr><tr><td>2026 wk 12</td><td class='num'>8</td><td class='num'>3-5-0</td><td class='num'>+12.02</td><td class='num'>-105.55</td><td class='num'>157.46</td><td class='num'>+41.07</td><td class='num'>1,051.80</td></tr><tr><td>2026 wk 13</td><td class='num'>4</td><td class='num'>1-3-0</td><td class='num'>-11.80</td><td class='num'>-117.35</td><td class='num'>69.21</td><td class='num'>-34.21</td><td class='num'>1,017.59</td></tr><tr><td>2026 wk 14</td><td class='num'>9</td><td class='num'>3-6-0</td><td class='num'>-35.13</td><td class='num'>-152.48</td><td class='num'>152.73</td><td class='num'>-47.38</td><td class='num'>970.21</td></tr><tr><td>2026 wk 15</td><td class='num'>7</td><td class='num'>4-2-1</td><td class='num'>+79.00</td><td class='num'>-73.48</td><td class='num'>109.05</td><td class='num'>+72.06</td><td class='num'>1,042.27</td></tr><tr><td>2026 wk 16</td><td class='num'>2</td><td class='num'>0-2-0</td><td class='num'>-20.00</td><td class='num'>-93.48</td><td class='num'>24.70</td><td class='num'>-24.70</td><td class='num'>1,017.57</td></tr><tr><td>2026 wk 17 (5 pending)</td><td class='num'>5</td><td class='num'>0-0-0</td><td class='num'>+0.00</td><td class='num'>-93.48</td><td class='num'>81.82</td><td class='num'>+0.00</td><td class='num'>1,017.57</td></tr><tr><td><b>Season</b></td><td class='num'>128</td><td class='num'>44-77-2</td><td class='num'>-93.48</td><td class='num'>-7.7% ROI</td><td class='num'>2476.32</td><td class='num'>+17.57</td><td class='num'>1,017.57 (+1.8%)</td></tr></table></div>
+  </div>
+ </footer>
+</div>
+
+</body>
+</html>
