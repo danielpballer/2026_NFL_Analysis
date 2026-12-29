@@ -15,9 +15,9 @@ only because the blend sided with New England as a coin flip against the market 
 misses:
 
 - **Jets 34, Patriots 0 (52% NE).** The week's one pick against the market, and the worst miss
-  of the season by margin (35 points). Rookie Cade Klubnik played quarterback for the Jets, not
-  Geno Smith, and Tommy DeVito had only 16 dropbacks for New England. It was also the only
-  meaningful value side (Patriots +107).
+  of the season by margin (35 points). Geno Smith left late in the first quarter with a knee
+  sprain and rookie Cade Klubnik played the rest; Tommy DeVito was benched in the fourth quarter
+  at 31-0. It was also the only meaningful value side (Patriots +107).
 - **Commanders 17, Vikings 10 (71% MIN).** A High pick lost at home.
 - **Chiefs 20, 49ers 9 (59% SF).** Kansas City on a short week beat a rested 13-1 team.
 

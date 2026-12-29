@@ -1,0 +1,808 @@
+{
+  "collected_on": "2026-12-29",
+  "search_calls_used": 40,
+  "unverified": [
+    "GENERAL: WebFetch was unavailable, so everything comes from WebSearch result snippets and summaries, not full articles. Official Week 17 practice and injury reports do not start until Wed Dec 30, so every Questionable, Doubtful and Probable tag here is a projection from coach comments and preview lists, not an official game-status designation.",
+    "NYJ: whether Geno Smith (low-grade left MCL sprain) or Cade Klubnik starts vs Minnesota is undecided. Smith is entered as starter only because Aaron Glenn said he starts if healthy. Jets current record not verified.",
+    "NYJ: Week 17 status of Dylan Parham, Josh Myers, Garrett Wilson (hand), David Bailey, Harrison Phillips, Jeremy Ruckert. Tyler Baron's PUP activation is inferred from a practice-report listing. IR status of Arian Smith, Braiden McGregor, Chip Trayanum, Francisco Mauigoa, Kingsley Jonathan, Tre Brown.",
+    "DEN: Jonathon Cooper's Week 17 status (missed two straight, no designation yet). Whether Alex Singleton was placed on IR. Backup QB identity (Stidham presumed). Tyler Badie (ESPN log snippet says activated Nov 26) and Drew Sanders (log snippet says waived from IR Sep 8) conflict with the carried list. Eyioma Uwazurike activation. IR status of Frank Crum, Jonah Elliss, Levelle Bailey, Matt Henningsen, Michael Deiter, Sai'vion Jones, Nick Gargiulo. No Payton comment on resting starters found.",
+    "NE: whether TreVeyon Henderson is activated (deadline Jan 5). Christian Elliss clearing concussion protocol. First name of the injured LB Muasau (Darius inferred). Christian Gonzalez's injury. A low-reliability tracker also lists Channing Canada, Eric Gregory and Karon Prunty as out. IR/PUP/NFI status of Mike Onwenu, Harold Landry III, Caleb Lomu, Eric Butler, Henry Anderson, Isaiah Iton, Khalil Jacobs, Kristian Wilkerson, Quintayvious Hutchins, Brenden Schooler. One source lists the record as 8-6 instead of 8-7.",
+    "MIN: active backup QB (Kyler Murray vs Carson Wentz or Max Brosmer). Week 17 status of Kyle Van Noy and James Pierre. No O'Connell injury update dated Dec 28 was found. A low-reliability tracker lists WR Jeshaun Jones out (shoulder). IR status of Demond Claiborne and Jamal Adams.",
+    "LA: backup QB (Ty Simpson assumed). Nate Landman concussion outcome. Emmanuel Forbes Jr. injury. Ejiro Evero's role. Exact elimination scenarios. IR status of Bill Murray, Blake Grupe, Davis Allen, Dean Connors, Dylan McMahon, Ethan Evans, Jaylen Watson, Justin Dedich, Keagen Trost, Keir Thomas, Poona Ford, Terrance Ferguson, Warren McClendon Jr.",
+    "TB: Bucky Irving's status (conflicting reports, may be done for the year). Why Antoine Winfield Jr. was inactive in Week 16. Backup QB (Jalon Daniels vs Easton Stick). Injuries behind the questionable tags for Jacob Parrish, Josiah Trotter, David Walker. IR status of Benjamin Morrison. No Bowles comment dated after Dec 27 on Mayfield was found.",
+    "PIT: QB2 order behind Drew Allar (Will Howard vs Cooper Rush). Chris Boswell's availability and whether he kicked in Week 16. Pat Freiermuth and Jamel Dean status. Whether Donte Kent came off PUP. Drew Allar's relief stat line. AFC North title math. IR status of Daequan Hardy, Jack Driscoll, Logan Lee, Sebastian Joseph-Day.",
+    "TEN: backup QB. Whether Carnell Tate and John Franklin-Myers return. Whether Tyjae Spears has been designated to return. Kendell Brooks IR date. No Saleh update dated Dec 28 found. IR status of Chimere Dike, James Williams Sr., Milo Eifler, Nazeeh Johnson, Tanoh Kpassagnon."
+  ],
+  "teams": {
+    "DEN": {
+      "week16_result": "Lost 24-20 at home to Buffalo on Christmas Day (Fri Dec 25). Pat Bryant fumbled at the BUF 23 in the final minute on a play Denver argues should have been down by contact. Bo Nix played the whole game (28/46, 311 yds, 1 TD). An illness went through the locker room that week (five defensive players). Denver still clinched a playoff berth that weekend via PIT, CLE and NE losses and is 11-4.",
+      "qb": {
+        "starter": "Bo Nix",
+        "backup": "Jarrett Stidham (presumed - not confirmed by a Dec 22+ source)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Nix started and finished Week 16 with no reported injury. Search results still surface stale items saying Nix is out for the season with an ankle injury - those refer to the fractured right ankle from the January 2026 divisional playoff win over Buffalo and must be discarded. Sean Payton indicated designed QB runs for Nix could be returning. No Week 17 practice report yet (first one Wed Dec 30)."
+      },
+      "injuries": [
+        {
+          "player": "Alex Singleton",
+          "position": "LB",
+          "status": "Out",
+          "injury": "Ankle surgery/procedure. Reported (AP recap after the Dec 25 game and a Week 17 preview) as out for the rest of the regular season and hoping to return for the playoffs. Not confirmed whether he was moved to IR.",
+          "starter": true,
+          "source": "https://musketfire.com/patriots-catch-break-in-week-17-as-key-broncos-linebacker-is-already-out-with-injury-01maqh7qy0pp"
+        },
+        {
+          "player": "Jonathon Cooper",
+          "position": "OLB",
+          "status": "Doubtful",
+          "injury": "Ankle. Missed his second straight game on Dec 25 vs Buffalo. No official Week 17 designation yet (status here is a projection) and an auto-generated tracker dated Dec 28 lists him Out.",
+          "starter": true,
+          "source": "https://www.thescore.com/nfl/news/3693123/broncos-stay-upbeat-after-24-20-christmas-loss-to-buffalo-but-2-streaks-quietly-vanish-at-home"
+        },
+        {
+          "player": "Mike McGlinchey",
+          "position": "RT",
+          "status": "Probable",
+          "injury": "Right ankle. Played through it vs Buffalo on Dec 25 with the ankle heavily taped (AP recap). No official Week 17 designation yet.",
+          "starter": true,
+          "source": "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146"
+        },
+        {
+          "player": "Caleb Lohner",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried from Week 16. ESPN transaction-log snippet says he reverted to season-ending IR and is not expected back this season.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: CLINCHED a playoff berth in Week 16 but has NOT clinched the AFC West. 11-4 and currently the AFC No. 2 seed. Kansas City has closed the gap. Denver can clinch the division at New England if KC loses Saturday at the Chargers. Still playing for the division and seeding, so no rest expected. No Payton comments about resting starters were found (his Dec 28 media call was about the missed down-by-contact call).",
+        "Game was flexed to Sunday Night Football (Jan 3, 8:20 pm ET, Gillette Stadium). Denver is a road favorite and has 9 days of rest after playing on Christmas Day. New England is without Drake Maye.",
+        "Defense is short at linebacker and edge: Singleton (ankle surgery) out and Cooper (ankle) has missed two straight. The pre-Christmas illness wave (four defensive linemen among five affected) appears to be behind them but was not re-confirmed.",
+        "Carryover from the Week 16 absent list: Caleb Lohner still on IR (season over). Tyler Badie - ESPN transaction-log snippet says he was ACTIVATED from IR on Nov 26, so he may not belong on the absent list (unverified). Drew Sanders - same log snippet says he was waived from IR on Sep 8, which conflicts with carrying him on Denver IR (unverified, may not be on the team). Frank Crum, Jonah Elliss, Levelle Bailey, Matt Henningsen, Michael Deiter, Sai'vion Jones and Nick Gargiulo (PUP): UNKNOWN - no news found dated Dec 22 or later and no activation reported, so presumably still out. DL Eyioma Uwazurike was designated to return Dec 9 (a Wikipedia entry says activated Dec 12, unverified)."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/broncos-loss-bills-brutal-just-230627042.html",
+        "https://athlonsports.com/nfl/broncos-bills-game-brief-week-16-streak-ends",
+        "https://www.thescore.com/nfl/news/3693123/broncos-stay-upbeat-after-24-20-christmas-loss-to-buffalo-but-2-streaks-quietly-vanish-at-home",
+        "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146",
+        "https://musketfire.com/patriots-catch-break-in-week-17-as-key-broncos-linebacker-is-already-out-with-injury-01maqh7qy0pp",
+        "https://athlonsports.com/nfl/broncos-truths-week-17-patriots",
+        "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-sean-payton-media-call-bills-game-bryant-call/73-69979f4a-3576-41a0-8dc8-1be803befd54",
+        "https://www.silverandblackpride.com/las-vegas-raiders-news/150261/raiders-news-week-16-afc-west-broncos-chargers-chiefs",
+        "https://sports.yahoo.com/nfl/articles/5-broncos-players-hit-illness-174500514.html",
+        "https://predominantlyorange.com/bo-nix-s-most-dangerous-weapon-could-finally-be-making-its-return",
+        "https://wire.report/article/nfl-flexes-broncos-patriots-into-week-17-sunday-night-footba-2026-12-22",
+        "https://www.espn.com/nfl/team/transactions/_/name/den/denver-broncos"
+      ]
+    },
+    "NE": {
+      "week16_result": "Lost 34-0 at the Jets (Sun Dec 27, MetLife) - the worst loss of the Mike Vrabel era. New England gained 96 total yards. Tommy DeVito (9/13, 49 yds, 3 sacks = 16 dropbacks) was BENCHED, not injured: Vrabel pulled him at the start of the fourth quarter (about 12:39 left, down 31-0) for rookie Behren Morton and also pulled three starting offensive linemen. LB Christian Elliss left with a head injury. Patriots fell to 8-7.",
+      "qb": {
+        "starter": "Tommy DeVito",
+        "backup": "Behren Morton (rookie)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. DeVito is lined up for a sixth straight start. His short Week 16 stat line was a blowout/performance hook, not an injury - although he had been listed questionable with a chest injury on the final Week 16 report and was active. Drake Maye (fractured fibula, Nov 15 vs Detroit in Munich, five straight games missed) was RULED OUT for Week 17 by Vrabel, who said Maye will not practice this week despite reports he was close. Vrabel left a Week 18 return (vs Miami) open. Rapoport also said Maye likely would not play Week 17. No report that Morton will start."
+      },
+      "injuries": [
+        {
+          "player": "Drake Maye",
+          "position": "QB",
+          "status": "Out",
+          "injury": "Fractured fibula (Nov 15). Ruled out for Week 17 vs Denver by Mike Vrabel (reports dated Dec 28-29). Will not practice this week. Week 18 return left open.",
+          "starter": true,
+          "source": "https://www.x95radio.com/2026/12/29/new-england-patriots-rule-out-qb-drake-maye-vs-broncos-leave-week-18-return-open/"
+        },
+        {
+          "player": "Christian Elliss",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Concussion protocol after leaving the Dec 27 game at the Jets (Vrabel, Mon Dec 28). Team's leading tackler. No official designation yet.",
+          "starter": true,
+          "source": "https://www.patspulpit.com/new-england-patriots-injuries/148991/patriots-starting-linebacker-in-concussion-protocol-ahead-of-broncos-game"
+        },
+        {
+          "player": "Darius Muasau",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Shoulder injury, left a game and Vrabel had no update on Dec 28. Snippet gave only the surname Muasau (first name inferred) and described him as a backup.",
+          "starter": false,
+          "source": "https://www.patspulpit.com/new-england-patriots-injuries/148991/patriots-starting-linebacker-in-concussion-protocol-ahead-of-broncos-game"
+        },
+        {
+          "player": "TreVeyon Henderson",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Illness (described in one report as a neurological condition). Designated to return Dec 15, practiced, but was ruled out for Week 16 and NOT activated. Status called fluid for Week 17. Activation deadline is Jan 5. ESPN lists IR-R.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/patriots-rb-treveyon-hendersons-injury-173200936.html"
+        },
+        {
+          "player": "Rhamondre Stevenson",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Knee. Was questionable for Week 16 and played at the Jets. ESPN game page still lists him questionable. No official Week 17 designation yet.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots"
+        },
+        {
+          "player": "Tommy DeVito",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Chest. Listed questionable on the final Week 16 report and was active. Expected to start Week 17.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/updated-patriots-injury-report-devito-153910985.html"
+        },
+        {
+          "player": "Christian Gonzalez",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Was on the Week 16 injury report (injury not given in the snippet) and was active at the Jets. Week 17 status not yet reported.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/updated-patriots-injury-report-devito-153910985.html"
+        },
+        {
+          "player": "A.J. Brown",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Still out. Henderson's Dec 15 designation used New England's final regular-season IR-return slot, so Brown stays on IR through the regular season (11 catches, 128 yds in his first Patriots season).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/patriots-designate-treveyon-henderson-return-204202876.html"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: NOT clinched and not eliminated - fighting. 8-7 and holding the AFC No. 7 seed (last wild card) after the Jets loss. Pittsburgh (8-6-1, No. 6) clinches with a win plus a New England or Cleveland loss, so the Patriots are in a three-team race with the Steelers and Browns. No talk of resting starters. Vrabel called the Jets effort far from what is required.",
+        "Flexed to Sunday Night Football (Jan 3, 8:20 pm ET) at home. Denver is favored on the road.",
+        "Offense has cratered without Maye: 96 yards and a shutout at the Jets with DeVito and three starting offensive linemen pulled in the fourth quarter (benching in a blowout, no injuries reported on the line).",
+        "Carryover from the Week 16 absent list: A.J. Brown still on IR (regular season over). TreVeyon Henderson still on IR with his return window open (deadline Jan 5), not activated. Mike Onwenu, Harold Landry III (PUP), Caleb Lomu, Eric Butler, Henry Anderson, Isaiah Iton, Khalil Jacobs, Kristian Wilkerson, Quintayvious Hutchins and Brenden Schooler (NFI): UNKNOWN - nothing dated Dec 22 or later found. None can be activated in the regular season if the report that New England has no IR-return slots left is accurate."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/jets-patriots-ends-34-0-220012895.html",
+        "https://www.bostonglobe.com/2026/12/27/sports/patriots-jets-analysis-tommy-devito/",
+        "https://www.inquisitr.com/patriots-bench-tommy-devito-jets/",
+        "https://www.nbcsportsboston.com/nfl/new-england-patriots/live-updates-patriots-playoff-odds-week-16-jets-highlights/821870/",
+        "https://www.thebiglead.com/patriots-unexpected-qb-decision-tommy-devito-struggles-jets/",
+        "https://www.x95radio.com/2026/12/29/new-england-patriots-rule-out-qb-drake-maye-vs-broncos-leave-week-18-return-open/",
+        "https://www.patspulpit.com/new-england-patriots-injuries/148953/reports-drake-maye-return-practice-not-true-mike-vrabel",
+        "https://denversports.com/nfl/denver-broncos/broncos-officially-wont-have-to-face-drake-maye-when-they-take-on-the-patriots",
+        "https://985thesportshub.com/2026/12/27/drake-maye-reportedly-nearing-practice-return-but-wait-for-game-action-remains-patriots/",
+        "https://www.patspulpit.com/new-england-patriots-injuries/148991/patriots-starting-linebacker-in-concussion-protocol-ahead-of-broncos-game",
+        "https://sports.yahoo.com/nfl/articles/patriots-designate-treveyon-henderson-return-204202876.html",
+        "https://sports.yahoo.com/nfl/articles/patriots-rb-treveyon-hendersons-injury-173200936.html",
+        "https://sports.yahoo.com/nfl/articles/updated-patriots-injury-report-devito-153910985.html",
+        "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots",
+        "https://sports.yahoo.com/nfl/articles/steelers-still-clinch-playoff-spot-193056714.html"
+      ]
+    },
+    "MIN": {
+      "week16_result": "Lost 17-10 at home to Washington (Sat Dec 26). Kirk Cousins threw a back-breaking fourth-quarter interception and was booed. The offense ended with seven straight scoreless drives. The loss cost Minnesota a chance to clinch a playoff berth and eliminated it from the NFC North title race. Vikings are 10-5. OT Ryan Van Demark left with a knee injury (MCL evaluation) and returned.",
+      "qb": {
+        "starter": "Kirk Cousins",
+        "backup": "Kyler Murray (unverified as the active QB2)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct even though it looks odd: Cousins is Minnesota's starter in 2026 (J.J. McCarthy is no longer the Vikings QB - the schedule file has him with the Giants). Kyler Murray opened the season as the starter and Cousins took over to spark the offense. Cousins has thrown an interception in eight straight games and there are calls to go back to Murray, but Kevin O'Connell did not signal any change after the Washington loss. One tracker lists Carson Wentz and Max Brosmer as out (low-reliability source)."
+      },
+      "injuries": [
+        {
+          "player": "Kyle Van Noy",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Hamstring strain. O'Connell called it week-to-week but not a short-term IR situation. Ruled out for Week 16 vs Washington (Dec 26). Listed questionable in Week 17 previews. No official designation yet.",
+          "starter": true,
+          "source": "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127"
+        },
+        {
+          "player": "James Pierre",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Concussion protocol since Week 15. Listed questionable for Week 16 and again in Week 17 previews. Whether he played Dec 26 was not confirmed.",
+          "starter": true,
+          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Ryan Van Demark",
+          "position": "OT",
+          "status": "Probable",
+          "injury": "Knee. Left the Dec 26 game, was evaluated for an MCL injury and returned (O'Connell). Starter flag is an inference from his being in the game.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/vikings/onsi/3-most-important-vikings-takeaways-after-17-10-loss-to-commanders-raises-more-kevin-o-connell-concerns-01mav3ap4dfg"
+        },
+        {
+          "player": "Andrew Van Ginkel",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Still on IR per injury listings dated Dec 27-28. No designation to return reported.",
+          "starter": true,
+          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Josh Oliver",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Biceps tear (Week 3). Still on IR. One listing shows IR-R (designated to return). Was ruled out for Week 16.",
+          "starter": true,
+          "source": "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127"
+        },
+        {
+          "player": "Gavin Bartholomew",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Still on IR per Week 17 preview injury list.",
+          "starter": false,
+          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Donovan Jackson",
+          "position": "G",
+          "status": "IR",
+          "injury": "Torn meniscus surgery in October. Star Tribune (Week 16 report) says not likely to return in the regular season.",
+          "starter": true,
+          "source": "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: NOT yet clinched - fighting. 10-5, eliminated from the NFC North title (the division is between Detroit and Chicago) but still on the inside track for a wild card. A win at the Jets clinches a playoff spot (the Rams and Packers, the nearest teams outside, cannot reach 11 wins). No rest - this is a must-have game and nobody is talking about sitting starters.",
+        "Offense is in a slump and O'Connell is under pressure (described as on the hot seat). Scoring offense tied for seventh-worst. Criticism for abandoning the run late vs Washington. He would not commit to offensive lineup changes. Return units have also been poor.",
+        "Betting line moved from Vikings -3.5 to -4.5 after the Geno Smith injury. Minnesota may face rookie Cade Klubnik instead of Smith. Vikings have 8 days of rest (played Saturday).",
+        "Carryover from the Week 16 absent list: Andrew Van Ginkel, Josh Oliver, Gavin Bartholomew and Donovan Jackson all still on IR. Demond Claiborne and Jamal Adams: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+        "https://sports.yahoo.com/nfl/articles/vikings-clear-call-kirk-cousins-140019295.html",
+        "https://www.startribune.com/minnesota-vikings-new-york-jets-prediction-odds-nfl-week-17-time-tv-channel-playoff-scenarios/601951804",
+        "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127",
+        "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://mprnews.org/story/2026/12/28/vikings-offense-stays-stuck-as-pressure-mounts-on-oconnell-after-late-abandonment-of-run",
+        "https://www.si.com/nfl/vikings/onsi/3-most-important-vikings-takeaways-after-17-10-loss-to-commanders-raises-more-kevin-o-connell-concerns-01mav3ap4dfg",
+        "https://cbssports.com/nfl/news/vikings-kevin-oconnell-problem-kirk-cousins-trade-nfl-playoffs-2026",
+        "https://www.si.com/betting/geno-smith-injury-update-shifts-vikings-vs-jets-odds-for-nfl-week-17-2026",
+        "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+      ]
+    },
+    "NYJ": {
+      "week16_result": "Won 34-0 vs New England (Sun Dec 27, MetLife). Geno Smith STARTED but left late in the first quarter after a low hit when Patriots DT Milton Williams fell on his lower left leg, and was ruled out with a knee injury. Rookie Cade Klubnik played the rest: 18/27, 260 yds, 2 TD. Garrett Wilson had 126 yards (hand was checked). LG Jordan Meredith hurt his knee (now on IR) and C Josh Myers left the game.",
+      "qb": {
+        "starter": "Geno Smith",
+        "backup": "Cade Klubnik (rookie)",
+        "changed_from_week16": false,
+        "notes": "GENUINELY UNCERTAIN. Smith did not sit Week 16 by choice - he started and was knocked out in the first quarter. MRI on Mon Dec 28 showed a low-grade MCL sprain in his left knee (Rapoport). He has NOT been ruled out. Aaron Glenn said Dec 28 that Smith is the clear-cut QB1 and starts vs Minnesota if healthy, and that otherwise Klubnik starts (his first NFL start). The Jets are eliminated, so several outlets see little reason to rush Smith back and Pro Football Rumors says they may be forced to start Klubnik. Treat as roughly a coin flip until practice reports begin Wed Dec 30. If Klubnik starts, changed_from_week16 becomes true."
+      },
+      "injuries": [
+        {
+          "player": "Geno Smith",
+          "position": "QB",
+          "status": "Questionable",
+          "injury": "Low-grade left MCL sprain from the Dec 27 game vs New England (MRI Dec 28). Not ruled out. Glenn says he starts if healthy.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says"
+        },
+        {
+          "player": "Jordan Meredith",
+          "position": "G",
+          "status": "IR",
+          "injury": "Knee injury in the Dec 27 win. Placed on IR Mon Dec 28, season over. Was the starting left guard.",
+          "starter": true,
+          "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve"
+        },
+        {
+          "player": "Dylan Parham",
+          "position": "G",
+          "status": "Doubtful",
+          "injury": "Knee. Limited in practice Dec 23. Week 17 previews list him doubtful (one says out). No official designation yet.",
+          "starter": true,
+          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Josh Myers",
+          "position": "C",
+          "status": "Questionable",
+          "injury": "Left the Dec 27 game vs New England (injury not specified in the snippet). No update found.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/jets/onsi/breaking-down-jets-week-17-injury-outlook-who-s-hurt-who-could-return-vs-vikings-01mazdb59b07"
+        },
+        {
+          "player": "Garrett Wilson",
+          "position": "WR",
+          "status": "Probable",
+          "injury": "Hand was checked during the Dec 27 game. He finished with 126 yards. No official Week 17 status yet.",
+          "starter": true,
+          "source": "https://www.el-balad.com/17080903"
+        },
+        {
+          "player": "Blake Freeland",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Still out. ESPN transaction log shows him placed on IR Dec 15.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/nyj/t"
+        },
+        {
+          "player": "Anez Cooper",
+          "position": "G",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Dec 28 to take Meredith's roster spot. Rookie sixth-round pick who missed the whole season with a summer shoulder injury. One preview lists him questionable.",
+          "starter": false,
+          "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve"
+        },
+        {
+          "player": "Marcelino McCrary-Ball",
+          "position": "LB",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Dec 19 per ESPN transaction-log snippet - should come off the absent list.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/nyj/t"
+        },
+        {
+          "player": "Max Mitchell",
+          "position": "OL",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Dec 19 per ESPN transaction-log snippet - should come off the absent list.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/nyj/t"
+        },
+        {
+          "player": "Tyler Baron",
+          "position": "EDGE",
+          "status": "Probable",
+          "injury": "Knee. Appeared on the Dec 23 practice report as limited, which implies he is off PUP and practicing or on the active roster. Game availability not confirmed.",
+          "starter": false,
+          "source": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-wednesday-12-23-2026"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: ELIMINATED (started 2-6, current record not verified). Playing spoiler against a Vikings team that clinches with a win. No comments about resting starters, but elimination is the stated reason outside observers expect caution with Smith's knee.",
+        "Klubnik was excellent in relief (teammates raved, one outlet called him the best QB of Week 16). The 34-0 win over New England is being described as historic.",
+        "Interior offensive line is being reshuffled: LG Jordan Meredith to IR, G Dylan Parham doubtful or out (knee), C Josh Myers left Sunday's game, OT Blake Freeland on IR. Anez Cooper was activated and Max Mitchell is back from IR.",
+        "Other names limited on the Dec 23 practice report: David Bailey (hamstring), Harrison Phillips (ankle), Jeremy Ruckert (elbow) - Week 17 status unknown.",
+        "Carryover from the Week 16 absent list: Anez Cooper, Marcelino McCrary-Ball and Max Mitchell have been ACTIVATED. Tyler Baron (PUP) is practicing. Blake Freeland still on IR. Arian Smith, Braiden McGregor, Chip Trayanum, Francisco Mauigoa, Kingsley Jonathan and Tre Brown: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/geno-smith-exits-in-week-16-vs-patriots",
+        "https://thejetpress.com/geno-smith-leaves-jets-patriots-injury-low-milton-williams-hit",
+        "https://sports.yahoo.com/nfl/articles/cade-klubnik-shines-relief-injured-210900685.html",
+        "https://www.profootballrumors.com/2026/12/jets-qb-geno-smith-suffers-mcl-injury",
+        "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026",
+        "https://www.espn.com/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says",
+        "https://www.fantasypros.com/nfl/news/629692/geno-smith-knee-will-start-week-17-if-healthy.php",
+        "https://www.si.com/betting/geno-smith-injury-update-shifts-vikings-vs-jets-odds-for-nfl-week-17-2026",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/jets-players-rave-about-cade-klubnik",
+        "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve",
+        "https://www.espn.com/nfl/team/transactions/_/name/nyj/t",
+        "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-wednesday-12-23-2026",
+        "https://www.si.com/nfl/jets/onsi/breaking-down-jets-week-17-injury-outlook-who-s-hurt-who-could-return-vs-vikings-01mazdb59b07",
+        "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.el-balad.com/17080903"
+      ]
+    },
+    "LA": {
+      "week16_result": "Lost 20-13 at Seattle on Christmas night (Fri Dec 25). Sam Darnold hit Jaxon Smith-Njigba for the go-ahead TD after a Rams fourth-down QB sneak was stopped. Rams are 8-7 and have not scored more than 13 points in any of their December losses (Seattle, San Francisco, Kansas City). TE Colby Parkinson came out with hip soreness and LB Nate Landman was evaluated for a concussion.",
+      "qb": {
+        "starter": "Matthew Stafford",
+        "backup": "Ty Simpson (rookie - unverified as the active QB2)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Stafford is playing through a UCL sprain in his right (throwing) elbow that could need offseason surgery if it worsens. He has not missed a game this season and, per McVay, has not missed a practice rep. He was a full participant in recent weeks. No report that he will sit Week 17. One article floated starting Ty Simpson but nothing from the team supports it."
+      },
+      "injuries": [
+        {
+          "player": "Matthew Stafford",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Right elbow UCL sprain. On the injury report for weeks but practicing fully and has not missed a game. Expected to start at Tampa Bay. No official Week 17 report yet.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/rams/onsi/rams-news-matthew-stafford-elbow-davante-adams-latest-ejiro-evero"
+        },
+        {
+          "player": "Davante Adams",
+          "position": "WR",
+          "status": "IR",
+          "injury": "NOT activated. Ruptured left hamstring muscle (surgery), out since Week 6, nine games missed. His 21-day practice window was opened the week of Dec 21 but he did not play Dec 25. McVay on Dec 28: less likely than likely to be available at Tampa Bay.",
+          "starter": true,
+          "source": "https://foxsports.com/stories/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers"
+        },
+        {
+          "player": "Puka Nacua",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Still out - season over. MCL injury that required knee surgery. Listed IR on the Week 17 preview injury list.",
+          "starter": true,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Nate Landman",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Evaluated for a concussion in the Dec 25 loss at Seattle and due for further examination. No update found.",
+          "starter": true,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Colby Parkinson",
+          "position": "TE",
+          "status": "Probable",
+          "injury": "Hip soreness from the Dec 25 game. McVay optimistic he will be available.",
+          "starter": true,
+          "source": "https://www.thescore.com/nfl/news/3694764/rams-mc-vay-less-likely-than-likely-adams-returns-vs-bucs"
+        },
+        {
+          "player": "Emmanuel Forbes Jr.",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified in the snippet). Starter flag is an inference.",
+          "starter": true,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: NOT eliminated but on the brink. 8-7 after three straight low-scoring losses this month. One outlet puts playoff odds under 1 percent, others say hanging by a thread. Tampa Bay is a must-win and they also need help (Minnesota clinches with a win, which would shut the Rams out). No rest for starters - full effort expected.",
+        "Passing game is depleted: Puka Nacua done for the season and Davante Adams unlikely to return this week, with Stafford managing an elbow sprain. Offense has scored 13 or fewer in three December losses.",
+        "SI notebook headline says McVay brought back Ejiro Evero (role and timing not confirmed from the snippet). Other headlines discuss the McVay and Stafford futures after the season.",
+        "Travel and rest: cross-country trip to Tampa for a Sunday game on 9 days of rest after playing Christmas night.",
+        "Carryover from the Week 16 absent list: Davante Adams (IR, window open, unlikely) and Puka Nacua (IR, season over) still out. Bill Murray, Blake Grupe (K), Davis Allen, Dean Connors, Dylan McMahon, Ethan Evans (P), Jaylen Watson, Justin Dedich, Keagen Trost, Keir Thomas, Poona Ford, Terrance Ferguson and Warren McClendon Jr.: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR. A tracker listing Steve Avila and Coleman Shelton as out is about a month stale and was discarded."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/seahawks-deal-rams-another-crushing-043623704.html",
+        "https://sportsgrid.com/nfl/article/rams-offensive-struggles-against-seahawks-may-have-cost-los-angeles-a-playoff-spot",
+        "https://www.si.com/nfl/rams/onsi/rams-news-matthew-stafford-elbow-davante-adams-latest-ejiro-evero",
+        "https://foxsports.com/stories/nfl/rams-dont-expect-to-have-wr-davante-adams-back-for-mustwin-game-at-buccaneers",
+        "https://thesportingtribune.com/2026/12/28/rams-remain-in-playoff-hunt-but-davante-adams-unlikely-to-return",
+        "https://www.thescore.com/nfl/news/3694764/rams-mc-vay-less-likely-than-likely-adams-returns-vs-bucs",
+        "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+        "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://bvmsports.com/2026/12/13/rams-qb-matthew-stafford-playing-through-elbow-injury-surgery-possible/",
+        "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow",
+        "https://bvmsports.com/2026/12/26/matthew-stafford-sean-mcvay-face-big-rams-future-decision/"
+      ]
+    },
+    "TB": {
+      "week16_result": "Won 26-9 at Atlanta (Sun Dec 27) to sweep the Falcons and improve to 6-9 - third win in four games. Baker Mayfield was efficient (20/32, 212 yds, 1 TD, 0 INT). Ben Chukwuma started at left tackle for Tristan Wirfs. Inactives included RB Bucky Irving and S Antoine Winfield Jr.",
+      "qb": {
+        "starter": "Baker Mayfield",
+        "backup": "Jalon Daniels (rookie - unverified as QB2. Easton Stick was inactive in Week 16)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. After Tampa Bay was eliminated (32-20 loss to New Orleans on Dec 20), Todd Bowles said of Mayfield: he is our starter, we will stick with him right now and go from there - and did not guarantee he would take every remaining snap. Mayfield then started and won at Atlanta with no injury designation. He has played only 11 games this season because of health issues (earlier thumb and foot scares). A late-season look at rookie Jalon Daniels is possible but nothing has been announced."
+      },
+      "injuries": [
+        {
+          "player": "Tristan Wirfs",
+          "position": "LT",
+          "status": "IR",
+          "injury": "NEW since Dec 22. Knee - aggravated on Dec 20 vs New Orleans. Placed on IR Wed Dec 23, season over.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir"
+        },
+        {
+          "player": "Vita Vea",
+          "position": "NT",
+          "status": "IR",
+          "injury": "NEW since Dec 22. Knee. Placed on IR Wed Dec 23, season over. Surgery still being evaluated.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-vita-vea-tristan-wirfs-on-injured-reserve"
+        },
+        {
+          "player": "Kameron Johnson",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Fractured ankle (carted off Dec 20 vs New Orleans). Season over and placed on IR (was carried as Out last week).",
+          "starter": false,
+          "source": "https://www.yardbarker.com/nfl/articles/buccaneers_confirm_kameron_johnsons_season_is_over_after_gruesome_injury/s1_17135_44747107"
+        },
+        {
+          "player": "Kenny Gainwell",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Shoulder. Still on IR. Bowles said he is not returning this season.",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/tb/tampa-bay-buccaneers/injuries/"
+        },
+        {
+          "player": "Bucky Irving",
+          "position": "RB",
+          "status": "Doubtful",
+          "injury": "Ankle plus excused for personal reasons. Inactive Dec 27 at Atlanta. Reports conflict: Rapoport (Dec 20) said he could return Week 17 or 18 and is being kept off IR on purpose. Schefter reported he is not expected to play again this year. One tracker lists him doubtful. Status here is a projection.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/irving-winfield-three-others-inactive-for-week-16"
+        },
+        {
+          "player": "Antoine Winfield Jr.",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Inactive Dec 27 at Atlanta (reason not in the snippet) after returning to practice on Dec 23. Listed questionable on the Week 17 preview list.",
+          "starter": true,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Jacob Parrish",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified).",
+          "starter": true,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Josiah Trotter",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified). Starter status not verified.",
+          "starter": false,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "David Walker",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified).",
+          "starter": false,
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: ELIMINATED (officially out after the Dec 20 loss to New Orleans). Now 6-9. AP says the team is focused on finishing strong after a third win in four games. Bowles is still starting Mayfield for now rather than auditioning a young QB.",
+        "The team shut down two cornerstone linemen right after elimination: LT Tristan Wirfs and NT Vita Vea both went to season-ending IR on Dec 23 (real knee injuries, but the timing signals a shutdown approach). Ben Chukwuma is the fill-in at left tackle and drew praise from Mayfield.",
+        "Backfield is thin and unsettled: Kenny Gainwell on IR and Bucky Irving's season may be over (ankle plus an excused personal absence, with some reports questioning his future in Tampa).",
+        "Hosting a desperate Rams team that must win. Tampa Bay has only spoiler motivation.",
+        "Carryover from the Week 16 absent list: Kenny Gainwell still on IR. Kameron Johnson now on IR (season over). Benjamin Morrison: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR."
+      ],
+      "sources": [
+        "https://www.buccaneers.com/news/bucs-falcons-week-16-recap-postgame-report-2026",
+        "https://www.fantasypros.com/nfl/news/629515/baker-mayfield-efficiently-leads-buccaneers-to-week-16-win.php",
+        "https://www.bucsnation.com/tampa-bay-buccaneers-game-information/70598/week-16-game-recap-buccaneers-soar-against-dirty-birds-in-26-9-victory",
+        "https://www.buccaneers.com/news/baker-mayfield-ben-chukwuma-strong-bucs-sunday-falcons",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-vita-vea-tristan-wirfs-on-injured-reserve",
+        "https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir",
+        "https://athlonsports.com/nfl/tristan-wirfs-vita-vea-injured-reserve-buccaneers",
+        "https://thepewterplank.com/buccaneers-first-injury-report-tristan-wirfs-and-vita-vea-out-for-the-season-antoine-winfield-jr-returns",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/irving-winfield-three-others-inactive-for-week-16",
+        "https://www.rotoballer.com/player-news/bucky-irving-has-a-chance-to-return-in-week-17-or-week-18/2026769",
+        "https://www.fantasypros.com/nfl/myplaybook/are-they-playing/bucky-irving",
+        "https://bleacherreport.com/articles/25548038-baker-mayfield-benching-addressed-todd-bowles-after-bucs-eliminated-nfl-playoff-picture",
+        "https://sports.yahoo.com/nfl/articles/todd-bowles-makes-baker-mayfield-224031245.html",
+        "https://www.yardbarker.com/nfl/articles/buccaneers_confirm_kameron_johnsons_season_is_over_after_gruesome_injury/s1_17135_44747107",
+        "https://www.cbssports.com/nfl/teams/tb/tampa-bay-buccaneers/injuries/",
+        "https://www.newsbreak.com/the-associated-press-510077/5095497573972-buccaneers-are-focused-on-finishing-strong-after-third-victory-in-four-games",
+        "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    },
+    "PIT": {
+      "week16_result": "Lost 16-6 at home to Carolina (Sun Dec 27). Will Howard, in his first NFL start, went 10/26 for 116 yds with 0 TD and 4 INT and was benched for rookie Drew Allar. Pittsburgh threw five interceptions in all. Steelers dropped to 8-6-1 but kept the AFC No. 6 seed because New England and Cleveland also lost.",
+      "qb": {
+        "starter": "Drew Allar",
+        "backup": "Will Howard (Cooper Rush is the third QB on the 53)",
+        "changed_from_week16": true,
+        "notes": "SCHEDULE FILE IS WRONG - it lists Will Howard. Mike McCarthy named rookie Drew Allar the Week 17 starter at Tennessee on Dec 27 (NFL.com, NBC Sports). It will be Allar's first NFL start and makes four different starting QBs for Pittsburgh this season (first time in 75 years per ESPN Research). Howard was benched after four interceptions vs Carolina and Allar finished that game. Mason Rudolph has a significant hamstring strain (reported as Grade 3) from the Week 15 tie with Baltimore: multi-week, not on IR, expected to miss the rest of the regular season with a possible postseason return. Cooper Rush was signed from the practice squad and was the emergency third QB in Week 16."
+      },
+      "injuries": [
+        {
+          "player": "Mason Rudolph",
+          "position": "QB",
+          "status": "Out",
+          "injury": "Hamstring strain (reported Grade 3) from Week 15. McCarthy called it multi-week. Not on IR. Expected out for the rest of the regular season. One odds-site list shows him questionable, which looks wrong.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/mccarthy-rudolph-hammy-has-multi-week-injury"
+        },
+        {
+          "player": "Pat Freiermuth",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Hamstring and knee. Missed practice all week and was inactive Dec 27 vs Carolina. Listed questionable in Week 17 previews. Darnell Washington started in his place.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/pat-freiermuth-headline-steelers-inactives"
+        },
+        {
+          "player": "Keeanu Benton",
+          "position": "DL",
+          "status": "IR",
+          "injury": "NEW since Dec 22. Placed on IR Dec 23. Out at least four games - the rest of the regular season plus a wild-card game.",
+          "starter": true,
+          "source": "https://steelersdepot.com/2026/12/steelers-place-dl-keeanu-benton-on-ir-sign-qb-cooper-rush-among-flurry-of-roster-moves/"
+        },
+        {
+          "player": "Sean Murphy-Bunting",
+          "position": "CB",
+          "status": "IR",
+          "injury": "NEW since Dec 22. Quad. Ruled out for Week 16 and placed on IR Dec 26. Appeared in four games this season.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/pit/hpittsburgh-steelers"
+        },
+        {
+          "player": "Chris Boswell",
+          "position": "K",
+          "status": "Questionable",
+          "injury": "Was listed questionable on the Fri Dec 25 report before the Carolina game. Whether he kicked on Dec 27 and his Week 17 status could not be confirmed from snippets (one page headline says he was ruled out).",
+          "starter": true,
+          "source": "https://steelersdepot.com/2026/12/steelers-week-16-friday-injury-report-four-ruled-out-three-others-questionable/"
+        },
+        {
+          "player": "Nick Herbig",
+          "position": "OLB",
+          "status": "Probable",
+          "injury": "Rib injury. Was questionable for Week 16 but was cleared and played vs Carolina.",
+          "starter": false,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/pat-freiermuth-headline-steelers-inactives"
+        },
+        {
+          "player": "Jamel Dean",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified). Starter flag is an inference.",
+          "starter": true,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Derrick Harmon",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Still out. Foot, placed on IR Dec 1 and could miss the rest of 2026.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/pit/hpittsburgh-steelers"
+        },
+        {
+          "player": "DeShon Elliott",
+          "position": "S",
+          "status": "IR",
+          "injury": "Still out. Placed on IR Dec 3 and may miss the rest of the year.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/pit/hpittsburgh-steelers"
+        },
+        {
+          "player": "Mason McCormick",
+          "position": "G",
+          "status": "IR",
+          "injury": "Still out. Ankle, remains on IR per the Week 16 injury report coverage.",
+          "starter": true,
+          "source": "https://steelersdepot.com/2026/12/steelers-week-16-friday-injury-report-four-ruled-out-three-others-questionable/"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: NOT clinched - fighting. 8-6-1 and the AFC No. 6 seed with roughly 76-81 percent playoff odds. Clinches a playoff spot in Week 17 with a win at Tennessee plus a loss by New England or Cleveland. Whether the AFC North title is still reachable was not confirmed. No resting of starters - this is a must-win-type game.",
+        "Quarterback room is in crisis: fourth starter of the year, a rookie (Drew Allar) making his first NFL start on the road after Will Howard threw four interceptions in his own first start. Offense scored 6 points at home vs Carolina.",
+        "First-year head coach is Mike McCarthy (not Mike Tomlin). Week 15 was a tie with Baltimore.",
+        "Defensive front is thin: Keeanu Benton went to IR Dec 23, joining Derrick Harmon (IR). Others inactive in Week 16 included Dean Lowry. TE Pat Freiermuth and K Chris Boswell are question marks.",
+        "Carryover from the Week 16 absent list: Derrick Harmon, DeShon Elliott and Mason McCormick still on IR. Donte Kent (PUP) shows as questionable on a Week 17 preview list, which suggests he may have been activated (unverified). Daequan Hardy, Jack Driscoll, Logan Lee and Sebastian Joseph-Day: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR."
+      ],
+      "sources": [
+        "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/mike-mccarthy-names-drew-allar-starter-for-week-17",
+        "https://thesportscast.net/2026/12/28/steelers-qb-depth-chart-drew-allar-week-17-2026/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/mccarthy-rudolph-hammy-has-multi-week-injury",
+        "https://www.rotoballer.com/player-news/mason-rudolph-expected-to-return-later-this-season/2033272",
+        "https://sports.yahoo.com/nfl/articles/steelers-still-clinch-playoff-spot-193056714.html",
+        "https://www.steelernation.com/2026/12/27/steelers-huge-playoff-help-browns-patriots",
+        "https://worldofsports.io/a/nfl/steelers-hold-on-to-afc-playoff-spot-despite-five-interception-loss-to-panthers-5214-22847-1798445485",
+        "https://steelersdepot.com/2026/12/steelers-place-dl-keeanu-benton-on-ir-sign-qb-cooper-rush-among-flurry-of-roster-moves/",
+        "https://www.espn.com/nfl/team/transactions/_/name/pit/hpittsburgh-steelers",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/pat-freiermuth-headline-steelers-inactives",
+        "https://steelersdepot.com/2026/12/steelers-week-16-friday-injury-report-four-ruled-out-three-others-questionable/",
+        "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    },
+    "TEN": {
+      "week16_result": "Lost 16-10 at Las Vegas (Sun Dec 27) to fall to 3-12. Cam Ward went 20/35 for 225 yds with a costly interception and TE Daniel Bellinger lost a fumble. Tennessee played without rookie WR Carnell Tate (ankle), DL John Franklin-Myers (concussion) and special-teamer Truman Jones.",
+      "qb": {
+        "starter": "Cam Ward",
+        "backup": "Unverified (no backup named in any Dec 22+ source)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Ward started and finished Week 16 with no injury reported and nothing suggests a change for Week 17."
+      },
+      "injuries": [
+        {
+          "player": "Carnell Tate",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Low-grade ankle sprain from Week 15 vs Indianapolis. Robert Saleh called it week-to-week with no long-term concern. Missed practice all week and was ruled out for Week 16. Week 17 previews split between questionable and doubtful.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
+        },
+        {
+          "player": "John Franklin-Myers",
+          "position": "DL",
+          "status": "Questionable",
+          "injury": "Concussion. Ruled out for Week 16 at Las Vegas. CBS injury page projects a Week 17 return. Not yet cleared as far as found.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/"
+        },
+        {
+          "player": "Truman Jones",
+          "position": "EDGE",
+          "status": "Questionable",
+          "injury": "Ruled out for Week 16 at Las Vegas (injury not specified in the snippet). Special-teamer.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/tennessee-titans-pulse-analysts-fans-144754904.html"
+        },
+        {
+          "player": "Cor'Dale Flott",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified). Starter flag is an inference.",
+          "starter": true,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Alontae Taylor",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable on a Week 17 injury list (injury not specified). Starter flag is an inference.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/"
+        },
+        {
+          "player": "Tyjae Spears",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Still on IR (knee). CBS injury page shows an expected Week 17 return, but no designation to return or activation was found.",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/"
+        },
+        {
+          "player": "Wan'Dale Robinson",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Still on IR (ankle, placed by Nov 17) and still recovering per Rotowire.",
+          "starter": true,
+          "source": "https://thesportswire.net/nfl/injuries/tennessee-titans/"
+        },
+        {
+          "player": "Jackson Slater",
+          "position": "G",
+          "status": "IR",
+          "injury": "Still on IR - season over.",
+          "starter": false,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Jaren Kanak",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Still on IR per the Week 17 preview injury list.",
+          "starter": false,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Jaylen Harrell",
+          "position": "EDGE",
+          "status": "IR",
+          "injury": "Still on IR per the Week 17 preview injury list.",
+          "starter": false,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Tommy Townsend",
+          "position": "P",
+          "status": "IR",
+          "injury": "Still on IR per the Titans injury tracker.",
+          "starter": true,
+          "source": "https://thesportswire.net/nfl/injuries/tennessee-titans/"
+        },
+        {
+          "player": "Kendell Brooks",
+          "position": "S",
+          "status": "IR",
+          "injury": "On IR per the Week 17 preview injury list. Not on last week's carried list and the placement date was not found.",
+          "starter": false,
+          "source": "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        }
+      ],
+      "context_notes": [
+        "Playoff status: ELIMINATED. 3-12 with nothing to play for under first-year head coach Robert Saleh. No shutdown or rest announcements were found. The only incentive angle is rookie WR Carnell Tate's Offensive Rookie of the Year and record chase if his ankle allows.",
+        "Opponent Pittsburgh needs the game badly and is starting a rookie QB (Drew Allar) in his first NFL start, so the Titans defense faces a turnover-prone offense.",
+        "Jeffery Simmons is no longer a Titan (listed with the Chicago Bears for 2026), so the defensive front is different from prior seasons. Titans are also on their backup punter with Tommy Townsend on IR.",
+        "Offense was held to 10 points at Las Vegas without Tate. Local coverage is questioning Saleh and the offense's missed opportunities.",
+        "Carryover from the Week 16 absent list: Jackson Slater, Jaren Kanak, Jaylen Harrell, Tommy Townsend, Tyjae Spears and Wan'Dale Robinson still on IR. Chimere Dike, James Williams Sr., Milo Eifler, Nazeeh Johnson and Tanoh Kpassagnon: UNKNOWN - nothing dated Dec 22 or later found, presumably still on IR."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/cam-ward-tosses-for-225-yards-int-in-week-16-loss",
+        "https://athlonsports.com/nfl/tennessee-titans/tennessee-titans-las-vegas-raiders-cam-ward-interception-daniel-bellinger",
+        "https://athlonsports.com/nfl/reasons-titans-lost-raiders-week-16-nakobe-dean-brock-bowers",
+        "https://sports.yahoo.com/nfl/articles/titans-vs-raiders-went-wrong-174500901.html",
+        "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+        "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+        "https://sports.yahoo.com/nfl/articles/tennessee-titans-pulse-analysts-fans-144754904.html",
+        "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/",
+        "https://thesportswire.net/nfl/injuries/tennessee-titans/",
+        "https://www.sportsbookreview.com/picks/nfl/injury-report-injuries-betting-impact-week-17-2026/",
+        "https://www.si.com/betting/steelers-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    }
+  }
+}
