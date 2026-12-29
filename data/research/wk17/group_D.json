@@ -1,0 +1,1335 @@
+{
+  "collected_on": "2026-12-29",
+  "search_calls_used": 40,
+  "unverified": [
+    "GENERAL: WebFetch was unavailable, so everything comes from search-result summaries. No official Week 17 practice/injury reports exist yet for any of these eight teams (first reports are due Wed Dec 30, Thu Dec 31 for the Monday game), so every Questionable/Doubtful/Probable tag is a projection from coach comments and tracker pages, not an official game designation.",
+    "GENERAL: Players marked 'UNKNOWN - no update found' are carried over from the Week 16 absent list with their old status because no search surfaced news on them dated Dec 22 or later. Their 'starter' flags are my estimates, not sourced.",
+    "GENERAL: Backup QBs for LV, DET, CHI, SF, HOU and GB were not named in any search result.",
+    "LV: Tim Keenan III is reportedly eligible to come off IR for Week 17 but no activation or practice-window report was found. Dont'e Thornton Jr. and Keyron Crawford return timelines unconfirmed. The injuries keeping Michael Mayer and Jeremy Chinn out were not specified. Linderbaum's formal IR transaction was announced as coming, not seen. The new right guard (with Zuhn moving to center) is unnamed.",
+    "ARI: Team record not confirmed. Kedon Slovis's exact injury is reported as both abdomen and chest. No update at all on James Conner, Paris Johnson Jr., Will Johnson, Chase Bisontis, Kendrick Bourne, Jalen Brooks, Teagan Quitoriano, Zachary Carter or Tip Reiman. Jeremiyah Love's Week 16 snap count and Week 17 workload not found. Formal IR transactions for Jon Gaines II and Jared Harrison-Hunte reported as pending.",
+    "DET: Amon-Ra St. Brown's Week 17 designation (he played through the broken rib in Week 16). Whether Brian Branch clears concussion protocol on a 6-day week. Jahmyr Gibbs's practice status. Devin Cochran's status (conflicting reports). No update on Aidan Hutchinson, Jack Campbell, Cade Mays or the other carried IR players, or on Chuck Clark's suspension. Isaac TeSlaa's availability after his disciplinary benching. The exact tiebreak consequences if Detroit wins (reports call it winner-take-all but that was not independently checked).",
+    "CHI: Jaylon Johnson's status is the biggest gap. A Dec 24 injury-report headline lists a 'Johnson' as out vs GB without a first name, while a Week 17 preview assumes Jaylon Johnson plays. Also unverified: whether Tyrique Stevenson was actually waived and when, whether Dillon Thieneman played in Week 16 and has cleared protocol, whether Coby Bryant will be activated, Clark Phillips III's return, and all carried IR players (Kmet, Braxton Jones, Trapilo, Odeyingbo and others).",
+    "PHI: The Week 17 QB announcement (McKee starts, possible Cole Payton packages) comes mainly from one aggregator (Particle) plus previews, with no direct Sirianni quote seen. Saquon Barkley's IR date and injury (one table says neck) are not confirmed. Lane Johnson shows as 'Out (Personal)' on one tracker versus IR on our carried list. Jeremiah Trotter Jr.'s torn ACL is per ESPN sources only and his IR move is not confirmed. The Questionable tags for Woolen, Shipley, Jonathan Jones and Darius Cooper may be left over from the Week 16 report. Kickoff time conflicts across sources.",
+    "SF: The NFC West clinch rests on one undated report plus 'top-seeded' language, and was not confirmed by a dated source. Kittle and Trent Williams are assumed healthy because nothing current said otherwise. Content of Shanahan's Dec 28 update on De'Zhaun Stribling not seen. No update on Mustapha, Collins, West or Halton. Whether Evans, Samuel, Puni and Lenoir practice this week is unknown.",
+    "HOU: No DeMeco Ryans comment on Stroud's ankle and no Week 17 practice report. Woody Marks's ankle (in-game, Dec 24) has no follow-up. Tank Dell is Out on some trackers and Questionable on others. Nothing current was found on Will Anderson Jr. (he had an injury around the Ravens game about four weeks ago with an 'encouraging' update). No update on any of the 12 carried IR players other than Al-Shaair.",
+    "GB: No LaFleur comment on resting starters if Seattle eliminates Green Bay on Sunday. Whether Warren Brinson or Collin Oliver will be activated. No update on Jayden Reed, Javon Hargrave, Karl Brooks, Chris Brooks or Luke Musgrave. Micah Parsons's Week 16 participation was not explicitly confirmed (he was a full practice participant beforehand)."
+  ],
+  "teams": {
+    "LV": {
+      "week16_result": "W 16-10 vs TEN (Sun Dec 27, home finale). Raiders now 6-9. Fernando Mendoza 29/35, 241 yds, 0 TD, 0 INT and hit Brock Bowers on a late 4th-and-2. C Tyler Linderbaum tore a biceps in the 3rd quarter (season over). Maxx Crosby (shoulder), Michael Mayer and Jeremy Chinn were inactive. RB Mike Washington Jr., TE Ian Thomas and DB Taron Johnson all left with concussions.",
+      "qb": {
+        "starter": "Fernando Mendoza",
+        "backup": "unverified (no search result named the Raiders' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Rookie Mendoza started and finished the Week 16 win (29/35, 241 yds, no turnovers). One NBC Sports recap said his throwing shoulder was driven into the turf on the second drive but he avoided injury (that recap had some garbled details, treat as soft). No report of any practice limitation. Fantasy outlets list him as the Week 17 starter at ARI. He will play behind a new center (rookie Trey Zuhn III) with Linderbaum out."
+      },
+      "injuries": [
+        {
+          "player": "Tyler Linderbaum",
+          "position": "C",
+          "status": "IR",
+          "injury": "Biceps injury in 3rd quarter of Week 16 vs TEN (Dec 27). Kubiak said Mon Dec 28 he will have season-ending surgery and be placed on IR (formal transaction not seen but announced). Rookie Trey Zuhn III takes over at center.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery"
+        },
+        {
+          "player": "Maxx Crosby",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Right shoulder. Inactive Week 16 vs TEN. Kubiak Dec 28: was close to playing and 'I hope to get him back for next week'. Trackers list Questionable for Week 17. No practice report yet.",
+          "starter": true,
+          "source": "https://www.foxsports.com/articles/nfl/raiders-maxx-crosby-inactive-for-1610-home-finale-win-over-titans-with-shoulder-injury"
+        },
+        {
+          "player": "Michael Mayer",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Inactive Week 16 vs TEN (injury not specified in snippets). Kubiak Dec 28: improving and will be evaluated during the week.",
+          "starter": false,
+          "source": "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn"
+        },
+        {
+          "player": "Jeremy Chinn",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Inactive Week 16 vs TEN (Kubiak vague on the injury). Described Dec 28 as improving and to be evaluated during the week.",
+          "starter": true,
+          "source": "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn"
+        },
+        {
+          "player": "Mike Washington Jr.",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Concussion protocol after leaving Week 16 vs TEN (Kubiak, Dec 28). Backup to Ashton Jeanty.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/klint-kubiak-announces-devastating-news-230754168.html"
+        },
+        {
+          "player": "Ian Thomas",
+          "position": "TE",
+          "status": "Questionable",
+          "injury": "Concussion protocol after leaving Week 16 vs TEN (Kubiak, Dec 28). With Mayer also hurt, TE depth behind Bowers is thin.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/klint-kubiak-announces-devastating-news-230754168.html"
+        },
+        {
+          "player": "Taron Johnson",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Concussion protocol after leaving Week 16 vs TEN (Kubiak, Dec 28). Snippet called him a safety. Starter flag is an estimate.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/klint-kubiak-announces-devastating-news-230754168.html"
+        },
+        {
+          "player": "Jackson Powers-Johnson",
+          "position": "G",
+          "status": "IR",
+          "injury": "STILL OUT. Torn Achilles in practice (confirmed by Kubiak earlier in season). Season over.",
+          "starter": false,
+          "source": "https://www.yardbarker.com/nfl/articles/raiders_jackson_powers_johnson_suffers_season_ending_torn_achilles/s1_17391_44645986"
+        },
+        {
+          "player": "Keyron Crawford",
+          "position": "DE",
+          "status": "IR",
+          "injury": "STILL OUT. Ankle. One tracker lists him out for the season, ESPN lists an estimated return of Feb 15.",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/lv/las-vegas-raiders/injuries/"
+        },
+        {
+          "player": "Tim Keenan III",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN / still on IR as far as found. Knee. Trackers say he first becomes eligible to return in Week 17 vs ARI but no activation or practice-window report was found.",
+          "starter": false,
+          "source": "https://www.cbssports.com/nfl/teams/lv/las-vegas-raiders/injuries/"
+        },
+        {
+          "player": "Dont'e Thornton Jr.",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT as far as found. One tracker lists him Out for the Cardinals game with no detail. No activation report found.",
+          "starter": false,
+          "source": "https://legionreport.com/raiders-vs-cardinals/"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED (6-9). Reports after the Linderbaum news state the Raiders have been eliminated from playoff contention. Remaining games: at ARI, then vs KC.",
+        "No coach comments about resting starters were found. Kubiak's tone was the opposite (hoping to get Crosby back this week). The risk is more that banged-up veterans (Crosby, Mayer, Chinn) are not pushed for a meaningless game.",
+        "Offensive line reshuffle: rookie Trey Zuhn III moves to center for Linderbaum (Kubiak, Dec 28). Zuhn had been playing right guard, where he had beaten out Jackson Powers-Johnson before JPJ's Achilles tear, so right guard also needs a new starter (name unverified).",
+        "Three players entered concussion protocol on Dec 27 (Washington Jr., Ian Thomas, Taron Johnson), with a full 7 days to clear.",
+        "WR Jack Bech returned in Week 16 from a concussion/neck injury (pre-game note). Opponent ARI is on its third-string center and a turnover-prone rookie QB."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/fernando-mendoza",
+        "https://www.thescore.com/news/3694374/raiders-fernando-mendoza-highly-efficient-in-week-16-win",
+        "https://espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+        "https://sports.yahoo.com/nfl/articles/klint-kubiak-announces-devastating-news-230754168.html",
+        "https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery",
+        "https://www.foxsports.com/articles/nfl/raiders-maxx-crosby-inactive-for-1610-home-finale-win-over-titans-with-shoulder-injury",
+        "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn",
+        "https://legionreport.com/raiders-vs-cardinals/",
+        "https://www.yardbarker.com/nfl/articles/raiders_jackson_powers_johnson_suffers_season_ending_torn_achilles/s1_17391_44645986",
+        "https://www.cbssports.com/nfl/teams/lv/las-vegas-raiders/injuries/",
+        "https://www.si.com/nfl/raiders/onsi/las-vegas-linderbaum-injury-gives-fresh-eyes-rookie-lineman",
+        "https://raiderramble.com/2026/12/28/raiders-victory-came-at-a-cost-and-the-timing-couldnt-be-worse/",
+        "https://www.reviewjournal.com/sports/raiders/raiders-to-be-without-defensive-star-two-other-starters-against-titans-3931799/"
+      ]
+    },
+    "ARI": {
+      "week16_result": "L 16-41 at NO (Sun Dec 27), a 25-point blowout. Rookie Carson Beck went 15/32 for 146 yds with 3 INT. C Jon Gaines II was carted off with a suspected ankle fracture, leaving third-string C Hayden Conner to finish. Kedon Slovis was inactive (abdomen/chest).",
+      "qb": {
+        "starter": "Carson Beck",
+        "backup": "Kedon Slovis if cleared (abdomen/chest, listed Questionable), otherwise Josh Johnson (he was Beck's backup in Week 16)",
+        "changed_from_week16": false,
+        "notes": "SCHEDULE FILE IS WRONG: it lists Kedon Slovis, but HC Mike LaFleur confirmed Mon Dec 28 that rookie third-rounder Carson Beck starts vs LV (ESPN, PFT, Rotowire, FantasyPros all agree). Beck took over when Slovis hurt his abdomen (also reported as chest) and started Week 16. LaFleur is staying with Beck even if Slovis is available, citing 'some positive things' and ball security as the fix after the 3-INT game. Not a change from Week 16, but a change from the schedule file."
+      },
+      "injuries": [
+        {
+          "player": "Kedon Slovis",
+          "position": "QB",
+          "status": "Questionable",
+          "injury": "Abdomen (also reported as chest). Ruled out Week 16 at NO. Listed Questionable for Week 17 by trackers. Will not start even if available (LaFleur, Dec 28).",
+          "starter": false,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17"
+        },
+        {
+          "player": "Jon Gaines II",
+          "position": "C",
+          "status": "IR",
+          "injury": "Ankle (likely fracture), carted off Dec 27 at NO. LaFleur confirmed he is out for the season. Reported as being placed on IR this week (Darren Urban / NFLTradeRumors). Was starting at center in place of Froholdt.",
+          "starter": true,
+          "source": "https://arizonasports.com/nfl/arizona-cardinals/jon-gaines-out-season-ankle"
+        },
+        {
+          "player": "Hjalte Froholdt",
+          "position": "C",
+          "status": "IR",
+          "injury": "Knee (Week 15 vs NYJ). Carried as Out last week. Now placed on IR Wed Dec 23, ending his season.",
+          "starter": true,
+          "source": "https://www.rotowire.com/football/headlines/hjalte-froholdt-injury-going-to-ir-654957"
+        },
+        {
+          "player": "Jared Harrison-Hunte",
+          "position": "DT",
+          "status": "Out",
+          "injury": "Hamstring. Ruled out Week 16. Yahoo reports he will likely join Gaines on IR this week.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/cardinals-injury-ol-jon-gaines-153447314.html"
+        },
+        {
+          "player": "Josh Sweat",
+          "position": "OLB",
+          "status": "Questionable",
+          "injury": "Foot. Listed questionable on Week 17 tracker but reported to have 'checked out pretty good'.",
+          "starter": true,
+          "source": "https://legionreport.com/raiders-vs-cardinals/"
+        },
+        {
+          "player": "Jeremiyah Love",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "RETURNED. Carried on IR last week (ankle). NFL.com Dec 25 roundup: cleared to play Sunday vs Saints with no game designation, on a pitch count with reps monitored (LaFleur). No Week 17 update found. Whether his snap count expands is unverified.",
+          "starter": true,
+          "source": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-25"
+        },
+        {
+          "player": "James Conner",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Paris Johnson Jr.",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable). ESPN tracker fragment shows an OT named Johnson placed on IR with a biceps injury on Oct 6.",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Will Johnson",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Chase Bisontis",
+          "position": "G",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Kendrick Bourne",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jalen Brooks",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Teagan Quitoriano",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Zachary Carter",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Tip Reiman",
+          "position": "TE",
+          "status": "PUP",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED. Rotowire (Dec 23) describes Arizona as mathematically eliminated from postseason contention. Exact record not confirmed in search results.",
+        "No coach comments about resting starters were found. HC Mike LaFleur (first year, not to be confused with Green Bay's Matt LaFleur) is using the final games to evaluate rookie QB Carson Beck.",
+        "Center is a crisis: starter Froholdt (IR, knee) and backup Gaines (season-ending ankle) are both gone, so third-stringer Hayden Conner is expected to start at center vs LV. Combined with LT Paris Johnson Jr. and G Chase Bisontis carried on IR, the line in front of a turnover-prone rookie is badly depleted.",
+        "Home game at State Farm Stadium, Sun Jan 3, 4:05 pm ET. Coming off a 25-point road loss. Week 18 is at home vs SF.",
+        "Rookie RB Jeremiyah Love is back from IR on a managed workload. James Conner remains on IR as far as found."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+        "https://www.espn.com/nfl/story/_/id/50904035/cardinals-qb-carson-beck-start-week-vs-raiders",
+        "https://www.rotowire.com/football/headlines/carson-beck-news-confirmed-starter-for-week-17-655709",
+        "https://www.fantasypros.com/nfl/news/629861/carson-beck-to-remain-starter-cardinals-week-17.php",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/cards-sticking-with-beck-for-week-17-vs-raiders",
+        "https://arizonasports.com/nfl/arizona-cardinals/jon-gaines-out-season-ankle",
+        "https://www.rotowire.com/football/headlines/jon-gaines-injury-set-to-be-placed-on-ir-655761",
+        "https://nfltraderumors.co/cardinals-placing-c-jon-gaines-on-ir",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-center-jon-gaines-carted-off-with-serious-leg-injury",
+        "https://www.rotowire.com/football/headlines/hjalte-froholdt-injury-going-to-ir-654957",
+        "https://sports.yahoo.com/nfl/articles/cardinals-injury-ol-jon-gaines-153447314.html",
+        "https://legionreport.com/raiders-vs-cardinals/",
+        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-25",
+        "https://www.azcardinals.com/news/injury-report-week-16-vs-saints",
+        "https://sports.yahoo.com/nfl/articles/week-16-inactives-cardinals-164233753.html"
+      ]
+    },
+    "DET": {
+      "week16_result": "W 17-10 vs NYG (Monday Night Football, Dec 28, Ford Field). Lions now 12-3. Led 14-0, then lost three straight fumbles in a sloppy second half. Defense held NYG to 1-for-12 on third down. S Brian Branch went to hospital (concussion/neck/back) on the last play of the first half. RB Jahmyr Gibbs exited twice with a hip contusion. WR Isaac TeSlaa was benched for a team-rules violation. Amon-Ra St. Brown played through a broken rib and had 5 catches for 104 yds.",
+      "qb": {
+        "starter": "Jared Goff",
+        "backup": "unverified (no search result named the Lions' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Goff started and finished the Week 16 MNF win. No injury or practice concern found. He is playing behind backup tackles Chris Hubbard (LT) and Larry Borom (RT) on a 6-day turnaround."
+      },
+      "injuries": [
+        {
+          "player": "Penei Sewell",
+          "position": "OT",
+          "status": "IR",
+          "injury": "STILL OUT. Knee (MCL), on IR. Campbell said (about three weeks ago) he will likely miss the rest of the regular season but is on track for the playoffs. Reports also had him weighing surgery vs rehab. SI preview this week confirms he is missing for the Bears game.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/dan-campbell-reveals-lions-offensive-194830946.html"
+        },
+        {
+          "player": "Blake Miller",
+          "position": "OT",
+          "status": "Out",
+          "injury": "STILL OUT. Knee (Week 14). Campbell gave a roughly six-week timeline, team chose not to use IR. DNP and ruled out for Week 16 (report dated Dec 26). SI preview says he is missing for the Bears game as well. Rookie starting tackle.",
+          "starter": true,
+          "source": "https://www.detroitfootball.net/p/lions-provide-amon-ra-st-brown-update"
+        },
+        {
+          "player": "Devin Cochran",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Knee. Listed Questionable on the Week 16 depth chart as a backup tackle. Reports conflict (one says the knee was not as bad as feared, another quotes Campbell saying likely out for the season). Week 17 status unverified.",
+          "starter": false,
+          "source": "https://www.si.com/nfl/lions/onsi/detroit-lions-week-16-updated-depth-chart-against-giants"
+        },
+        {
+          "player": "Amon-Ra St. Brown",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Broken rib (suffered Week 15 at MIN). Limited in practice and listed Questionable for Week 16, but was active on Dec 28 and caught 5 passes for 104 yds. Said afterward he will keep playing through it. Expect another limited/questionable week on a short turnaround but he is expected to play at CHI. No Week 17 designation yet.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib"
+        },
+        {
+          "player": "Brian Branch",
+          "position": "S",
+          "status": "Doubtful",
+          "injury": "Concussion protocol plus back/neck soreness. Taken to hospital Dec 28 at halftime. Reports Dec 29 say no major back injury but he remains in protocol. Campbell: the short week 'doesn't bode well' and he could miss the Bears game even if the back is cleared. Not formally ruled out.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/dan-campbell-short-week-doesnt-061003743.html"
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Hip contusion Dec 28 vs NYG. Returned for one play then left for good. Campbell: 'a little bit of a hip contusion ... we'll see where he's at'. Would not commit to his status for CHI.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-jahmyr-gibbs-050922212.html"
+        },
+        {
+          "player": "Aidan Hutchinson",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jack Campbell",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Cade Mays",
+          "position": "C",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Malcolm Rodriguez",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Avonte Maddox",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Ben Bartch",
+          "position": "G",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jimmy Rolder",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Joe Bachie",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Thomas Harper",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Tom Kennedy",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Giovanni Manu",
+          "position": "OT",
+          "status": "NFI",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Chuck Clark",
+          "position": "S",
+          "status": "Suspended",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable). Suspension length and end date not found.",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: CLINCHED A PLAYOFF BERTH (clinched Dec 25 when CHI beat GB), division NOT clinched. DET and CHI are both 12-3 and Sunday's game at Soldier Field is being billed as the NFC North title game with the No. 2 seed also at stake. Chicago holds the head-to-head edge from a 39-35 Thanksgiving win, so Detroit must win to take the division. Detroit currently sits 5th in the NFC.",
+        "No talk of resting starters. This is a must-win for the division and Campbell is treating it that way. The question is availability, not rest.",
+        "OFFENSIVE TACKLES: both starting tackles are out (Sewell on IR with an MCL, rookie Blake Miller out with a knee) and backup Devin Cochran is hurt too. Week 16 depth chart had Chris Hubbard at LT and Larry Borom at RT with Kelvin Beachum as the swing tackle. Expect the same third/fourth-string pairing at CHI.",
+        "Short week: 6 days rest after MNF versus 9 days for Chicago (played Christmas Day). Branch (concussion), Gibbs (hip) and St. Brown (broken rib) all have less recovery time than usual.",
+        "Ball security and discipline flags from Week 16: three consecutive lost fumbles in the second half, and WR Isaac TeSlaa was benched for violating team rules (status for Week 17 not stated)."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/lions-survive-rocky-finish-beat-042342800.html",
+        "https://www.fox2detroit.com/news/lions-beat-giants-everything-dan-campbell-said-after-mnf-win",
+        "https://sports.yahoo.com/nfl/articles/dan-campbell-short-week-doesnt-061003743.html",
+        "https://www.yardbarker.com/nfl/articles/lions_brian_branch_avoids_major_back_injury_remains_in_concussion_protocol/s1_17668_44774293",
+        "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-jahmyr-gibbs-050922212.html",
+        "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+        "https://sports.yahoo.com/nfl/articles/lions-star-amon-ra-st-170013803.html",
+        "https://ballexclusives.com/amon-ra-st-brown-plays-with-broken-rib-gains-104-yards-in-lions-win/",
+        "https://sports.yahoo.com/nfl/articles/dan-campbell-reveals-lions-offensive-194830946.html",
+        "https://www.si.com/nfl/lions/onsi/detroit-lions-week-16-updated-depth-chart-against-giants",
+        "https://www.detroitfootball.net/p/lions-provide-amon-ra-st-brown-update",
+        "https://www.si.com/nfl/bears/onsi/bears-winner-take-all-showdown-lions-week-17-decided-health",
+        "https://www.teamrankings.com/nfl/matchup/lions-bears-week-17-2026/injuries",
+        "https://www.detroitlions.com/news/lions-daily-updated-nfc-playoff-picture-detroit-clinches-spot-for-3rd-time-in-4-years",
+        "https://sports.yahoo.com/nfl/articles/lions-dan-campbell-reveals-brutal-195222970.html",
+        "https://particle.news/story/lions-lose-both-starting-tackles-and-backup-forcing-immediate-offensiveline-overhaul",
+        "https://sports.yahoo.com/nfl/articles/bears-hold-off-packers-clinching-211450967.html",
+        "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/186789/nfc-playoff-picture-update-nfc-north-down-detroit-lions-chicago-bears"
+      ]
+    },
+    "CHI": {
+      "week16_result": "W 21-19 vs GB (Christmas Day, Fri Dec 25, Soldier Field). Bears now 12-3 and clinched a playoff berth. GB scored with 1:16 left but the tying 2-point try was knocked away and CHI recovered the onside kick. D'Andre Swift tied the franchise single-season rushing TD record (14). RB Kyle Monangai was carted off (MCL sprain) and G Jonah Jackson left with a back injury. Practice-squad CB Elijah Jones was targeted and drew a costly pass interference call.",
+      "qb": {
+        "starter": "Caleb Williams",
+        "backup": "unverified (no search result named the Bears' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Williams started and finished the Christmas Day win. No injury or practice concern found. 9 days rest."
+      },
+      "injuries": [
+        {
+          "player": "Kyle Monangai",
+          "position": "RB",
+          "status": "Out",
+          "injury": "Sprained MCL, carted off Dec 25 vs GB. MRI showed no ACL or meniscus damage. Expected to miss two to four weeks (early reports differed, one said ankle sprain). Key complement to D'Andre Swift.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/chicago-bears-receive-encouraging-injury-213500293.html"
+        },
+        {
+          "player": "Kyler Gordon",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Hamstring, injured in pregame warmups before Week 15 vs BUF (one outlet called it a groin). Out Week 16 vs GB. CBS lists him Doubtful for Week 17 vs DET as of Mon Dec 28. Starting nickel.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Coby Bryant",
+          "position": "S",
+          "status": "IR",
+          "injury": "STILL ON IR but in his 21-day practice window. Was a full participant last week yet was not activated and was ruled out vs GB. Window expires about Jan 5-6, so Week 17 or 18 is the activation deadline. Could be activated for DET, not confirmed.",
+          "starter": true,
+          "source": "https://www.cbssports.com/fantasy/football/news/bears-coby-bryant-remaining-on-injured-reserve/"
+        },
+        {
+          "player": "Elijah Hicks",
+          "position": "S",
+          "status": "IR",
+          "injury": "Carried as Out last week (concussion earlier). Now placed on IR ahead of the Christmas game, opening a roster spot.",
+          "starter": false,
+          "source": "https://sportscalendar.io/article/181865"
+        },
+        {
+          "player": "Dillon Thieneman",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Concussion. Returned to full practice participation Dec 23-24 but had not cleared protocol and was listed questionable for Week 16. Whether he played Dec 25 and his current protocol status are unverified. Rookie starter.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/bears-secondary-injuries-put-3-175522524.html"
+        },
+        {
+          "player": "Clark Phillips III",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee. Listed out for Week 16 vs GB. One report this week says he is expected back vs DET. Depth corner.",
+          "starter": false,
+          "source": "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-thursday-gordon-hicks-out-packers/"
+        },
+        {
+          "player": "Jaylon Johnson",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "UNVERIFIED. A Thursday Dec 24 injury-report headline lists 'Gordon, Hicks, Johnson, Phillips' as out vs GB without a first name, which may be Jaylon Johnson. A Week 17 preview assumes he plays outside opposite rookie Malik Muhammad II vs DET. Treat as uncertain until Wednesday's report.",
+          "starter": true,
+          "source": "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-thursday-gordon-hicks-out-packers/"
+        },
+        {
+          "player": "Jonah Jackson",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Back. Left Dec 25 vs GB and was replaced by Luke Newman. CBS lists him Questionable for Week 17 (updated Dec 26). Had also been managing ankle/knee issues earlier.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/"
+        },
+        {
+          "player": "Cole Kmet",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Braxton Jones",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Ozzy Trapilo",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Dayo Odeyingbo",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Devin Bush",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Dallis Flowers",
+          "position": "CB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Kentavius Street",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Nephi Sewell",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Ray-Ray McCloud III",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Ruben Hyppolite II",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Stephen Carlson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Tony Fields II",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Brittain Brown",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Zavier Scott",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: CLINCHED A PLAYOFF BERTH (Dec 25 win over GB, second straight postseason), division NOT yet clinched. CHI and DET are both 12-3. Chicago holds the head-to-head tiebreaker (won 39-35 at Detroit on Thanksgiving), so a home win Sunday clinches the NFC North. The No. 2 seed is also on the line. Kickoff Sun Jan 3, 4:25 pm ET at Soldier Field.",
+        "No talk of resting starters. Both teams are playing for the division. Chicago has the rest edge: 9 days (played Friday) versus Detroit's 6 (played Monday night).",
+        "SECONDARY is the weak point: nickel Kyler Gordon doubtful (hamstring), S Coby Bryant still on IR in his return window, S Elijah Hicks now on IR, CB Clark Phillips III coming back from a knee, rookie S Dillon Thieneman coming off a concussion. For Week 16 the Bears elevated C.J. Gardner-Johnson and CB Elijah Jones from the practice squad and Jones was picked on. One report says Tyrique Stevenson was waived (unverified, date unknown). Rookie CB Malik Muhammad II is in a starting role.",
+        "Offense: Monangai (MCL) is out, putting the full load on D'Andre Swift. LG Jonah Jackson (back) is questionable and Luke Newman would make his first full start if Jackson cannot go.",
+        "Detroit arrives with both starting tackles out, which favors Chicago's pass rush, though DE Dayo Odeyingbo is carried on IR."
+      ],
+      "sources": [
+        "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/",
+        "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html",
+        "https://www.flashscore.com/news/nfl-2026-christmas-bears-packers-recap/hIXjZK6D/",
+        "https://detroitsportsnation.com/chicago-bears-kyle-monangai-injury-detroit-lions/ddrysdale/detroit-lions/12/25/2026/518628/",
+        "https://sports.yahoo.com/nfl/articles/chicago-bears-receive-encouraging-injury-213500293.html",
+        "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/",
+        "https://sports.yahoo.com/nfl/articles/bears-secondary-injuries-put-3-175522524.html",
+        "https://atozsports.com/nfl/chicago-bears-news/bears-3-major-questions-week-17-lions-nfc-north-title-game/",
+        "https://atozsports.com/nfl/chicago-bears-news/bears-lions-nfc-north-title-game-week-17-injury-rest-advantages/",
+        "https://www.cbssports.com/fantasy/football/news/bears-coby-bryant-remaining-on-injured-reserve/",
+        "https://sportscalendar.io/article/181865",
+        "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-thursday-gordon-hicks-out-packers/",
+        "https://sports.yahoo.com/nfl/articles/packers-vs-bears-chicago-makes-024808157.html",
+        "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/bears-lions-2/4033843/",
+        "https://heavy.com/sports/nfl/chicago-bears/tyrique-stevenson-kyler-gordon-injuries-lions/",
+        "https://www.newsminimalist.com/articles/bears-clinch-playoff-berth-but-face-injury-questions-before-lions-showdown-3c79173e",
+        "https://www.si.com/nfl/bears/onsi/bears-winner-take-all-showdown-lions-week-17-decided-health"
+      ]
+    },
+    "PHI": {
+      "week16_result": "L 13-17 vs HOU (Thursday Night Football, Christmas Eve Dec 24, heavy rain). Eagles now 4-11. Tanner McKee 14/26, 119 yds, sacked 3 times, and his last-gasp end-zone throw was batted down. Houston won it on a 29-yd TD with 0:46 left. Tank Bigsby (back from IR) started at RB: 12 carries, 69 yds, TD. LB Jeremiah Trotter Jr. was carted off with a knee injury (ESPN sources: torn ACL). DT Moro Ojomo left with a groin injury but returned.",
+      "qb": {
+        "starter": "Tanner McKee",
+        "backup": "Cole Payton (rookie)",
+        "changed_from_week16": false,
+        "notes": "SCHEDULE FILE IS WRONG: it lists Joe Milton III, but Milton is on IR with a high ankle sprain (hurt in the 3rd quarter of Week 15 at SEA) and the Inquirer (Dec 23) reports he will miss the final three games. Jalen Hurts is also on IR for the season with blood clots (calf, later lungs). McKee started Week 16 and Sirianni said Mon Dec 28 that McKee starts Week 17 at SF, while leaving the door open to packages for rookie Cole Payton (Particle report, corroborated by NBC Sports and SI previews listing McKee). Not a change from Week 16, but a change from the schedule file. McKee is effectively the third starter of the season."
+      },
+      "injuries": [
+        {
+          "player": "Joe Milton III",
+          "position": "QB",
+          "status": "IR",
+          "injury": "High ankle sprain (Week 15 at SEA). On IR, no surgery needed but out for the final three games per Inquirer Dec 23. Season over.",
+          "starter": true,
+          "source": "https://www.inquirer.com/eagles/joe-milton-out-season-high-ankle-sprain-20261223.html"
+        },
+        {
+          "player": "Jalen Hurts",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Blood clots (found in calf, then lungs). On IR, done for the season. Agent reports positive progress. Long-standing absence, not new this week.",
+          "starter": true,
+          "source": "https://nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+        },
+        {
+          "player": "Saquon Barkley",
+          "position": "RB",
+          "status": "IR",
+          "injury": "On injured reserve per ESPN, SI and Yahoo trackers. ESPN injury page indicates the placement came this week. One table lists a neck injury. Exact date and injury detail not confirmed in snippets. Tank Bigsby is the lead back.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Jeremiah Trotter Jr.",
+          "position": "LB",
+          "status": "Out",
+          "injury": "Knee, carted off Dec 24 vs HOU. ESPN sources say torn ACL (other outlets only say knee). Eagles list him out. IR placement expected but not confirmed.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury"
+        },
+        {
+          "player": "Zack Baun",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Back. On IR since before Week 11. Practice window has not been opened (SI/Yahoo this week).",
+          "starter": true,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Lane Johnson",
+          "position": "OT",
+          "status": "Out",
+          "injury": "STILL OUT. Carried on IR last week. Yahoo tracker (Dec 25) shows 'Out (Personal)' and the Statz/Legion Week 17 pages also list him out. Whether he is formally on IR or on the active roster is unverified, but he is not expected to play.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/philadelphia/injuries/"
+        },
+        {
+          "player": "Riq Woolen",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Quad. Upgraded to limited practice Dec 23 and listed questionable. Week 16 participation and Week 17 status unverified.",
+          "starter": true,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Will Shipley",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Jonathan Jones",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Darius Cooper",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Moro Ojomo",
+          "position": "DT",
+          "status": "Probable",
+          "injury": "Groin. Left in the first quarter Dec 24 vs HOU, returned before halftime and finished with 3 tackles and a QB hit. 10 days rest.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/recap/_/gameId/401873140"
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "RETURNED / ACTIVATED. Carried on IR last week (missed eight games). Started Week 16 vs HOU: 12 carries, 69 yds, 19-yd TD. Lead back with Barkley on IR.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/recap/_/gameId/401873140"
+        },
+        {
+          "player": "Dontayvion Wicks",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. On IR with a foot injury.",
+          "starter": false,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Jonathan Greenard",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "STILL OUT. On IR with an ankle injury.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Jalyx Hunt",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "STILL OUT. On IR with a hand injury.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+        },
+        {
+          "player": "Byron Young",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Listed on IR in SI/Yahoo breakdown. Placement date and injury not found (may predate Dec 22).",
+          "starter": false,
+          "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5"
+        },
+        {
+          "player": "Johnny Wilson",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Andre' Sam",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Tucker Large",
+          "position": "DB",
+          "status": "NFI",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED (4-11). CBS/ESPN coverage of the Milton injury already described the Eagles as eliminated before Week 16.",
+        "No explicit Sirianni quote about resting or shutting down starters was found. The practical effect is the same, though: Hurts, Milton, Barkley, Lane Johnson, Baun, Greenard and Hunt are all unavailable, and Sirianni says rookie QB Cole Payton could get packages.",
+        "Long trip and a mismatch: cross-country to face 13-2 SF, which is still chasing the No. 1 seed. One preview lists SF as a 17.5-point favorite and ranks the Eagles' defense 27th in EPA/play. 10 days rest after the Thursday game.",
+        "Offense has scored 13 in McKee's one start (119 passing yards in the rain). Bigsby is the lead back with Barkley on IR.",
+        "Kickoff time conflicts across sources (Sun Jan 3 at 8:20 pm ET on some pages, 4:25 pm ET on another). Confirm from the schedule file."
+      ],
+      "sources": [
+        "https://www.inquirer.com/eagles/joe-milton-out-season-high-ankle-sprain-20261223.html",
+        "https://particle.news/story/sirianni-names-tanner-mckee-week-17-starter-but-keeps-door-open-for-rookie-cole-payton",
+        "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+        "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+        "https://www.espn.com/nfl/recap/_/gameId/401873140",
+        "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13",
+        "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5",
+        "https://sports.yahoo.com/nfl/articles/breaking-down-eagles-pre-week-160004528.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+        "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles",
+        "https://sports.yahoo.com/nfl/teams/philadelphia/injuries/",
+        "https://legionreport.com/eagles-vs-49ers/",
+        "https://www.si.com/betting/eagles-vs-49ers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
+        "https://statz.ai/nfl/games/1110/eagles-at-49ers/injuries"
+      ]
+    },
+    "SF": {
+      "week16_result": "L 9-20 at KC (Sun Dec 27, Arrowhead). Snapped a seven-game win streak, 49ers now 13-2. Brock Purdy turned it over three times (INT by Drue Tranquill, late strip-sack fumble by Ashton Gillotte). WRs Mike Evans and Deebo Samuel, G Dominick Puni and CB Deommodore Lenoir were all inactive. Rookie DE Romello Height sprained an MCL and DE Mykel Williams reported concussion symptoms Monday.",
+      "qb": {
+        "starter": "Brock Purdy",
+        "backup": "unverified (no search result named the 49ers' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Purdy started and finished the Week 16 loss at KC (3 turnovers, sacked late). No injury or practice concern found for him. He was missing his top two wide receivers and his right guard in that game."
+      },
+      "injuries": [
+        {
+          "player": "Mike Evans",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Achilles (left). Out Week 16 at KC, did not practice last week. Shanahan Mon Dec 28 would not rule him out for PHI and has said the left Achilles is not as serious as the earlier right-side issue.",
+          "starter": true,
+          "source": "https://rotowire.com/football/headlines/deebo-samuel-injury-status-for-week-17-uncertain-655763"
+        },
+        {
+          "player": "Deebo Samuel",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Shoulder. Out Week 16 at KC, did not practice last week. Shanahan Dec 28 would not rule him out. Rotowire: status for Week 17 uncertain.",
+          "starter": true,
+          "source": "https://rotowire.com/football/headlines/deebo-samuel-injury-status-for-week-17-uncertain-655763"
+        },
+        {
+          "player": "Dominick Puni",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Knee. Out Week 16 at KC, no practice last week. Shanahan Dec 28 kept him in play for PHI.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
+        },
+        {
+          "player": "Deommodore Lenoir",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee. Out Week 16 at KC. Shanahan Dec 28: of the four who sat, he has the best chance to practice early this week, but a return is not guaranteed.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
+        },
+        {
+          "player": "Romello Height",
+          "position": "DE",
+          "status": "Out",
+          "injury": "MCL sprain Dec 27 at KC. Shanahan Dec 28: will miss the final two regular-season games. Rookie edge rusher.",
+          "starter": false,
+          "source": "https://sfchronicle.com/sports/49ers/article/49ers-dl-romello-height-sprains-mcl-mykel-22600490.php"
+        },
+        {
+          "player": "Mykel Williams",
+          "position": "DE",
+          "status": "Questionable",
+          "injury": "Concussion protocol. Symptoms appeared Mon Dec 28 after the KC game (Shanahan).",
+          "starter": true,
+          "source": "https://sfchronicle.com/sports/49ers/article/49ers-dl-romello-height-sprains-mcl-mykel-22600490.php"
+        },
+        {
+          "player": "Ricky Pearsall",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Season-ending surgery to repair the PCL in his right knee.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/sf/san-francisco-49ers"
+        },
+        {
+          "player": "Christian Kirk",
+          "position": "WR",
+          "status": "IR",
+          "injury": "STILL OUT. Knee, underwent meniscus surgery (announced on his Instagram). No return window found.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/sf/san-francisco-49ers"
+        },
+        {
+          "player": "Colton McKivitz",
+          "position": "OT",
+          "status": "IR",
+          "injury": "STILL OUT. Ankle, on IR. No return window found.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/san-francisco/injuries/"
+        },
+        {
+          "player": "De'Zhaun Stribling",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN. Shanahan gave an update on him Dec 28 (49ersWebzone headline) but the content was not in the snippet. Carried IR status retained.",
+          "starter": false,
+          "source": "https://www.49erswebzone.com/articles/206607-updates-shanahan-romello-williams-stribling/"
+        },
+        {
+          "player": "Malik Mustapha",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Alfred Collins",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "CJ West",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Gracen Halton",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: CLINCHED (13-2, NFC West champions per one report, described by NFL.com as the top-seeded team), but the NFC No. 1 seed is NOT yet locked. Win out (vs PHI, at ARI) and they are the No. 1 seed regardless of DET/CHI. This week they can only clinch the top seed with a win AND a Lions-Bears tie (PFT). So this game matters.",
+        "RESTING STARTERS: Shanahan has said he will not consider resting players unless there is nothing left to play for, but anyone with a legitimate injury will sit. That makes Evans, Samuel, Puni and Lenoir genuine game-time questions rather than automatic returns against a 4-11 opponent. Rest becomes a real possibility in Week 18 at ARI only if the top seed is settled.",
+        "Defensive line is thin: Height (MCL) out two games, Mykel Williams in concussion protocol, and DTs Alfred Collins, CJ West and Gracen Halton carried on IR.",
+        "Offense scored 9 at KC without Evans and Samuel, with Pearsall and Kirk already on IR. Expect volume to funnel to Christian McCaffrey and George Kittle (both appear healthy and playing). No current concern found for Trent Williams.",
+        "Home game vs a 4-11 Eagles team on its third QB. One preview has SF favored by 17.5."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/recap/_/gameId/401873153",
+        "https://www.foxsports.com/nfl/week-16-san-francisco-49ers-vs-kansas-city-chiefs-dec-27-2026-game-boxscore-11127",
+        "https://nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+        "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+        "https://www.49erswebzone.com/articles/206607-updates-shanahan-romello-williams-stribling/",
+        "https://www.49erswebzone.com/articles/206353-injury-updates-shanahan-shares-samuel/",
+        "https://sfchronicle.com/sports/49ers/article/49ers-dl-romello-height-sprains-mcl-mykel-22600490.php",
+        "https://rotowire.com/football/headlines/deebo-samuel-injury-status-for-week-17-uncertain-655763",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+        "https://heavy.com/sports/nfl/san-francisco-49ers/49ers-loss-to-chiefs-no-1-seed-nfc/",
+        "https://www.sfchronicle.com/sports/49ers/article/nfc-s-top-seed-not-earned-49ers-can-t-22596864.php",
+        "https://www.espn.com/nfl/team/injuries/_/name/sf/san-francisco-49ers",
+        "https://sports.yahoo.com/nfl/teams/san-francisco/injuries/",
+        "https://www.49erswebzone.com/articles/206630-49ers-defensive-concerns-against-eagles/",
+        "https://sports.yahoo.com/nfl/articles/49ers-notable-injury-news-key-155435476.html",
+        "https://nfcwest.co/article/post-49ers-expect-romello-height-to-miss-time-with-mcl-sprain",
+        "https://futurepositive.org/kyle-shanahan-sets-sights-on-no-1-seed-after-49ers-clinch-nfc-west-title"
+      ]
+    },
+    "HOU": {
+      "week16_result": "W 17-13 at PHI (Thursday Night Football, Christmas Eve Dec 24, heavy rain). Snapped a three-game skid, Texans now 6-9. C.J. Stroud 16/28 for a season-low 114 yds, 2 TD, 0 INT. He had only about 60 yds before the final drive, then hit Marvin Harrison Jr. for a 29-yd TD with 0:46 left. Stroud tweaked an ankle in the 4th quarter (taped on the sideline) and stayed in. WR Tank Dell was inactive (abdomen). RB Woody Marks was questionable to return with an ankle injury.",
+      "qb": {
+        "starter": "C.J. Stroud",
+        "backup": "unverified (no search result named the Texans' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct as far as found. Stroud started and finished Week 16 and threw the game-winning TD after tweaking an ankle in the 4th quarter (taped, did not leave). No report of him being limited or in doubt for GB, and he has 11 days between games. He also dealt with an ankle issue earlier in December (full practice by Dec 2). No Week 17 practice report has been issued yet (Monday game), so his designation is unverified. No DeMeco Ryans comment on his status was found."
+      },
+      "injuries": [
+        {
+          "player": "C.J. Stroud",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Ankle tweak in the 4th quarter Dec 24 at PHI. Taped on the sideline, stayed in and threw the winning TD. 11 days rest. No Week 17 practice report yet. Expected to start.",
+          "starter": true,
+          "source": "https://www.thescore.com/news/3692663/texans-c-j-stroud-two-td-strikes-in-win"
+        },
+        {
+          "player": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Abdomen. Inactive Week 16 at PHI after limited practices. Trackers conflict for Week 17 (Yahoo lists Out, Texans-report-based pages list Questionable). Starter flag is an estimate.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/injuries/_/name/hou/houston-texans"
+        },
+        {
+          "player": "Woody Marks",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Ankle. Questionable to return during the Dec 24 game at PHI. No follow-up found. Lead back with David Montgomery carried on IR. Week 17 status unverified.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/recap/_/gameId/401873140"
+        },
+        {
+          "player": "Ed Ingram",
+          "position": "G",
+          "status": "Out",
+          "injury": "STILL OUT per trackers. Ankle, has missed two straight games and is listed out since Dec 18. Week 17 report not yet issued, so this is the carried designation and he could return with 11 days rest.",
+          "starter": true,
+          "source": "https://legionreport.com/texans-vs-packers/"
+        },
+        {
+          "player": "Azeez Al-Shaair",
+          "position": "LB",
+          "status": "IR",
+          "injury": "STILL OUT. Groin surgery, sidelined for the rest of the regular season (Aaron Wilson, KPRC 2). Yahoo tracker dated Dec 27.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/houston/injuries/"
+        },
+        {
+          "player": "David Montgomery",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jayden Higgins",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jaylin Noel",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Henry To'oTo'o",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "E.J. Speed",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Blake Fisher",
+          "position": "OT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "M.J. Stewart",
+          "position": "S",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Dominique Robinson",
+          "position": "DE",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Jake Hummel",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "K.C. Ossai",
+          "position": "LB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "James Neal III",
+          "position": "OL",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "British Brooks",
+          "position": "FB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED (6-9). Reports say Houston has been out of the playoff race for a while. Remaining games: at GB (Mon Jan 4, 8:15 pm ET), then vs TEN.",
+        "No coach comments about resting starters were found. SI reports DeMeco Ryans' job is considered safe and that Ryans and Stroud remain in ownership's plans, so no lame-duck dynamic. Shutdown risk for banged-up veterans still exists for an eliminated team.",
+        "Offense is limited: 114 passing yards in Week 16 (weather-affected), WRs Higgins and Noel carried on IR, Dell hurt, RG Ed Ingram out. Stroud took eight sacks in one game earlier in December. Marvin Harrison Jr. (now a Texan) and Nico Collins are the main targets.",
+        "Linebacker corps is gutted: Al-Shaair (groin surgery), To'oTo'o, Speed, Hummel and Ossai all on IR.",
+        "11 days rest. Cold-weather Monday night road game at Lambeau. GB is a 3.5-point favorite. Green Bay could be eliminated on Sunday before kickoff (if SEA wins or ties at CAR), which would change the motivation on both sides."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/recap/_/gameId/401873140",
+        "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+        "https://www.thescore.com/news/3692663/texans-c-j-stroud-two-td-strikes-in-win",
+        "https://www.xfnfootball.com/news/texans-eagles-thursday-night-football-recap-texans-17-eagles-13/",
+        "https://www.nfl.com/news/texans-eagles-on-thursday-night-football-what-we-learned-from-houston-s-17-13-win",
+        "https://legionreport.com/texans-vs-packers/",
+        "https://sports.yahoo.com/nfl/teams/houston/injuries/",
+        "https://www.espn.com/nfl/team/injuries/_/name/hou/houston-texans",
+        "https://www.yardbarker.com/nfl/articles/packers_favored_by_35_over_texans_on_monday_night_as_green_bay_fights_to_stay_alive/s1_17615_44774419",
+        "https://www.si.com/nfl/texans/onsi/texans-demeco-ryans-gets-encouraging-update-on-his-job-security",
+        "https://www.espn.com/nfl/game/_/gameId/401873171/texans-packers",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/c-j-stroud-ankle-practicing-in-full-for-week-13"
+      ]
+    },
+    "GB": {
+      "week16_result": "L 19-21 at CHI (Christmas Day, Fri Dec 25, Soldier Field). Packers now 8-7. Jordan Love hit Savion Williams (6 catches, 105 yds) for a 14-yd TD with 1:16 left but the tying 2-point try was broken up and the onside kick failed. Love was sacked on back-to-back plays deep in Chicago territory earlier. RG Kevin Zeitler left with a quadriceps injury.",
+      "qb": {
+        "starter": "Jordan Love",
+        "backup": "unverified (no search result named the Packers' No. 2 QB)",
+        "changed_from_week16": false,
+        "notes": "Schedule file is correct. Love started and finished the Christmas Day loss (NFL.com lists him at 4,147 passing yards on the season). No injury or practice concern found. 10 days rest. One caveat: if Seattle wins or ties on Sunday, Green Bay is eliminated before Monday's kickoff, and no comment from Matt LaFleur was found on whether Love and other starters would still play a full game in that case."
+      },
+      "injuries": [
+        {
+          "player": "Kevin Zeitler",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Quadriceps, left the Dec 25 game at CHI. Matt LaFleur gave him a 50-50 chance to play vs HOU. CBS lists Questionable (updated Dec 26).",
+          "starter": true,
+          "source": "https://athlonsports.com/nfl/green-bay-packers/green-bay-packers-offensive-line-kevin-zeitler-injury-update-houston-texans"
+        },
+        {
+          "player": "Brandon Cisse",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Ankle. Out Week 16. LaFleur indicated he is unlikely to return in Week 17 ('we'll see where he's at by the end of the week'). CBS lists Questionable as of Dec 28 and Legion Report lists him out. Rookie starter.",
+          "starter": true,
+          "source": "https://heavy.com/sports/nfl/green-bay-packers/brandon-cisse-injury-update-matt-lafleur-return/"
+        },
+        {
+          "player": "Kamal Hadden",
+          "position": "CB",
+          "status": "Out",
+          "injury": "Hamstring. Listed out on the Week 17 page of one tracker. Depth corner.",
+          "starter": false,
+          "source": "https://legionreport.com/texans-vs-packers/"
+        },
+        {
+          "player": "Micah Parsons",
+          "position": "DE",
+          "status": "Probable",
+          "injury": "Knee listed on the Dec 23 report but he was a full participant Dec 22-23. Not on IR. No new concern found.",
+          "starter": true,
+          "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
+        },
+        {
+          "player": "Tucker Kraft",
+          "position": "TE",
+          "status": "IR",
+          "injury": "STILL OUT. Knee (MCL). Placed on IR Dec 16, so not eligible to return in the regular season's remaining weeks.",
+          "starter": true,
+          "source": "https://www.cbssports.com/nfl/teams/gb/green-bay-packers/injuries/"
+        },
+        {
+          "player": "Edgerrin Cooper",
+          "position": "LB",
+          "status": "IR",
+          "injury": "STILL OUT. On IR since Oct 6. No return designation found.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-pagckers"
+        },
+        {
+          "player": "Warren Brinson",
+          "position": "DT",
+          "status": "IR",
+          "injury": "STILL ON IR but designated to return Dec 16 and inside his 21-day practice window (per the Dec 23 report). No activation found. Could be activated for HOU.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-pagckers"
+        },
+        {
+          "player": "Collin Oliver",
+          "position": "DE",
+          "status": "IR",
+          "injury": "Not on last week's carried list. Designated to return Dec 9 and a full practice participant Dec 23, but still on IR. His 21-day window expires about Dec 30, so a decision is due this week.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-pagckers"
+        },
+        {
+          "player": "Jayden Reed",
+          "position": "WR",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Javon Hargrave",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": true,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Karl Brooks",
+          "position": "DT",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Chris Brooks",
+          "position": "RB",
+          "status": "IR",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        },
+        {
+          "player": "Luke Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
+          "starter": false,
+          "source": "carried from Week 16 list - no new source found"
+        }
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: STILL ALIVE BUT ON THE BRINK (8-7, ninth in the NFC, NFL.com gives about 6 percent). Green Bay is eliminated with a loss or tie vs HOU, OR if Seattle wins or ties at Carolina on Sunday. It cannot clinch in Week 17. It needs to win out and have Seattle lose to CAR this week and to LA in Week 18.",
+        "KEY TIMING RISK: Seattle plays Sunday, Green Bay plays Monday night. If SEA wins or ties, the Packers take the field already eliminated, which would change motivation and could lead to resting hurt players (Zeitler, Cisse) or more. If SEA loses, it is a must-win at Lambeau.",
+        "No coach comments about resting starters were found. LaFleur's injury comments (Zeitler 50-50, Cisse unlikely) were framed around trying to win.",
+        "Injuries cluster at guard and corner: RG Zeitler 50-50, CBs Cisse and Hadden hurt. On offense TE Tucker Kraft and WR Jayden Reed are on IR and rookie WR Savion Williams has emerged (105 yds in Week 16). DL Jonathan Ford and OL Jacob Monk were activated from IR on Dec 12.",
+        "Home Monday night game, Jan 4, 8:15 pm ET at Lambeau, 10 days rest. GB favored by 3.5 over a 6-9 eliminated Texans team."
+      ],
+      "sources": [
+        "https://acmepackingcompany.com/green-bay-packers-scores-results/91531/packers-vs-bears-final-score-late-rally-falls-just-short-21-19-jordan-love-savion-williams",
+        "https://www.packers.com/news/game-recap-5-takeaways-from-packers-loss-to-bears-on-christmas-week-16-2026",
+        "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/",
+        "https://athlonsports.com/nfl/green-bay-packers/green-bay-packers-offensive-line-kevin-zeitler-injury-update-houston-texans",
+        "https://sports.yahoo.com/nfl/articles/green-bay-packers-matt-lafleur-163259304.html",
+        "https://heavy.com/sports/nfl/green-bay-packers/brandon-cisse-injury-update-matt-lafleur-return/",
+        "https://sports.yahoo.com/nfl/articles/packers-hope-injured-starter-203044413.html",
+        "https://www.cbssports.com/nfl/teams/gb/green-bay-packers/injuries/",
+        "https://legionreport.com/texans-vs-packers/",
+        "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-pagckers",
+        "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+        "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-all-7-remaining-playoff-spots-can-be-clinched-bills-can-lock-down-afcs-no-1-seed-171327006.html",
+        "https://bleacherreport.com/articles/25550120-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-17",
+        "https://www.yardbarker.com/nfl/articles/packers_slim_playoff_hopes_run_into_quirky_and_heartbreaking_detail_that_makes_the_necessary_math_nearly_impossible/s1_17313_44773821",
+        "https://www.yardbarker.com/nfl/articles/packers_favored_by_35_over_texans_on_monday_night_as_green_bay_fights_to_stay_alive/s1_17615_44774419",
+        "https://www.nfl.com/games/texans-at-packers-2026-reg-17"
+      ]
+    }
+  }
+}
