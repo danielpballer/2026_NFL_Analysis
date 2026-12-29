@@ -1,0 +1,412 @@
+{
+  "collected_on": "2026-12-29",
+  "search_calls_used": 40,
+  "unverified": [
+    "CONVENTION: injury entries whose text starts with 'CARRYOVER (not re-verified)' are players from the Week 16 absent list for whom no activation, return-to-practice or other news surfaced in 40 searches. They are presumed still on IR/PUP/NFI. Their starter flags are my best guess and should not override the prior file.",
+    "No official Week 17 practice-participation report was found for any of the eight teams. Saturday teams (WAS, JAX, KC, LAC) only had coach comments from Mon Dec 28 / Tue Dec 29. Sunday teams (NYG, DAL, BUF, MIA) do not issue a first report until Wed Dec 30. Questionable tags below from CBS/ESPN/SI team injury pages are aggregator listings, not official game designations.",
+    "WAS Jayden Daniels: no source says he was hurt or left the Week 16 game (he threw the go-ahead TD with 6:25 left, Quinn called him 'efficient' and gave him a game ball). His Week 17 practice status was not directly found. He was not among the players Quinn said would sit out Tuesday. Exact Week 16 attempt count not found.",
+    "KC Patrick Mahomes: Week 17 practice status not found. Last confirmed status is no injury designation for Week 16 and a full game played vs SF.",
+    "LAC Justin Herbert: no Week 17 report found. 'Remains in concussion protocol' items that surface in search are from Weeks 12-13 (late Nov) and are stale. He played all of Week 16.",
+    "JAX Trevor Lawrence: no Week 17 practice status found. Coen gave no injury updates Monday.",
+    "Backup QBs not verified for NYG (behind Winston), DAL, WAS, JAX, KC, BUF. Only MIA (Brady Cook) and LAC (DJ Uiagalelei, who started when Herbert was out in Week 12) are sourced.",
+    "DAL Dak Prescott: expected to start, but no 2026 Week 17 coach statement on his playing time was found. One preview says playing time for Prescott, Lamb, Pickens and Quinnen Williams is 'worth watching'.",
+    "NYG J.J. McCarthy: fractured right thumb confirmed by multiple outlets, but IR placement and surgery decision not confirmed as of Dec 29.",
+    "MIA Malik Willis: season-ending surgery confirmed, formal IR placement not confirmed.",
+    "DAL Luke Schoonmaker: outlets conflict on whether the IR move was already made Monday. DAL Shavon Revel Jr.: outlets conflict on injury detail (dislocated/fractured ankle vs knee vs finger), majority say ankle surgery and season over.",
+    "DAL Jalen Thompson (hamstring), Jonathan Bullard (calf) left the Week 16 game and a safety named Hooker (first name inferred as Malik) was inactive with back spasms. Search summary flagged these details as conflicting. Week 17 status unknown.",
+    "JAX Travis Hunter: body part conflicts (thumb per NFL.com Week 16 report and CBS, wrist per Black and Teal). Whether he played Week 16 conflicts (Yahoo headline says 'remains out', NFL.com listed questionable).",
+    "Week 16 report holdovers with unknown Week 17 status: WAS LB Frankie Luvu (ankle/hand, questionable Wk16), JAX G Daniel Faalele (ankle, questionable Wk16), JAX RB LeQuint Allen (shoulder, out Wk16).",
+    "KC: an unreliable aggregator snapshot (statz.ai, wrong records) showed G Trey Smith and DT Peter Woods as questionable. Not corroborated, not listed below.",
+    "LAC: an undated aggregator note says the Chargers placed a player named Ingold on IR (shoulder). Date not confirmed, not listed below.",
+    "NYG kicker: Ben Sauls was elevated from the practice squad Dec 28 for the Lions game, which implies the regular kicker is unavailable. Details and Week 17 kicker not verified.",
+    "No coach comments about resting starters found for JAX, KC, LAC, NYG, WAS, MIA. Only BUF (will play starters) is sourced. DAL: Schottenheimer 'has not indicated' he will rest starters (pre-Week 16 article).",
+    "BUF at MIA location: one Yardbarker item describes the Bills as home, all other sources say at Miami on Sun Jan 3, 1 p.m. ET."
+  ],
+  "teams": {
+    "NYG": {
+      "week16_result": "Lost 17-10 at Detroit on Monday night Dec 28. Offense went 1-for-12 on third down. J.J. McCarthy (16-of-29, 182 yds, 1 TD, 1 INT, 4 sacks) fractured his right thumb on a follow-through with about 35 seconds left and Jameis Winston took the final three snaps.",
+      "qb": {
+        "starter": "Jameis Winston",
+        "backup": "Unverified (Jaxson Dart is on IR with a knee injury and J.J. McCarthy is out)",
+        "changed_from_week16": true,
+        "notes": "Schedule file is WRONG for NYG: McCarthy has a fractured right thumb (X-ray in Detroit, diagnosed Monday, may need surgery) and is out for Week 17 'and likely beyond' per ESPN/NFL Network/SI/CBS. Rapoport and CBS report Winston starts at Dallas. Winston went 2-1-1 in four starts after Dart's Week 2 knee injury, then was benched after a loss to the Saints before the Giants traded for McCarthy (2027 fifth-round pick to Minnesota). Harbaugh said Dec 23 it would be a 'stretch' for Dart to return even in the postseason."
+      },
+      "injuries": [
+        {"player": "J.J. McCarthy", "position": "QB", "status": "Out", "injury": "Fractured right (throwing) thumb suffered late in Dec 28 loss at Detroit. Will miss Week 17 and likely beyond, surgery possible. IR move not yet confirmed.", "starter": true, "source": "https://www.si.com/nfl/jj-mccarthy-injury-update-giants-qb-has-fractured-thumb"},
+        {"player": "Jaxson Dart", "position": "QB", "status": "IR", "injury": "Knee, out since Week 2. Harbaugh on Dec 23 called a return a 'stretch'. Not on the Week 16 carry list but relevant to QB depth.", "starter": false, "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/harbaugh-a-stretch-for-dart-knee-ir-to-return"},
+        {"player": "Paulson Adebo", "position": "CB", "status": "Questionable", "injury": "Shoulder. Did not practice Dec 23 and was ruled out for Week 16 at Detroit. Week 17 status not yet reported.", "starter": true, "source": "https://www.espn.com/nfl/team/injuries/_/name/nyg/new-york-giants"},
+        {"player": "Deonte Banks", "position": "CB", "status": "Questionable", "injury": "Concussion. Did not practice Dec 23 and was ruled out for Week 16 at Detroit (rookie Colton Hood started). Week 17 status not yet reported. Starter role not verified.", "starter": false, "source": "https://www.espn.com/nfl/team/injuries/_/name/nyg/new-york-giants"},
+        {"player": "Brian Burns", "position": "OLB", "status": "IR", "injury": "Torn ACL and lateral meniscus, on IR since Sept 29. Out for the season (target is 2027 opener). STILL OUT.", "starter": true, "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-put-brian-burns-on-ir-sign-wr-charlie-jones-off-practice-squad"},
+        {"player": "Greg Newsome II", "position": "CB", "status": "IR", "injury": "High ankle sprain. Eligible to be activated but had not been as of Dec 23-24. No activation found since. STILL OUT as far as known.", "starter": true, "source": "https://bigblueinteractive.com/2026/12/23/new-york-giants-activate-korie-black-off-of-injured-reserve/"},
+        {"player": "Korie Black", "position": "CB", "status": "Probable", "injury": "ACTIVATED from IR on Dec 23 (groin, had been on IR all season). Remove from absent list. Whether he played Week 16 not verified.", "starter": false, "source": "https://bigblueinteractive.com/2026/12/23/new-york-giants-activate-korie-black-off-of-injured-reserve/"},
+        {"player": "Tremaine Edmunds", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Roy Robertson-Harris", "position": "DL", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Calvin Austin III", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Braxton Berrios", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Gunner Olszewski", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Jarrick Bernard-Converse", "position": "DB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: not clinched, still fighting. Giants are 8-6-1 and lead the NFC East by one game over Washington (7-7-1) with two to play. They clinch the division with a win at Dallas if Washington loses or ties at Jacksonville on Saturday (a Giants tie plus a Washington loss also clinches). ESPN division odds fell from 90% to 86% after the Lions loss. No talk of resting starters.",
+        "QB change on a short week: Monday night road game in Detroit, then Sunday 1 p.m. ET at Dallas (6 days rest, back-to-back road games). Winston gets a full practice week as the starter.",
+        "Secondary was thin at Detroit: CBs Paulson Adebo (shoulder) and Deonte Banks (concussion) were both out and Greg Newsome II is still on IR, so rookie Colton Hood started. CB Jarvis Brownlee Jr. was elevated from the practice squad Dec 28.",
+        "Kicker flag: K Ben Sauls was elevated from the practice squad Dec 28, implying the regular kicker was unavailable (details unverified). DT Dean Lowry left the practice squad for Pittsburgh on Dec 24.",
+        "Head coach is John Harbaugh. Opponent Dallas may be without CeeDee Lamb (concussion protocol)."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/j-j-mccarthy-departs-late-in-nail-biter-loss",
+        "https://www.fantasypros.com/nfl/news/629961/jj-mccarthy-tosses-touchdown-week-16-loss-to-lions.php",
+        "https://www.si.com/nfl/jj-mccarthy-injury-update-giants-qb-has-fractured-thumb",
+        "https://www.cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys/",
+        "https://www.foxsports.com/stories/nfl/giants-j-j-mccarthy-thumb-injury-update",
+        "https://athlonsports.com/nfl/jj-mccarthy-injury-fractured-thumb-giants-jameis-winston",
+        "https://amp.nfl.com/news/giants-qb-j-j-mccarthy-exits-late-in-monday-night-loss-to-lions-with-unspecified-hand-injury",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/harbaugh-a-stretch-for-dart-knee-ir-to-return",
+        "https://bigblueinteractive.com/2026/12/23/new-york-giants-activate-korie-black-off-of-injured-reserve/",
+        "https://www.espn.com/nfl/team/transactions/_/name/nyg/new-york-giants",
+        "https://giants.com/news/dallas-cowboys-week-17-nfl-playoff-scenarios-jj-mccarthy-injury-report-jameis-winston",
+        "https://bvmsports.com/2026/12/29/week-17-tracker-giants-roster-moves-elevations-and-news/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-put-brian-burns-on-ir-sign-wr-charlie-jones-off-practice-squad",
+        "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026",
+        "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+      ]
+    },
+    "DAL": {
+      "week16_result": "Lost 30-24 at home to Jacksonville on Sunday night Dec 27, the fourth straight loss (now 5-10). Costly game physically: CeeDee Lamb concussion, CB Shavon Revel Jr. season-ending ankle injury, TE Luke Schoonmaker high-ankle sprain.",
+      "qb": {
+        "starter": "Dak Prescott",
+        "backup": "Unverified",
+        "changed_from_week16": false,
+        "notes": "Prescott had no injury designation for Week 16 and played the whole game. He took a hit vs Jacksonville, did not get X-rays and said he was fine (bruise). No 2026 statement found that he will sit or be limited. Dallas is eliminated, so his playing time is a watch item but nothing is announced."
+      },
+      "injuries": [
+        {"player": "CeeDee Lamb", "position": "WR", "status": "Questionable", "injury": "Concussion late in Dec 27 loss to Jacksonville. Schottenheimer confirmed Dec 28 he is in the concussion protocol and must clear it (full practice by the weekend) to play. Jerry Jones said he will be 'fine'. Outlets speculate Dallas could shut him down.", "starter": true, "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schottenheimer-ceedee-lamb-in-concussion-protocol"},
+        {"player": "Shavon Revel Jr.", "position": "CB", "status": "Out", "injury": "Dislocated and fractured ankle in Dec 27 loss, surgery scheduled per Schottenheimer, season over. IR move expected (one outlet says knee, majority say ankle).", "starter": true, "source": "https://www.dallasnews.com/sports/cowboys/article/cowboys-injury-updates-ceedee-lamb-shavon-revel-22600431.php"},
+        {"player": "Luke Schoonmaker", "position": "TE", "status": "Out", "injury": "High-ankle sprain Dec 27, in a boot for 10 days, out the final two games (Rapoport). Outlets conflict on whether the IR move was made Monday Dec 28.", "starter": true, "source": "https://www.rotoballer.com/player-news/luke-schoonmaker-high-ankle-sprain-out-final-two-games/2033264"},
+        {"player": "Jake Ferguson", "position": "TE", "status": "Out", "injury": "Shut down for the season with knee trouble per Dec 28 report (date of shutdown not confirmed). Brevyn Spann-Ford is the lead TE.", "starter": true, "source": "https://www.rotoballer.com/player-news/luke-schoonmaker-high-ankle-sprain-out-final-two-games/2033264"},
+        {"player": "Jalen Thompson", "position": "S", "status": "Questionable", "injury": "Hamstring, left Dec 27 game and did not return per team notes. Week 17 status not yet reported.", "starter": true, "source": "https://dallascowboys.com/news/pic-6-news-and-notes-from-cowboys-30-24-loss-to-jaguars"},
+        {"player": "Jonathan Bullard", "position": "DT", "status": "Questionable", "injury": "Calf, left Dec 27 game and did not return per team notes. Week 17 status not yet reported.", "starter": false, "source": "https://dallascowboys.com/news/pic-6-news-and-notes-from-cowboys-30-24-loss-to-jaguars"},
+        {"player": "Malik Hooker", "position": "S", "status": "Questionable", "injury": "Back spasms, inactive for Week 16 (source snippet gave surname only, first name inferred). Week 17 status not yet reported.", "starter": true, "source": "https://dallascowboys.com/news/pic-6-news-and-notes-from-cowboys-30-24-loss-to-jaguars"},
+        {"player": "DaRon Bland", "position": "CB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "P.J. Locke", "position": "S", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Matt Hennessy", "position": "C", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Malachi Lawrence", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Kelvin Gilliam Jr.", "position": "DL", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Malik Davis", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Tyler Goodson", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Princeton Fant", "position": "TE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED (mathematically out since Week 15). Record 5-10, four straight losses, 2-8 in one-score games. This is the final home game of the season, with the finale at Washington in Week 18.",
+        "Rest/shutdown: Schottenheimer 'has not indicated that he plans to rest his starters' (Athlon, before Week 16). Nothing newer found. Media are openly arguing Dallas should shut down Lamb, and one preview flags playing time for Prescott, Lamb, George Pickens and Quinnen Williams as uncertain. Schottenheimer is fielding job-security questions and talking about young players earning opportunities.",
+        "Tight end room is gutted: Ferguson (knee) shut down, Schoonmaker out for the year, Brevyn Spann-Ford is the starter and a practice-squad TE (Mitchell) is likely to be elevated or signed.",
+        "Secondary is thin: Revel done for the year, Bland still on IR, safeties Thompson and Hooker uncertain. A team update said CB Cobie Durant cleared the concussion protocol (timing relative to Week 16 not confirmed).",
+        "Dallas plays spoiler: a Giants win could clinch the NFC East for New York."
+      ],
+      "sources": [
+        "https://dallascowboys.com/news/pic-6-news-and-notes-from-cowboys-30-24-loss-to-jaguars",
+        "https://www.dallascowboys.com/news/updates-december-2026",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schottenheimer-ceedee-lamb-in-concussion-protocol",
+        "https://www.cbssports.com/nfl/news/ceedee-lamb-concussion-protocol-cowboys-injury-means-week-17-nfc-east/",
+        "https://www.dallasnews.com/sports/cowboys/article/cowboys-injury-updates-ceedee-lamb-shavon-revel-22600431.php",
+        "https://sports.yahoo.com/nfl/articles/cowboys-te-luke-schoonmaker-high-224250111.html",
+        "https://www.rotoballer.com/player-news/luke-schoonmaker-high-ankle-sprain-out-final-two-games/2033264",
+        "https://www.newsbreak.com/news/5095978237111-cowboys-place-schoonmaker-on-injured-reserve",
+        "https://athlonsports.com/nfl/trending/will-dak-prescott-play-tonight-latest-news-fantasy-advice-after-cowboys-playoff-elimination",
+        "https://sports.yahoo.com/nfl/articles/3-truths-lie-cowboys-week-153900867.html",
+        "https://sports.yahoo.com/nfl/articles/ceedee-lamb-injury-cowboys-every-223300343.html",
+        "https://sports.yahoo.com/nfl/articles/cowboys-loss-jaguars-comes-season-154407915.html",
+        "https://sports.yahoo.com/nfl/articles/ceedee-lamb-injury-latest-news-132641542.html"
+      ]
+    },
+    "WAS": {
+      "week16_result": "Won 17-10 at Minnesota on Saturday night Dec 26, an upset that kept the Vikings from clinching. Jayden Daniels threw for 219 yards and the go-ahead 22-yard TD to Antonio Williams with 6:25 left. He was sacked four times, the defense forced turnovers (Sonny Styles interception) and got a late stop. No report that Daniels was hurt or left the game.",
+      "qb": {
+        "starter": "Jayden Daniels",
+        "backup": "Unverified (Marcus Mariota not confirmed by any 2026 source found)",
+        "changed_from_week16": false,
+        "notes": "The low Week 16 dropback count looks like game script, not injury: he threw the winning TD midway through the fourth quarter, Quinn said 'Thought Jayden was efficient ... but they ended up creating some negative plays with the four sacks' and gave him a game ball. He was on the Week 16 report (left elbow, right finger) as a full participant all week with no designation. The dislocated left elbow that shows up in search results is from Week 2 at Dallas in September. On Tue Dec 29 Quinn named only Burks, Quan Martin and Omenihu as non-participants. Week 17 depth charts list Daniels as the starter. His actual Week 17 practice line was not found."
+      },
+      "injuries": [
+        {"player": "Deatrich Wise Jr.", "position": "DE", "status": "IR", "injury": "NEW: placed on injured reserve Tue Dec 29 (injury not specified in snippet). Had missed the Vikings game.", "starter": false, "source": "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/"},
+        {"player": "Treylon Burks", "position": "WR", "status": "Questionable", "injury": "Quadriceps. Out Week 16. Sat out Tuesday Dec 29 walkthrough but has resumed field work. Quinn is 'optimistic' he returns Saturday ('There's a reason we didn't put him on IR').", "starter": true, "source": "https://www.hogshaven.com/pressers/465418/dan-quinn-optimistic-about-treylon-burks-theres-a-reason-we-didnt-put-him-on-ir"},
+        {"player": "Quan Martin", "position": "S", "status": "Questionable", "injury": "Groin. Out Week 16 and did not practice Tue Dec 29 per Quinn. Trending toward missing a short-week game.", "starter": true, "source": "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/"},
+        {"player": "Charles Omenihu", "position": "DE", "status": "Questionable", "injury": "Calf. Out Week 16 and did not practice Tue Dec 29 per Quinn. Trending toward missing a short-week game. Starter role not verified.", "starter": false, "source": "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/"},
+        {"player": "Percy Butler", "position": "S", "status": "Questionable", "injury": "Listed questionable in SI Week 17 preview (Dec 28-29), injury not specified.", "starter": false, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Terry McLaurin", "position": "WR", "status": "IR", "injury": "Knee, on injured reserve and out for the season per Dec 28 roster note. STILL OUT.", "starter": true, "source": "https://www.newsbreak.com/cbs-sports-1740733/5095502916675-commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race-per-report"},
+        {"player": "Laremy Tunsil", "position": "OT", "status": "IR", "injury": "Still listed on IR in SI Week 17 preview (Dec 28-29). STILL OUT.", "starter": true, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Luke McCaffrey", "position": "WR", "status": "IR", "injury": "Still listed on IR in SI Week 17 preview (Dec 28-29). STILL OUT.", "starter": false, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Dyami Brown", "position": "WR", "status": "IR", "injury": "Still listed on IR in SI Week 17 preview (Dec 28-29). STILL OUT.", "starter": false, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Daron Payne", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Javon Kinlaw", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Jer'Zhan Newton", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Leo Chenal", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Jaylin Lane", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Jeremy McNichols", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Ale Kaho", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: not clinched, on the brink. Washington is 7-7-1, one game behind the Giants (8-6-1) in the NFC East. It is ELIMINATED this week with a loss at Jacksonville plus a Giants win or tie at Dallas, or a tie plus a Giants win. Washington plays first (Saturday), so this is a must-win. No resting of starters. Quinn: the team is 'talking heavy hitter Jaguars, not playoffs'.",
+        "Schedule: Saturday-to-Saturday (played at Minnesota Sat Dec 26), so 7 days rest but a second straight road game. Kickoff Sat Jan 2, 4:30 p.m. ET at EverBank Stadium. Washington is roughly a 7 to 9.5 point underdog.",
+        "Pass rush and defensive line depth are stretched: Wise to IR Dec 29, Omenihu (calf) not practicing, and DTs Payne, Kinlaw and Newton were all on the Week 16 IR list.",
+        "Receiver room: McLaurin, McCaffrey, Dyami Brown and Lane on IR, Burks questionable. Antonio Williams caught the winning TD at Minnesota. Washington is reportedly signing WR Jauan Jennings to the practice squad. Stefon Diggs was available for Week 16.",
+        "Cornerback snaps are in flux (SI snap-count piece debating Rasul Douglas vs Trey Amos). LB Frankie Luvu was questionable (ankle/hand) on the Week 16 report."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/jayden-daniels-does-enough-in-upset-win-over-vikings",
+        "https://www.cbsnews.com/minnesota/news/commanders-defense-keeps-vikings-from-clinching-playoff-spot-in-17-10-win/",
+        "https://www.si.com/nfl/commanders/onsi/commanders-dan-quinn-vikings-postgame-week-16",
+        "https://www.foxsports.com/articles/nfl/commanders-get-late-stop-in-1710-win-to-keep-vikings-from-clinching",
+        "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season",
+        "https://sports.yahoo.com/nfl/articles/jayden-daniels-not-week-16-220531451.html",
+        "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-qb-elbow-2026/",
+        "https://www.hogshaven.com/pressers/465418/dan-quinn-optimistic-about-treylon-burks-theres-a-reason-we-didnt-put-him-on-ir",
+        "https://www.hogshaven.com/pressers/464446/dan-quinn-commanders-vikings-playoffs-nfc-east-jaguars-antonio-williams-jayden-daniels",
+        "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/",
+        "https://www.rotowire.com/football/headlines/treylon-burks-injury-sitting-out-walk-through-session-655839",
+        "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.newsbreak.com/cbs-sports-1740733/5095502916675-commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race-per-report",
+        "https://atozsports.com/nfl-roster-builder/teams/commanders/",
+        "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+        "https://www.si.com/nfl/commanders/onsi/commanders-rasul-douglas-trey-amos-jaguars-snap-counts",
+        "https://bleacherreport.com/articles/25550120-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-17"
+      ]
+    },
+    "JAX": {
+      "week16_result": "Won 30-24 at Dallas on Sunday night Dec 27 (led by 14, fell behind, then held on). Trevor Lawrence, in his first game back from the concussion protocol, was 12-of-24 for 141 yards, 2 TD, 1 INT plus 4 rushes for 20 yards. S Jessie Bates III left with a concussion and WR Brian Thomas Jr. hurt a hamstring in the fourth quarter.",
+      "qb": {
+        "starter": "Trevor Lawrence",
+        "backup": "Unverified",
+        "changed_from_week16": false,
+        "notes": "Lawrence cleared the protocol before Week 16 (full participant on consecutive days) and played the whole game with no reported setback. NBC called him 'shaky': third straight game under 200 passing yards, though his first multi-TD game since Week 11. No Week 17 practice status found. Coen gave no injury updates Monday and said the team would know more Wednesday."
+      },
+      "injuries": [
+        {"player": "Jessie Bates III", "position": "S", "status": "Questionable", "injury": "Concussion in Dec 27 win at Dallas, in the protocol on a 6-day week. Reports say he 'may miss time'. Lean doubtful.", "starter": true, "source": "https://blackandteal.com/jaguars-injury-roundup-travis-hunter-nearing-return-jessie-bates-may-miss-time-concussion"},
+        {"player": "Brian Thomas Jr.", "position": "WR", "status": "Questionable", "injury": "Hamstring, suffered in the fourth quarter Dec 27 at Dallas. ESPN lists him questionable for Washington.", "starter": true, "source": "https://athlonsports.com/nfl/jacksonville-jaguars/jacksonville-jaguars-brian-thomas-jr-hamstring-injury-update-dallas-cowboys"},
+        {"player": "Travis Hunter", "position": "WR", "status": "Questionable", "injury": "Thumb per NFL.com/CBS (one outlet says wrist). Questionable on the Week 16 report and reportedly did not play. Coen expects him back before the playoffs but is unsure whether that is Week 17 or the finale. Lean doubtful. Also plays CB.", "starter": true, "source": "https://www.cbssports.com/nfl/teams/jac/jacksonville-jaguars/injuries/"},
+        {"player": "Josh Cameron", "position": "WR", "status": "Questionable", "injury": "Listed questionable in SI Week 17 preview (Dec 28-29), injury not specified.", "starter": false, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Dennis Gardeck", "position": "LB", "status": "Questionable", "injury": "Listed questionable in SI Week 17 preview (Dec 28-29), injury not specified.", "starter": false, "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"},
+        {"player": "Cole Van Lanen", "position": "OT", "status": "IR", "injury": "Now listed on injured reserve in a Week 17 game preview (was 'Out' last week). Date of IR move not confirmed.", "starter": true, "source": "https://legionreport.com/commanders-vs-jaguars/"},
+        {"player": "Walker Little", "position": "OT", "status": "IR", "injury": "Season-ending knee injury in the Week 15 win over Tennessee. STILL OUT.", "starter": true, "source": "https://www.yourvalley.net/stories/mounting-injuries-leave-the-jaguars-turning-to-backups-as-they-try-to-close-out-the-afc-south,745370"},
+        {"player": "Jarrian Jones", "position": "CB", "status": "IR", "injury": "Season-ending knee injury in the Week 15 win over Tennessee. STILL OUT.", "starter": true, "source": "https://www.yourvalley.net/stories/mounting-injuries-leave-the-jaguars-turning-to-backups-as-they-try-to-close-out-the-afc-south,745370"},
+        {"player": "Eric Murray", "position": "S", "status": "IR", "injury": "Still listed on IR in Week 17 game preview. STILL OUT.", "starter": true, "source": "https://legionreport.com/commanders-vs-jaguars/"},
+        {"player": "DaVon Hamilton", "position": "DT", "status": "IR", "injury": "Still listed on IR in Week 17 game preview. STILL OUT.", "starter": true, "source": "https://legionreport.com/commanders-vs-jaguars/"},
+        {"player": "Matt Dickerson", "position": "DL", "status": "IR", "injury": "Still listed on IR in Week 17 game preview. STILL OUT.", "starter": false, "source": "https://legionreport.com/commanders-vs-jaguars/"},
+        {"player": "Zach Durfee", "position": "DL", "status": "IR", "injury": "Oblique. Listed as out on the NFL.com Week 16 report (Dec 26) and carried as IR. No return news. STILL OUT.", "starter": false, "source": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"},
+        {"player": "Anton Harrison", "position": "OT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "B.J. Green II", "position": "DE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: CLINCHED the AFC South at 11-4. Still playing for seeding: Jacksonville is the only team that can catch Buffalo (13-2) for the AFC No. 1 seed, and a Jaguars loss or tie on Saturday hands Buffalo the top seed. So Jacksonville has real incentive to win. No comments from Liam Coen about resting starters were found.",
+        "Short week: Sunday night road game in Dallas, then Saturday 4:30 p.m. ET at home (6 days rest). Jacksonville is favored by roughly 7 to 9.5.",
+        "Offensive tackle is a major weak point: Walker Little, Anton Harrison and Cole Van Lanen are all on IR, so backups are starting at both tackle spots. G Daniel Faalele was questionable (ankle) on the Week 16 report.",
+        "Skill-position and secondary health is shaky on a short week: Hunter, Thomas, Bates all questionable, Jarrian Jones and Eric Murray on IR. Local coverage: 'Mounting injuries leave the Jaguars turning to backups'.",
+        "RB LeQuint Allen (shoulder) was out in Week 16. Ameer Abdullah caught a TD at Dallas."
+      ],
+      "sources": [
+        "https://www.fantasypros.com/nfl/news/629683/trevor-lawrence-tosses-two-touchdowns-week-16-win-over-cowboys.php",
+        "https://athlonsports.com/nfl/jaguars-cowboys-game-brief-week-16-trevor-lawrence",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/trevor-lawrence-shaky-in-return-to-active-lineup",
+        "https://blackandteal.com/jaguars-injury-roundup-travis-hunter-nearing-return-jessie-bates-may-miss-time-concussion",
+        "https://www.jaguars.com/news/a-great-matchup-liam-coen-speaks-day-after-jaguars-week-16-victory-over-cowboys",
+        "https://legionreport.com/commanders-vs-jaguars/",
+        "https://athlonsports.com/nfl/jacksonville-jaguars/jacksonville-jaguars-brian-thomas-jr-hamstring-injury-update-dallas-cowboys",
+        "https://ballexclusives.com/jaguars-jessie-bates-iii-in-concussion-protocol-brian-thomas-jr-hurt-before-short-week/",
+        "https://www.espn.com/nfl/team/injuries/_/name/jax/jacksonville-jaguars",
+        "https://www.cbssports.com/nfl/teams/jac/jacksonville-jaguars/injuries/",
+        "https://www.yourvalley.net/stories/mounting-injuries-leave-the-jaguars-turning-to-backups-as-they-try-to-close-out-the-afc-south,745370",
+        "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+        "https://sports.yahoo.com/nfl/articles/jaguars-updated-week-16-injury-003003286.html",
+        "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
+        "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-all-7-remaining-playoff-spots-can-be-clinched-bills-can-lock-down-afcs-no-1-seed-171327006.html"
+      ]
+    },
+    "KC": {
+      "week16_result": "Won 20-9 at home over San Francisco (49ers fell to 13-2 and had a seven-game win streak snapped). Patrick Mahomes was 23-of-35 for 196 yards, 2 TD, 1 INT. The defense intercepted Brock Purdy twice, recovered a fumble and made a goal-line stand. Kansas City is 10-5.",
+      "qb": {
+        "starter": "Patrick Mahomes",
+        "backup": "Unverified",
+        "changed_from_week16": false,
+        "notes": "Mahomes has a Grade 1 left hamstring strain from the fourth quarter of the Week 14 loss at Cincinnati (30-20). He played Week 15 vs New England (13-of-27, 109 yards in a loss) and all of Week 16. He was a full practice participant, carried no designation and was off the final Week 16 report. The knee listing relates to his December 2025 ACL tear. No Week 17 practice line found, but nothing suggests he is in doubt. Reid's Tuesday injury comments did not mention him."
+      },
+      "injuries": [
+        {"player": "Xavier Worthy", "position": "WR", "status": "Questionable", "injury": "NEW: left shoulder (opposite the one he dislocated in 2025). Reid said Tue Dec 29 he would not practice and did not give severity. Snap share under 60 percent in each of the last three games.", "starter": true, "source": "https://www.arrowheadpride.com/kansas-city-chiefs-news/220830/xavier-worthy-wont-practice-shoulder-injury-begin-week-17"},
+        {"player": "Felix Anudike-Uzomah", "position": "DE", "status": "Doubtful", "injury": "Dislocated elbow. Listed doubtful for Week 17 (CBS, Dec 28) and held out of Tuesday practice. Reid: 'getting better'.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/"},
+        {"player": "Jadon Canady", "position": "CB", "status": "Questionable", "injury": "Shoulder. Listed questionable (CBS, Dec 28) and held out of Tuesday Dec 29 practice per Reid.", "starter": false, "source": "https://www.si.com/nfl/chiefs/onsi/chiefs-share-concerning-xavier-worthy-injury-update-ahead-of-chargers-game-01mb1hxtgnfq"},
+        {"player": "Omarr Norman-Lott", "position": "DT", "status": "Questionable", "injury": "Knee. Listed questionable for Week 17 (CBS, Dec 28).", "starter": false, "source": "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/"},
+        {"player": "Josh Simmons", "position": "OT", "status": "IR", "injury": "Back, on IR. Eligible to return and CBS shows 'expected return Week 17', but no designation-to-return or activation was found and a recent report says there is 'no tangible sign' he is returning soon. Treat as STILL OUT.", "starter": true, "source": "https://sports.yahoo.com/articles/kansas-city-chiefs-hc-andy-191247390.html"},
+        {"player": "Tyquan Thornton", "position": "WR", "status": "IR", "injury": "On IR. Reid addressed his status Dec 29 (details not in snippet). No activation found. Treat as STILL OUT.", "starter": false, "source": "https://arrowheadaddict.com/andy-reid-addresses-worthy-injury-thornton-status-justin-reid-reunion"},
+        {"player": "L'Jarius Sneed", "position": "CB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Jalen Royals", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Brashard Smith", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "EJ Smith", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Jared Wiley", "position": "TE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Jimmy Holiday", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Matt Waletzko", "position": "OL", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Ben VanSumeren", "position": "FB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Ethan Downs", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: not clinched, win and in. At 10-5 the Chiefs clinch a playoff berth with a win at the Chargers. If they lose they still get in with a loss by any of New England, Pittsburgh or Cleveland (other outlets list tie-based routes too). Denver has already clinched a berth. No talk of resting starters, and none expected.",
+        "Short week on the road: home vs San Francisco on Dec 27, then Saturday Jan 2 at SoFi (about 8 p.m. ET), 6 days rest. Practice reports run Tuesday through Thursday.",
+        "Kansas City beat the Chargers 22-6 in Week 6. The Chargers are 3-12.",
+        "Roster: veteran S Justin Reid was signed to the practice squad this week (reunion). Kenneth Walker III is the lead back (20 carries vs SF) and Rashee Rice caught a TD. Left tackle Josh Simmons remains on IR.",
+        "Momentum: the defense held the 13-2 49ers to nine points. Mahomes said injuries are no excuse after a 109-yard game in the Week 15 loss to New England."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-defeat-49ers-190000120.html",
+        "https://statchasers.com/nfl/game-recap/49ers-vs-chiefs-week-16-recap-2026/",
+        "https://sports.yahoo.com/nfl/articles/chiefs-patrick-mahomes-keep-49ers-013939196.html",
+        "https://sports.yahoo.com/nfl/articles/chiefs-49ers-final-injury-report-192259412.html",
+        "https://www.kctv5.com/2026/12/17/chiefs-expect-mahomes-be-unimpacted-by-hamstring-injury-against-patriots/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-on-hamstring-injury-i-think-ill-be-alright",
+        "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/",
+        "https://www.arrowheadpride.com/kansas-city-chiefs-news/220830/xavier-worthy-wont-practice-shoulder-injury-begin-week-17",
+        "https://www.si.com/nfl/chiefs/onsi/chiefs-share-concerning-xavier-worthy-injury-update-ahead-of-chargers-game-01mb1hxtgnfq",
+        "https://arrowheadaddict.com/andy-reid-addresses-worthy-injury-thornton-status-justin-reid-reunion",
+        "https://sports.yahoo.com/nfl/articles/chiefs-sign-justin-reid-practice-190103680.html",
+        "https://sports.yahoo.com/articles/kansas-city-chiefs-hc-andy-191247390.html",
+        "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-17/",
+        "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
+        "https://predictionmarketspicks.com/nfl/chargers-vs-chiefs-week-06-2026",
+        "https://www.si.com/betting/chiefs-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    },
+    "LAC": {
+      "week16_result": "Won 22-20 at Miami on Dec 27, rallying late for only their third win of the season (3-12). Justin Herbert was 21-of-31 for 213 yards with a passing TD and a rushing TD (his fourth of the year). Harbaugh praised a 'superhuman' Herbert effort.",
+      "qb": {
+        "starter": "Justin Herbert",
+        "backup": "DJ Uiagalelei (started when Herbert was out with a concussion in Week 12)",
+        "changed_from_week16": false,
+        "notes": "Herbert played all of Week 16 with no reported injury. He missed Week 12 with a concussion (questionable Week 13). 'Remains in concussion protocol' headlines that surface in search are from that late-November stretch, not this week. No Week 17 practice report was found, so his status is expected-to-start but not confirmed by a report."
+      },
+      "injuries": [
+        {"player": "Daiyan Henley", "position": "LB", "status": "Questionable", "injury": "Knee. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28).", "starter": true, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Teair Tart", "position": "DT", "status": "Questionable", "injury": "Hamstring. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28).", "starter": true, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Tre Harris", "position": "WR", "status": "Questionable", "injury": "Back. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28). Starter role not verified.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "R.J. Mickens", "position": "S", "status": "Questionable", "injury": "Shin. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28). Starter role not verified.", "starter": false, "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/"},
+        {"player": "Rashawn Slater", "position": "OT", "status": "IR", "injury": "Ankle surgery, on IR (older report). No activation news found. Treat as STILL OUT.", "starter": true, "source": "https://www.foxsports.com/nfl/los-angeles-chargers-team-injuries"},
+        {"player": "Tyler Biadasz", "position": "C", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Trey Pipkins III", "position": "OT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Trevor Penning", "position": "OL", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Branson Taylor", "position": "OL", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Isaiah World", "position": "OT", "status": "NFI", "injury": "CARRYOVER (not re-verified): on Week 16 absent list (NFI), no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED. The Chargers are 3-12 and last in the AFC West. Playing spoiler against a Chiefs team that clinches with a win. No comments about resting or shutting down starters were found. Herbert played the full game last week.",
+        "Short week with travel: Sunday Dec 27 in Miami (cross-country trip home), then Saturday Jan 2 at SoFi, 6 days rest.",
+        "Offensive line remains gutted: Slater, Pipkins, Biadasz, Penning and Taylor were all on the Week 16 IR list. Kansas City won the first meeting 22-6 in Week 6, when the Chargers were winless and carrying a long injury report.",
+        "Omarion Hampton is described as the locked-in bellcow back. Team site framed the Miami win in terms of draft-order implications."
+      ],
+      "sources": [
+        "https://bvmsports.com/2026/12/27/chargers-rally-past-dolphins-22-20-in-week-16-thriller/",
+        "https://www.rotoballer.com/player-news/justin-herbert-continues-his-solid-play-in-week-16/2032638",
+        "https://chargers.com/news/dolphins-draft-odds-takeaways-week-16",
+        "https://sports.yahoo.com/nfl/articles/chargers-hc-jim-harbaugh-applauds-070414081.html",
+        "https://sports.yahoo.com/nfl/articles/los-angeles-chargers-news-bolts-145000467.html",
+        "https://statchasers.com/nfl/game-recap/chargers-vs-dolphins-week-16-recap-2026/",
+        "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
+        "https://www.foxsports.com/nfl/los-angeles-chargers-team-injuries",
+        "https://fantasy-injury-news.com/players/justin-herbert/",
+        "https://www.rotowire.com/football/headlines/justin-herbert-injury-remains-in-concussion-protocol-650710",
+        "https://www.wibw.com/2026/10/14/ahead-chiefs-matchup-wounded-winless-chargers-share-lengthy-injury-report/",
+        "https://predictionmarketspicks.com/nfl/chargers-vs-chiefs-week-06-2026",
+        "https://www.si.com/betting/chiefs-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    },
+    "BUF": {
+      "week16_result": "Won 24-20 at Denver on Christmas Day (Fri Dec 25) to reach 13-2. DJ Moore returned from a third-quarter left-knee scare to catch the 46-yard game-winning TD from Josh Allen with 1:10 left. TE Dalton Kincaid limped off late with a right hip injury.",
+      "qb": {
+        "starter": "Josh Allen",
+        "backup": "Unverified",
+        "changed_from_week16": false,
+        "notes": "No injury. Head coach Joe Brady (not Sean McDermott, who is no longer the coach) said Dec 28 the Bills will play Allen and the starters at Miami 'regardless of anything', even if the No. 1 seed is already locked up by a Jaguars loss on Saturday ('We need to win'). Reporters expect starters could come out early if it is a second-half blowout."
+      },
+      "injuries": [
+        {"player": "DJ Moore", "position": "WR", "status": "Questionable", "injury": "Left knee hyperextension Dec 25 at Denver. Further testing was positive ('good news'), day-to-day. Brady would not guarantee he plays Sunday.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html"},
+        {"player": "Dalton Kincaid", "position": "TE", "status": "Questionable", "injury": "Right hip, limped off with 1:21 left Dec 25 at Denver. Day-to-day, Brady not too concerned.", "starter": true, "source": "https://www.thebiglead.com/dj-moore-dalton-kincaid-injury-update-are-good-news-bills-week-17/"},
+        {"player": "Landon Jackson", "position": "DE", "status": "Questionable", "injury": "Remains in the concussion protocol as of Dec 28.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html"},
+        {"player": "Keleki Latu", "position": "TE", "status": "Questionable", "injury": "Thumb injury noted in Dec 28 injury outlook.", "starter": false, "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html"},
+        {"player": "Greg Rousseau", "position": "DE", "status": "Probable", "injury": "Returned from injury in Week 16 and played 39 percent of the defensive snaps. Expected to play.", "starter": true, "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html"},
+        {"player": "Dee Alford", "position": "CB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Joshua Palmer", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Zane Durant", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: CLINCHED the AFC East at 13-2. Not yet clinched the No. 1 seed. Buffalo locks up the AFC top seed and bye (its first in 33 years) with a win or tie at Miami, or with a Jaguars loss or tie against Washington on Saturday, which would settle it before Buffalo plays.",
+        "REST: Joe Brady said the starters play 'regardless of anything', including if the seed is already clinched. A resting-starters tracker says no team has announced rest for Week 17. Risk for the model: if Jacksonville loses Saturday, Buffalo has nothing at stake and starters could exit early in a lopsided game.",
+        "9 days rest after the Christmas Day game. Bills are about 17.5-point road favorites (around -2000 moneyline) against a 1-14 team starting its backup QB.",
+        "Buffalo already faced Kyle McCord in the first meeting (Week 12, when it was a 16.5-point favorite despite missing Christian Benford, Dorian Williams and Kincaid).",
+        "The first official Week 17 practice report is due Wed Dec 30. Moore and Kincaid are the two to watch."
+      ],
+      "sources": [
+        "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team",
+        "https://hollywoodtimes.net/nfl-2026-recap-week-sixteen/",
+        "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html",
+        "https://www.thebiglead.com/dj-moore-dalton-kincaid-injury-update-are-good-news-bills-week-17/",
+        "https://sports.yahoo.com/nfl/articles/bills-joe-brady-announces-major-223032945.html",
+        "https://www.rotoballer.com/player-news/bills-plan-to-play-starters-in-week-17/2033131",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/brady-we-need-to-win-vs-mia",
+        "https://www.4for4.com/news/bills-plan-play-qb-josh-allen-starters-week-17",
+        "https://www.aol.com/articles/bills-hc-joe-brady-reveals-225522000.html",
+        "https://www.koogaprops.com/nfl-teams-resting-starters",
+        "https://sports.yahoo.com/betting/articles/buffalo-bills-enter-week-17-205420570.html",
+        "https://www.si.com/betting/bills-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.buffalorumblings.com/buffalo-bills-news/148878/buffalo-bills-to-again-face-dolphins-backup-quarterback",
+        "https://www.newyorkupstate.com/buffalo-bills/2026/11/buffalo-bills-rule-out-3-starters-vs-dolphins-ahead-of-thanksgiving-showdown-with-chiefs-inactives.html",
+        "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-all-7-remaining-playoff-spots-can-be-clinched-bills-can-lock-down-afcs-no-1-seed-171327006.html",
+        "https://bleacherreport.com/articles/25550120-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-17"
+      ]
+    },
+    "MIA": {
+      "week16_result": "Lost 22-20 at home to the Chargers on Dec 27 (Los Angeles rallied late), dropping to 1-14. Malik Willis started after being activated from IR on Dec 19, and the team shut him down for surgery afterward.",
+      "qb": {
+        "starter": "Kyle McCord",
+        "backup": "Brady Cook",
+        "changed_from_week16": true,
+        "notes": "Schedule file is correct (McCord), and it IS a change from Week 16. Malik Willis will have season-ending core muscle/groin surgery (Rapoport, confirmed by the Miami Herald) and misses the last two games. Coach Jeff Hafley said surgery was never in doubt, only the timing. McCord started five games while Willis was on IR (Nov 10 to Dec 19), including the Week 12 game against Buffalo, and is expected to start vs Buffalo and at New England."
+      },
+      "injuries": [
+        {"player": "Malik Willis", "position": "QB", "status": "Out", "injury": "NEW: season-ending core muscle surgery announced Dec 28 after the Chargers loss. Out for the final two games. Formal IR move not yet confirmed.", "starter": true, "source": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-reportedly-will-have-core-muscle-surgery-miss-remainder-of-the-season-220333019.html"},
+        {"player": "De'Von Achane", "position": "RB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Zach Sieler", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": true, "source": "none (carryover)"},
+        {"player": "Malik Washington", "position": "WR", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Jordan Phillips", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Bradley Pinion", "position": "P", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Chris Johnson", "position": "CB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Chukwuebuka Godrick", "position": "OT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Cole Turner", "position": "TE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Rodney McGraw", "position": "DE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Ronnie Harrison Jr.", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Seydou Traore", "position": "TE", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Trey Moore", "position": "LB", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Zeek Biggers", "position": "DT", "status": "IR", "injury": "CARRYOVER (not re-verified): on Week 16 absent list, no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"},
+        {"player": "Darrell Baker Jr.", "position": "CB", "status": "PUP", "injury": "CARRYOVER (not re-verified): on Week 16 absent list (PUP), no activation news found through Dec 29.", "starter": false, "source": "none (carryover)"}
+      ],
+      "context_notes": [
+        "PLAYOFF STATUS: ELIMINATED. Miami is 1-14 and a loss to Buffalo clinches the No. 1 pick in the 2027 draft. Reports before the decision framed shutting Willis down in light of the top pick being 'all but secure'. No other rest or shutdown comments found.",
+        "Quarterback downgrade for the final two games: McCord starts, Brady Cook backs up. Willis's future in Miami is described as clouded.",
+        "Miami is about a 17.5-point home underdog to a Buffalo team that still needs a win (or a Jaguars loss) for the No. 1 seed and says it will play its starters.",
+        "Head coach is Jeff Hafley. The Dolphins' first Week 17 practice report is due Wed Dec 30, and no non-QB injury news from the Chargers game surfaced in searches."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/bills-break-week-17-dolphins-155816828.html",
+        "https://sports.yahoo.com/nfl/articles/dolphins-qb-malik-willis-having-185931118.html",
+        "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-reportedly-will-have-core-muscle-surgery-miss-remainder-of-the-season-220333019.html",
+        "https://sports.yahoo.com/nfl/articles/dolphins-qb-malik-willis-final-224603998.html",
+        "https://www.rotowire.com/football/headlines/malik-willis-injury-done-for-2026-655712",
+        "https://www.el-balad.com/17080633",
+        "https://www.thefloridapress.com/news/dolphins-shut-down-malik-willis-for-surgery-and-kyle-mccord-is-in-line-to-start-",
+        "https://athlonsports.com/nfl/miami-dolphins/malik-willis-dolphins-future-clouded-after-season-ending-surgery",
+        "https://www.yardbarker.com/nfl/articles/dolphins_considering_shutting_down_qb_malik_willis_with_no_1_pick_in_2027_nfl_draft_all_but_secure/s1_13132_44769876",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-may-shut-down-malik-willis-who-will-need-surgery-after-the-season",
+        "https://bvmsports.com/2026/12/27/chargers-rally-past-dolphins-22-20-in-week-16-thriller/",
+        "https://www.buffalorumblings.com/buffalo-bills-news/148878/buffalo-bills-to-again-face-dolphins-backup-quarterback",
+        "https://www.theringer.com/2026/12/28/nfl/the-winners-and-losers-nfl-week-16-brock-purdy-kyle-shanahan-dolphins-no-1-pick",
+        "https://www.si.com/betting/bills-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+      ]
+    }
+  }
+}
