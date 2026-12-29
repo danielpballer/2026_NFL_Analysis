@@ -1,0 +1,1073 @@
+{
+  "collected_on": "2026-12-29",
+  "search_calls_used": 40,
+  "unverified": [
+    "WebFetch is blocked (team sites do not resolve), so every fact comes from search-result snippets. Full injury tables could not be read line by line.",
+    "BAL and CIN: only Monday Dec 28 ESTIMATED (walkthrough) reports were available. The Tuesday Dec 29 practice report and the Wednesday Dec 30 game designations had not been published at collection time (searched twice, last at about 3 pm ET Tue, the official Bengals report still had blank Tuesday and Wednesday columns). RE-CHECK BEFORE KICKOFF. Statuses for Hamilton, Humphrey, Stanley, Hawkins, Campbell, Dax Hill, Risner, Chase Brown and Cedric Johnson are my reading of DNP/limited/full plus coach comments, not official designations.",
+    "BAL: 14 players were on Monday's report but only 10 names appeared in snippets. Injuries behind the John Jenkins and Mike Green IR placements were not stated. Lamar Jackson is shut down for the season but his formal IR listing was not re-verified.",
+    "BAL record: most sources say 5-9-1 after the win. ESPN's game page showed 4-9-1 (likely stale).",
+    "CIN: backup QB not confirmed this week. Swayze Bozeman's injury not stated. Whether Bud Dupree is formally elevated will only show in Wednesday/Thursday transactions.",
+    "NO, ATL, SEA, CAR, IND, CLE play Sunday and their first practice reports come Wed Dec 30, so there are no practice statuses yet. Questionable tags for carry-over injuries (Barion Brown, Anfernee Jennings, Billy Bowman Jr., Irvin Charles, Justin Walley, Tyson Campbell) are placeholders.",
+    "Long-term IR/PUP/NFI players from last week's list for whom no 2026-dated snippet appeared are assumed unchanged. Not listed in the JSON but equally unverified: NO Barry Wesley, CJ Donaldson, Dalys Beanum, Jaylan Ford, Mike Heldman, Mason Tipton (PUP). ATL Cameron Williams, Da'Shawn Hand, Delarrin Turner-Yell, J.D. Bertrand, Malik Verdon, Michael Jerrell, Trey Sermon, DeAngelo Malone (PUP), Anterio Thompson (NFI). CAR Cam Jackson, Feleipe Franks, Kemoko Turay. IND Carson Towt, D.J. Montgomery, Will Musgrave (PUP).",
+    "Changes versus last week's absent list that ARE verified: BAL Bilhal Kone activated (Dec 28). ATL Brian Robinson Jr. activated (Dec 26). IND Akeem Davis-Gaither activated (Dec 25). CAR Ikem Ekwonu off PUP (inactive Week 16). SEA Irvin Charles is on the active roster (inactive Week 16 with ribs), date of activation unknown.",
+    "ATL: Daniel Jones reverted to the practice squad Dec 28 and the signing/elevation needed for him to start had not been reported. The 'critical defender' injured vs TB (SI headline) was not identified. Mike Hughes (ankle) status unknown.",
+    "Backup QBs for NO, SEA, CAR and CIN were not named in any current snippet.",
+    "CAR: Xavier Legette's status rests only on last week's list. An SI link suggesting 'Legette questionable Week 17' looks like a 2025 article and was discarded. A 'Taylor Moton doubtful' item was also discarded as prior-season.",
+    "SEA: a Dec 22 estimated report listed a player named Nelson (knee) as DNP alongside Charbonnet and Jobe. He was not among the Dec 25 inactives, so he presumably played. Identity and current status unverified.",
+    "CLE: exact playoff clinching math comes from a single fantasy-news snippet. Carson Schwesinger: conflicting snippets (Heavy 'season-ending' and a live recap listing IR versus one summary saying he was active in Week 16), kept as IR. Quinshon Judkins: the Ravens site said he had no designation and was returning from a two-game concussion absence in Week 16 and a recap credits him with carries, but one preview said Cleveland was without him, so his Week 16 participation is probable but not certain.",
+    "Starter true/false flags for depth players (Mike Green, John Jenkins, Martin Emerson Jr., Justin Walley, Swayze Bozeman, Jammie Robinson, Mike Hall Jr., Samaje Perine) are inferred, not confirmed from depth charts.",
+    "Several search results mixed in the 2025 Seahawks-at-Panthers Week 17 game (same matchup, same week). Items such as Coby Bryant (knee) and Charles Cross (hamstring) out were treated as 2025 and discarded."
+  ],
+  "teams": {
+    "BAL": {
+      "week16_result": "Won 23-20 in overtime vs CLE at home (Sun Dec 27). Blew a 14-point fourth-quarter lead (Denzel Ward 53-yard fumble-return TD tied it) before Tyler Loop's 44-yard FG won it in OT. Snapped a nine-game winless streak. Record 5-9-1 (ESPN's game page still showed 4-9-1). LT Ronnie Stanley left with an ankle injury.",
+      "qb": {
+        "starter": "Jacoby Brissett",
+        "backup": "Joe Fagnano",
+        "changed_from_week16": false,
+        "notes": "Brissett has started since Week 10 and is expected to start the last two games (at CIN Thu, vs PIT). Coach Jesse Minter said Mon Dec 28 that Lamar Jackson (right thumb surgery, has not played since Week 8) is shut down for the rest of the season. Schedule-file QB (Brissett) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Lamar Jackson",
+          "position": "QB",
+          "status": "Out",
+          "injury": "Right thumb (broken/dislocated, surgery). Ruled out for final two games by Minter on Dec 28. Carried on IR in the caller's records. Formal reserve listing not re-verified.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-confirm-lamar-jackson-wont-play-again-this-season-as-focus-shifts-to-qbs-future-with-team-002337545.html"
+        },
+        {
+          "player": "Kyle Hamilton",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Groin. Played in Week 16 after carrying a designation, then DNP on Mon Dec 28 estimated (walkthrough) report. No game designation yet (final report due Wed Dec 30).",
+          "starter": true,
+          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17"
+        },
+        {
+          "player": "Marlon Humphrey",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Stinger. Played in Week 16 after carrying a designation, then DNP on Mon Dec 28 estimated report. No game designation yet.",
+          "starter": true,
+          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17"
+        },
+        {
+          "player": "Ronnie Stanley",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Ankle. Left Week 16 win vs CLE, DNP on Mon Dec 28 estimated report. Short week makes him a real doubt. Carson Vinson finished the game at LT and would start. No game designation yet.",
+          "starter": true,
+          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17"
+        },
+        {
+          "player": "Jaylinn Hawkins",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Back. INACTIVE in Week 16 vs CLE and DNP on Mon Dec 28 estimated report, so leaning toward missing a second game. No game designation yet.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html"
+        },
+        {
+          "player": "Calais Campbell",
+          "position": "DL",
+          "status": "Questionable",
+          "injury": "Rest/ribs. DNP on Mon Dec 28 estimated report. Rest component suggests he is likelier to play than the other DNPs.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html"
+        },
+        {
+          "player": "Chidobe Awuzie",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Neck. Limited on Mon Dec 28 estimated report.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html"
+        },
+        {
+          "player": "Keondre Jackson",
+          "position": "S",
+          "status": "Probable",
+          "injury": "Foot. Limited on Mon Dec 28 estimated report.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html"
+        },
+        {
+          "player": "Kaimon Rucker",
+          "position": "OLB",
+          "status": "Probable",
+          "injury": "Shoulder. Limited on Mon Dec 28 estimated report.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html"
+        },
+        {
+          "player": "Nate Wiggins",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/cbs-nate-wiggins-keyon-martin-020114818.html"
+        },
+        {
+          "player": "Keyon Martin",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/cbs-nate-wiggins-keyon-martin-020114818.html"
+        },
+        {
+          "player": "John Jenkins",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Placed on IR Mon Dec 28 (corresponding move for Bilhal Kone activation). Was inactive in Week 16. Injury not stated in snippets.",
+          "starter": false,
+          "source": "https://nfltraderumors.co/ravens-made-three-moves-placed-dt-john-jenkins-on-ir/"
+        },
+        {
+          "player": "Mike Green",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Placed on IR Sat Dec 26 (S K'Von Wallace signed to the 53). Injury not stated in snippets.",
+          "starter": true,
+          "source": "https://nfltraderumors.co/ravens-made-four-moves-placed-olb-mike-green-on-ir/"
+        },
+        {
+          "player": "Bilhal Kone",
+          "position": "CB",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Mon Dec 28. Available for Thursday (no longer absent).",
+          "starter": false,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve"
+        },
+        {
+          "player": "Trey Hendrickson",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Still on IR (elbow per Yahoo injury table dated Dec 27). No return reported.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        },
+        {
+          "player": "Tavius Robinson",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        },
+        {
+          "player": "Ethan Pocic",
+          "position": "C",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        },
+        {
+          "player": "Devontez Walker",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        },
+        {
+          "player": "Durham Smythe",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        },
+        {
+          "player": "Jovaughn Gwyn",
+          "position": "G",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/"
+        }
+      ],
+      "context_notes": [
+        "ELIMINATED from the playoffs (5-9-1). ESPN's Week 16 clinching piece lists Baltimore among the eliminated teams. Nothing to play for except spoiling the Bengals' division clincher.",
+        "Short week on the road (4 days rest after an overtime game). Minter said the week is mostly walkthroughs and extra recovery, so all practice statuses so far are ESTIMATES. Tuesday report and Wednesday game designations were not yet published when this was collected (Tue Dec 29, about 3 pm ET).",
+        "No explicit coach comment about resting healthy starters was found, but Lamar Jackson was formally shut down and four defensive/OL starters (Hamilton, Humphrey, Hawkins, Stanley) did not participate Monday. An eliminated team on a short week has little incentive to push them.",
+        "Edge depth is thin: Trey Hendrickson and Tavius Robinson on IR, Mike Green added to IR Dec 26. DT John Jenkins to IR Dec 28. Secondary gets CBs Wiggins, Martin and Kone back.",
+        "Ravens listed 14 players on Monday's report. Only 10 names surfaced in search snippets (5 DNP, 3 limited, 2 full). The other four are unidentified. Week 16 inactives were Wiggins, Hawkins, Martin, RB Adam Randall, G Emery Jones, DT Aeneas Peebles and NT John Jenkins."
+      ],
+      "sources": [
+        "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
+        "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17",
+        "https://baltimoreravens.com/news/injury-report-nate-wiggins-kyle-hamilton-marlon-humphrey-week-17-whos-practicing-whos-not",
+        "https://russellstreetreport.com/2026/12/28/knee-jerk-reactions/ravens-bengals-monday-2/",
+        "https://sports.yahoo.com/nfl/articles/cbs-nate-wiggins-keyon-martin-020114818.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
+        "https://nfltraderumors.co/ravens-made-three-moves-placed-dt-john-jenkins-on-ir/",
+        "https://nfltraderumors.co/ravens-made-four-moves-placed-olb-mike-green-on-ir/",
+        "https://sports.yahoo.com/nfl/breaking-news/article/ravens-confirm-lamar-jackson-wont-play-again-this-season-as-focus-shifts-to-qbs-future-with-team-002337545.html",
+        "https://www.yardbarker.com/nfl/articles/ravens_rule_lamar_jackson_out_for_the_season_after_five_games/s1_17668_44772434",
+        "https://www.wmar2news.com/marylandsports/local-sports/ravens-focus-on-recovery-ahead-of-bengals-matchup-as-derrick-henry-addresses-costly-fumble",
+        "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+        "https://sports.yahoo.com/nfl/articles/7-takeaways-ravens-23-20-225214021.html",
+        "https://sports.yahoo.com/nfl/teams/baltimore/injuries/",
+        "https://baltimoreravens.com/news/ravens-browns-inactives-kyle-hamilton-marlon-humphrey-week-16-2026",
+        "https://sports.yahoo.com/nfl/articles/ravens-injury-report-week-17-004757109.html",
+        "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "CIN": {
+      "week16_result": "Won 41-23 at IND (Sat Dec 26) to move to 10-5. Burrow 17/23, 117 yards, 4 TD. Defense forced five turnovers. CB Dax Hill left with a concussion (and shoulder), DE Shemar Stewart left with a left knee injury, RB Chase Brown (ankle) was inactive.",
+      "qb": {
+        "starter": "Joe Burrow",
+        "backup": "Unverified this week (Joe Flacco was the No. 2 on earlier depth charts)",
+        "changed_from_week16": false,
+        "notes": "Burrow (ribs, first listed Week 14, no fracture) was limited all three days in Week 16 and played. Listed as a FULL participant on Monday's estimated report and is expected to start Thursday. Schedule-file QB (Burrow) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Joe Burrow",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Ribs. Full participant on Mon Dec 28 estimated report after being limited all of Week 16. Expected to play.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants"
+        },
+        {
+          "player": "Dax Hill",
+          "position": "CB",
+          "status": "Doubtful",
+          "injury": "Concussion and shoulder from Week 16 at IND. DNP Mon Dec 28, in concussion protocol on a 5-day turnaround. Zac Taylor said availability is in serious doubt. One earlier report already called him out for TNF. No official designation yet.",
+          "starter": true,
+          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/dax-hill-injury-update-concussion-protocol-shoulder-injury-zac-taylor/"
+        },
+        {
+          "player": "Shemar Stewart",
+          "position": "DE",
+          "status": "Out",
+          "injury": "Left knee from Week 16 at IND. Week-to-week, no surgery needed. Reported (Rapoport) that he will not play Thursday. DNP Mon Dec 28. Not placed on IR as of Dec 29.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/cincinnati-bengals-stewart-considered-week-045900587.html"
+        },
+        {
+          "player": "Cedric Johnson",
+          "position": "DE",
+          "status": "Doubtful",
+          "injury": "Shoulder (hurt Dec 20). Out in Week 16, DNP Mon Dec 28, Taylor called him week-to-week. Not officially ruled out yet.",
+          "starter": false,
+          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness"
+        },
+        {
+          "player": "Dalton Risner",
+          "position": "G",
+          "status": "Questionable",
+          "injury": "Illness. DNP on Mon Dec 28 estimated report.",
+          "starter": true,
+          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness"
+        },
+        {
+          "player": "Chase Brown",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Ankle. Missed Week 16 despite a full Thursday practice. Estimated FULL on Mon Dec 28. Team taking it day to day but he appears on track to return.",
+          "starter": true,
+          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/"
+        },
+        {
+          "player": "Samaje Perine",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "Knee. Limited on Mon Dec 28 estimated report. Started in place of Chase Brown in Week 16 and scored a receiving TD.",
+          "starter": false,
+          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/"
+        },
+        {
+          "player": "Jonathan Allen",
+          "position": "DT",
+          "status": "Probable",
+          "injury": "Rest day. DNP on Mon Dec 28 estimated report (non-injury).",
+          "starter": true,
+          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness"
+        },
+        {
+          "player": "Swayze Bozeman",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "DNP on Mon Dec 28 estimated report. Injury not stated in snippets.",
+          "starter": false,
+          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness"
+        },
+        {
+          "player": "Colbie Young",
+          "position": "WR",
+          "status": "Probable",
+          "injury": "Ribs. Full participant on Mon Dec 28 estimated report.",
+          "starter": false,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants"
+        },
+        {
+          "player": "Cashius Howell",
+          "position": "DE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        },
+        {
+          "player": "Erick All Jr.",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        },
+        {
+          "player": "Tanner Hudson",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        },
+        {
+          "player": "Ja'Sir Taylor",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        },
+        {
+          "player": "Jalen Davis",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        },
+        {
+          "player": "Oren Burks",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+        }
+      ],
+      "context_notes": [
+        "STILL FIGHTING, NOT YET CLINCHED: 10-5 and first in the AFC North. A win over Baltimore Thursday clinches the division (third of the Burrow era) and the team's first playoff berth since 2022. With a loss they could still clinch a berth or the division as early as Sunday via other results. ESPN's projection has them as the AFC No. 4 seed. No resting of starters, full motivation.",
+        "Defensive end depth is the problem spot: Shemar Stewart (knee) will not play and Cedric Johnson (shoulder) is week-to-week. Isaiah Foskey steps up and veteran Bud Dupree, signed to the practice squad Sun Dec 27, is expected to be elevated and play Thursday.",
+        "CB Dax Hill in concussion protocol on a short week is the key secondary question.",
+        "Home game on 5 days rest after a Saturday road win. Practice reports so far are walkthrough ESTIMATES. Tuesday report and Wednesday designations were not yet published at collection time.",
+        "Offense was efficient but low-yardage in Week 16 (117 pass yards) because five takeaways created short fields. Chase Brown's return would restore the regular backfield (Samaje Perine filled in)."
+      ],
+      "sources": [
+        "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
+        "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness",
+        "https://cincyjungle.com/cincinnati-bengals-news/210013/chase-brown-injury-update-dax-hill-shemar-stewart-bud-dupree",
+        "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/",
+        "https://atozsports.com/nfl/cincinnati-bengals-news/dax-hill-injury-update-concussion-protocol-shoulder-injury-zac-taylor/",
+        "https://sports.yahoo.com/nfl/articles/cincinnati-bengals-stewart-considered-week-045900587.html",
+        "https://athlonsports.com/nfl/cincinnati-bengals/bengals-make-defensive-line-move-ahead-of-ravens-clincher",
+        "https://nbcsports.com/fantasy/football/player-news/2026-12-28/bengals-will-take-it-day-to-day-with-chase-brown",
+        "https://www.yardbarker.com/nfl/articles/chase_brown_was_full_last_thursday_and_still_sat_out/s1_17810_44771248",
+        "https://www.bengals.com/news/bengals-colts-recap-postgame-notes-quotes-stats-week-16-2026",
+        "https://athlonsports.com/nfl/4-takeaways-bengals-41-23-win-over-colts-week-16",
+        "https://www.bengals.com/news/bengals-2026-afc-playoff-picture-odds-afc-north-week-17",
+        "https://local12.com/sports/bengals/bengals-clinch-afc-north-playoff-berth-ravens-new-years-eve-celebration-paycor-cincinnati-nfl",
+        "https://www.cincyjungle.com/cincinnati-bengals-nfl-playoffs/209911/nfl-playoff-picture-2026-afc-standings-week-16-steelers-browns",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
+        "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals"
+      ]
+    },
+    "NO": {
+      "week16_result": "Won 41-16 over ARI (Sun Dec 27) to move to 5-10. Spencer Rattler threw for 293 yards and 3 TD. No Saints left the game for good with injury.",
+      "qb": {
+        "starter": "Spencer Rattler",
+        "backup": "Unverified (Tyler Shough is out. The No. 2 behind Rattler was not named in any snippet)",
+        "changed_from_week16": false,
+        "notes": "Kellen Moore said Mon Dec 28 that Rattler starts at Atlanta and Tyler Shough (right shoulder/AC joint, hurt Nov 29 at CIN in Week 12) is OUT for Week 17. Shough has not practiced since the injury. Moore left the door open for the Week 18 home finale vs TB. Schedule-file QB (Rattler) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Tyler Shough",
+          "position": "QB",
+          "status": "Out",
+          "injury": "Right shoulder (AC joint), injured Nov 29 at CIN. Ruled out for Week 17 by Kellen Moore on Dec 28. Has not practiced. Possible Week 18 return.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/scheduled-post-saints-rule-out-shough-for-week-17"
+        },
+        {
+          "player": "Martin Emerson Jr.",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Shin. Placed on IR Sat Dec 26 (CBS dated Dec 26), season over.",
+          "starter": false,
+          "source": "https://www.cbssports.com/fantasy/football/news/saints-martin-emerson-moved-to-injured-reserve/"
+        },
+        {
+          "player": "Barion Brown",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Knee. Ruled out for Week 16 vs ARI. No Week 17 update yet (first practice report Wed Dec 30).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "Anfernee Jennings",
+          "position": "LB",
+          "status": "Questionable",
+          "injury": "Hamstring. Ruled out for Week 16 vs ARI. No Week 17 update yet (first practice report Wed Dec 30).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "Bryan Bresee",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "David Long Jr.",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "Dillon Radunz",
+          "position": "OL",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "Christen Miller",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        },
+        {
+          "player": "Moliki Matavao",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html"
+        }
+      ],
+      "context_notes": [
+        "ELIMINATED from the playoffs (5-10). ESPN's Week 16 clinching piece lists the Saints among the eliminated teams. Division rivalry game with little at stake beyond evaluation.",
+        "Saints are about a 3-point road favorite (opened 2.5, total 44.5) on the strength of Rattler's 41-point outing against Arizona.",
+        "No coach comments about resting or shutting down veterans were found. Moore is still weighing whether to bring Shough back for Week 18.",
+        "Saints 'got surprisingly healthy' before Week 16 per the final report that week. Only Brown, Emerson, Jennings and Shough were ruled out, and Emerson has since gone to IR.",
+        "First Week 17 practice report is not due until Wed Dec 30, so everything beyond the QB decision is carried over from Week 16."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/scheduled-post-saints-rule-out-shough-for-week-17",
+        "https://sports.yahoo.com/nfl/articles/saints-qb-shough-ruled-again-175631128.html",
+        "https://www.yardbarker.com/nfl/articles/saints_tyler_shough_out_for_week_17_could_still_return_for_finale/s1_17668_44770357",
+        "https://www.espn.com/nfl/recap/_/gameId/401873148",
+        "https://www.louisianasports.net/2026/12/27/spencer-rattler-leads-saints-to-41-16-win-over-cardinals/saints-football/",
+        "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html",
+        "https://www.cbssports.com/fantasy/football/news/saints-martin-emerson-moved-to-injured-reserve/",
+        "https://www.si.com/betting/saints-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.canalstreetchronicles.com/new-orleans-saints-odds/119839/saints-vs-falcons-odds-week-17-opening-lines-point-spread-total",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "ATL": {
+      "week16_result": "Lost 26-9 at home to TB (Sun Dec 27) to fall to 4-11. Daniel Jones went 20/31 for 196 yards and an INT in his Falcons debut. Offense ran for only 33 yards with Bijan Robinson (knee) and Drake London (concussion) both inactive.",
+      "qb": {
+        "starter": "Daniel Jones",
+        "backup": "Andy Dalton",
+        "changed_from_week16": false,
+        "notes": "Kevin Stefanski said Jones keeps the job for the home finale vs NO (team site: Jones to start the final two games). Jones was signed to the practice squad Dec 1, replaced the benched Andy Dalton for Week 16, and REVERTED to the practice squad Mon Dec 28 after a standard elevation. He must be signed to the 53 (or elevated again if eligible) by the weekend, so watch for that transaction. Michael Penix Jr. is on IR (left shoulder, hurt Week 12). Jones was the sixth Falcons QB to throw an interception this season. Schedule-file QB (Jones) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Bijan Robinson",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Knee (stiff and swollen, no structural damage). Missed Week 16. Stefanski called him day-to-day on Dec 28 with a better update due Wed Dec 30. Will play if healthy, not being shut down.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/stefanski-bijan-and-london-will-play-if-healthy"
+        },
+        {
+          "player": "Drake London",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Concussion protocol. Missed Week 16. Day-to-day per Stefanski on Dec 28. Needs a full practice to clear. Will play if healthy, not being shut down.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/stefanski-bijan-and-london-will-play-if-healthy"
+        },
+        {
+          "player": "Jammie Robinson",
+          "position": "S",
+          "status": "Questionable",
+          "injury": "Wrist, hurt in Week 16 vs TB (questionable to return). Day-to-day per Stefanski on Dec 28.",
+          "starter": false,
+          "source": "https://heavy.com/sports/nfl/atlanta-falcons/falcons-drake-london-bijan-robinson-injuries"
+        },
+        {
+          "player": "Billy Bowman Jr.",
+          "position": "DB",
+          "status": "Questionable",
+          "injury": "Hamstring. DNP and OUT for Week 16. No Week 17 update yet.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        },
+        {
+          "player": "Michael Penix Jr.",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Left shoulder, injured in Week 12. On injured reserve.",
+          "starter": true,
+          "source": "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17"
+        },
+        {
+          "player": "Brian Robinson Jr.",
+          "position": "RB",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Sat Dec 26 ahead of Week 16 (no longer absent).",
+          "starter": false,
+          "source": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones"
+        },
+        {
+          "player": "A.J. Terrell",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        },
+        {
+          "player": "Jalon Walker",
+          "position": "OLB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        },
+        {
+          "player": "Divine Deablo",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        },
+        {
+          "player": "Samson Ebukam",
+          "position": "DE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        },
+        {
+          "player": "Storm Norton",
+          "position": "OT",
+          "status": "PUP",
+          "injury": "Carried on PUP last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html"
+        }
+      ],
+      "context_notes": [
+        "ELIMINATED from the playoffs (4-11). ESPN's Week 16 clinching piece lists Atlanta among the eliminated teams.",
+        "Resting starters: Stefanski said explicitly on Mon Dec 28 that the Falcons will NOT shut down Bijan Robinson or Drake London, and both will play the final two games if healthy. Both are day-to-day, and at least one preview warns neither may suit up again this week.",
+        "Quarterback carousel: Penix (IR), Andy Dalton (signed midseason after starting the year with the Eagles, benched after Week 15), now Daniel Jones. Jones needs a roster move to be active Sunday.",
+        "First-year head coach Kevin Stefanski. Final home game of the season. Atlanta is roughly a 3-point home underdog.",
+        "An SI headline said the Falcons lost a 'critical defender' to injury against Tampa Bay, but the player's name never surfaced in snippets (possibly S Jammie Robinson). CB Mike Hughes (ankle, Week 15) also has no update."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17",
+        "https://atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
+        "https://kelo.com/2026/12/27/daniel-jones-expected-to-start-again-for-falcons-vs-saints/",
+        "https://www.cbssports.com/fantasy/football/news/falcons-daniel-jones-reverts-to-practice-squad/",
+        "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+        "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-falcons-26-213903370.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/stefanski-bijan-and-london-will-play-if-healthy",
+        "https://heavy.com/sports/nfl/atlanta-falcons/falcons-drake-london-bijan-robinson-injuries",
+        "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html",
+        "https://www.espn.com/nfl/injuries",
+        "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
+        "https://www.si.com/betting/saints-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "SEA": {
+      "week16_result": "Won 20-13 vs LA at home on Christmas night (Fri Dec 25) to move to 10-5, a fourth straight win. Sam Darnold 19/23, 173 yards, 1 TD, no turnovers. RB Zach Charbonnet (concussion) and CB Josh Jobe (knee) were inactive.",
+      "qb": {
+        "starter": "Sam Darnold",
+        "backup": "Unverified (Nick Mullens was a game-day inactive in Week 16, so another QB dressed as the No. 2)",
+        "changed_from_week16": false,
+        "notes": "Darnold has 10 TD and 2 INT since returning from injury in Week 12 and has no reported injury now. Schedule-file QB (Darnold) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Zach Charbonnet",
+          "position": "RB",
+          "status": "Questionable",
+          "injury": "Concussion. Missed Week 16. Mike Macdonald said Dec 28 he is optimistic for Carolina but Charbonnet must practice this week to play. First real practice report Wed Dec 30.",
+          "starter": true,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+        },
+        {
+          "player": "Josh Jobe",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee (suspected MCL sprain). Missed Week 16. Macdonald hopeful for Carolina but he must practice to play.",
+          "starter": true,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+        },
+        {
+          "player": "Irvin Charles",
+          "position": "WR",
+          "status": "Questionable",
+          "injury": "Ribs. Surprise game-day inactive in Week 16 (core special teamer). He is on the 53, not on IR as carried last week. No Week 17 update yet.",
+          "starter": false,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183303/seahawks-vs-rams-inactives-key-special-teamer-irv-charles-out"
+        },
+        {
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "injury": "Still on IR. Macdonald said Dec 21 the team would wait at least another week to open his practice window. No designation reported since.",
+          "starter": false,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+        },
+        {
+          "player": "Anthony Bradford",
+          "position": "G",
+          "status": "IR",
+          "injury": "On IR after season-ending surgery.",
+          "starter": true,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+        },
+        {
+          "player": "Jadarian Price",
+          "position": "RB",
+          "status": "IR",
+          "injury": "On IR after season-ending surgery.",
+          "starter": false,
+          "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+        },
+        {
+          "player": "Elijah Arroyo",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "player": "Jake Bobo",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "player": "Bud Clark",
+          "position": "S",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "player": "Julian Neal",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "player": "Robbie Ouzts",
+          "position": "FB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        },
+        {
+          "player": "Mason Richman",
+          "position": "OL",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
+        }
+      ],
+      "context_notes": [
+        "STILL FIGHTING, NOT YET CLINCHED: 10-5, second in the NFC West, currently the NFC No. 7 seed. Seattle clinches a playoff berth with a win or tie at Carolina OR a Packers loss or tie (GB hosts HOU Monday night). About 91 percent to make the field per one tracker. Full motivation this week.",
+        "Resting starters: no coach comment about resting anyone in Week 17. One outlet noted that if Seattle locks up the 7 seed this week it would probably rest players in Week 18 at the Rams, not this week.",
+        "Rest edge: 9 days off after the Christmas game versus Carolina's normal week. Offset by cross-country travel and a 1 pm ET (10 am body-clock) kickoff.",
+        "Safety Ty Okada returned in Week 16. The Week 16 inactives were Charbonnet, Jobe, QB Nick Mullens, OTs Bobby Hart and Chase Lundt, DT Deven Eastern and Irvin Charles.",
+        "Seattle is 17-0 under Macdonald (postseason included) when it does not turn the ball over. Scoring 23.9 points per game (9th)."
+      ],
+      "sources": [
+        "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-16-win-over-the-rams-x2246",
+        "https://www.seahawks.com/news/sam-darnold-leads-seahawks-offense-to-another-efficient-turnover-free-performance-in-week-16",
+        "https://www.seattletimes.com/sports/seahawks/seahawks-vs-rams-on-christmas-updates-how-to-watch-playoff-picture/",
+        "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/charbonnet-concussion-could-play-vs-panthers",
+        "https://heavy.com/sports/nfl/seattle-seahawks/zach-charbonnet-injury-update-panthers/",
+        "https://www.fieldgulls.com/seattle-seahawks-injury-report/183303/seahawks-vs-rams-inactives-key-special-teamer-irv-charles-out",
+        "https://sports.yahoo.com/nfl/articles/seahawks-list-7-players-inactive-235638261.html",
+        "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out",
+        "https://www.seasidejoe.com/p/seahawks-playoff-scenarios-week-17",
+        "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-17-nfc-north-showdown-looming-and-qb-questions-in-the-afc-054746188.html",
+        "https://www.si.com/betting/seahawks-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://statz.ai/nfl/games/1107/seahawks-at-panthers/standings",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "CAR": {
+      "week16_result": "Won 16-6 at PIT (Sun Dec 27) to move to 9-6 and clinch a second straight NFC South title. Defense had five interceptions. Chuba Hubbard 27 carries for 124 yards and a TD, Bryce Young TD pass to Jalen Coker. Third straight win. LG Damien Lewis left with a knee injury.",
+      "qb": {
+        "starter": "Bryce Young",
+        "backup": "Unverified (backup not named in any snippet)",
+        "changed_from_week16": false,
+        "notes": "No injury or status concern reported for Young. Schedule-file QB (Young) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Damien Lewis",
+          "position": "G",
+          "status": "Doubtful",
+          "injury": "Knee, hurt Week 16 at PIT. Structurally a best-case result but week-to-week. Dave Canales said he needs substantial rest and any chance vs Seattle is a late-week decision. Torricelli Simpkins III replaced him.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/damien-lewis-knee-week-to-week"
+        },
+        {
+          "player": "Ikem Ekwonu",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Activated from PUP before Week 16 but was a game-day inactive at PIT. Canales hopeful he can help as early as Week 17 and is considering him at guard. He has practiced at both tackle spots.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/dave-canales-remains-hopeful-return-120004584.html"
+        },
+        {
+          "player": "Jaycee Horn",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Quadriceps (hurt Week 3). On IR but designated to return in mid-December, practicing. Must be activated by Jan 6. Canales hopes to get him back vs Seattle and will decide after Wed/Thu practices. Treat as questionable to be activated.",
+          "starter": true,
+          "source": "https://www.rotowire.com/football/headlines/jaycee-horn-injury-designated-to-return-from-ir-653654"
+        },
+        {
+          "player": "Mike Jackson",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Still on IR (groin per NBC). No return timeline reported.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/jaycee-horn-groin-to-practice-this-week"
+        },
+        {
+          "player": "Taylor Moton",
+          "position": "OT",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries"
+        },
+        {
+          "player": "Xavier Legette",
+          "position": "WR",
+          "status": "IR",
+          "injury": "Carried on IR last week. No 2026-dated update found (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries"
+        },
+        {
+          "player": "Nic Scourton",
+          "position": "EDGE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": true,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries"
+        },
+        {
+          "player": "Brady Christensen",
+          "position": "OL",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries"
+        },
+        {
+          "player": "Isaiah Simmons",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries"
+        }
+      ],
+      "context_notes": [
+        "CLINCHED the NFC South (second straight title) and a playoff spot at 9-6. Currently the NFC No. 3 seed after the Giants lost on Monday night. A win over Seattle plus a Giants loss at Dallas locks Carolina into the 3 seed.",
+        "Resting starters: no statement from Canales about resting healthy starters was found. He said 'As far as the three seed goes, love it', so the team is still playing for seeding this week. The playoff cushion does make it likely they are cautious with Damien Lewis.",
+        "Offensive line reshuffle: LG Lewis week-to-week, RT Taylor Moton on IR, Ekwonu just back from PUP and possibly moving inside to guard to get the best five on the field.",
+        "Secondary: both starting corners Jaycee Horn and Mike Jackson have been on IR. Horn is in his return window. The defense still intercepted five passes at Pittsburgh.",
+        "Offense averaging 28.1 points per game (5th). Seattle arrives on 9 days rest. First practice report is Wed Dec 30."
+      ],
+      "sources": [
+        "https://www.espn.com/nfl/game/_/gameId/401873144",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/damien-lewis-knee-week-to-week",
+        "https://sports.yahoo.com/nfl/articles/panthers-call-lg-damien-lewis-184257484.html",
+        "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-week-17-opponent-carolina-panthers-injuries",
+        "https://sports.yahoo.com/nfl/articles/dave-canales-remains-hopeful-return-120004584.html",
+        "https://www.yardbarker.com/nfl/articles/panthers_playoff_picture_is_starting_to_clear_up_going_into_week_17_with_two_tough_teams_standing_out_as_potential_opponents_in_the_first_round/s1_17313_44774368",
+        "https://www.rotowire.com/football/headlines/jaycee-horn-injury-designated-to-return-from-ir-653654",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/jaycee-horn-groin-to-practice-this-week",
+        "https://www.si.com/betting/seahawks-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://statz.ai/nfl/games/1107/seahawks-at-panthers/standings",
+        "https://www.nfl.com/standings/playoff-picture",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "IND": {
+      "week16_result": "Lost 41-23 at home to CIN (Sat Dec 26) to fall to 4-11. Anthony Richardson committed five turnovers (4 INT, 1 lost fumble) while running for 83 yards and a TD. He left for a series with a left elbow injury (Riley Leonard relieved) and returned. LT Bernhard Raimann left with a hip injury.",
+      "qb": {
+        "starter": "Anthony Richardson",
+        "backup": "Riley Leonard",
+        "changed_from_week16": false,
+        "notes": "Shane Steichen confirmed Richardson will start the final two games despite the five-turnover game. The left elbow (hit on a third-quarter fumble) was examined and is fine, and he also had right pectoral tightness in the first half. No practice status yet (first report Wed Dec 30). Schedule-file QB (Richardson) is correct. Last year's starter Daniel Jones is now with Atlanta."
+      },
+      "injuries": [
+        {
+          "player": "Anthony Richardson",
+          "position": "QB",
+          "status": "Probable",
+          "injury": "Left elbow contusion and right pectoral tightness in Week 16. Returned to the game, examined and cleared per Steichen. Confirmed starter.",
+          "starter": true,
+          "source": "https://bleacherreport.com/articles/25549266-anthony-richardson-returns-after-elbow-injury-latest-updates-colts-qb-vs-bengals"
+        },
+        {
+          "player": "Bernhard Raimann",
+          "position": "OT",
+          "status": "Questionable",
+          "injury": "Hip. Left Week 16 vs CIN. Status not updated by Steichen on Mon Dec 28. SI preview lists him questionable.",
+          "starter": true,
+          "source": "https://predictionmarketspicks.com/nfl/colts-vs-browns-week-17-2026"
+        },
+        {
+          "player": "Justin Walley",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Concussion. Out for Week 16. No Week 17 update yet.",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/several-changes-colts-second-week-024101154.html"
+        },
+        {
+          "player": "Akeem Davis-Gaither",
+          "position": "LB",
+          "status": "Probable",
+          "injury": "ACTIVATED from IR on Fri Dec 25 (knee, hurt Nov 1) and available in Week 16 with no designation. No longer absent, expected to start at LB.",
+          "starter": true,
+          "source": "https://www.colts.com/news/colts-activate-lb-akeem-davis-gaither-from-ir"
+        },
+        {
+          "player": "Sauce Gardner",
+          "position": "CB",
+          "status": "IR",
+          "injury": "Placed on IR in mid-December, 2026 season over.",
+          "starter": true,
+          "source": "https://www.stampedeblue.com/indianapolis-colts-news/131024/colts-make-roster-moves-including-anticipated-one-regarding-cb-sauce-gardner"
+        },
+        {
+          "player": "Grover Stewart",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Placed on IR before Week 16, season-ending.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/several-changes-colts-second-week-024101154.html"
+        },
+        {
+          "player": "CJ Allen",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Placed on IR before Week 16, season-ending.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/several-changes-colts-second-week-024101154.html"
+        },
+        {
+          "player": "Alec Pierce",
+          "position": "WR",
+          "status": "IR",
+          "injury": "On injured reserve per SI Week 17 preview. No return reported.",
+          "starter": true,
+          "source": "https://www.si.com/betting/colts-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+        },
+        {
+          "player": "Will Mallory",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Placed on IR Dec 19 per ESPN transactions.",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts582d14eb-da61-e505-cc40-d972a1b60ed1"
+        },
+        {
+          "player": "Mo Alie-Cox",
+          "position": "TE",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts582d14eb-da61-e505-cc40-d972a1b60ed1"
+        },
+        {
+          "player": "Jaylon Carlies",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts582d14eb-da61-e505-cc40-d972a1b60ed1"
+        }
+      ],
+      "context_notes": [
+        "ELIMINATED from the playoffs (4-11). ESPN's Week 16 clinching piece lists the Colts among the eliminated teams. The final two games are an evaluation of Anthony Richardson.",
+        "Resting starters: no comment about shutting anyone down. Steichen's only personnel statement was that Richardson stays the starter for both remaining games.",
+        "Defense has lost three starters to season-ending injuries in the past two to three weeks (Sauce Gardner, Grover Stewart, CJ Allen) and just gave up 41 points. LB Akeem Davis-Gaither is back from IR.",
+        "Left tackle is a concern if Raimann (hip) cannot go, against a Browns pass rush that is itself missing DT Maliek Collins.",
+        "Road game on 8 days rest (played Saturday). Cleveland is favored by roughly 4.5."
+      ],
+      "sources": [
+        "https://www.cbssports.com/fantasy/football/news/colts-anthony-richardson-will-start-week-17/",
+        "https://www.colts.com/news/colts-sticking-with-anthony-richardson-sr-as-starting-quarterback-who-aims-to-bounce-back-after-terrible-performance-in-week-16-loss-to-bengals",
+        "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
+        "https://sports.yahoo.com/nfl/articles/colts-lose-41-23-bengals-133912812.html",
+        "https://bleacherreport.com/articles/25549266-anthony-richardson-returns-after-elbow-injury-latest-updates-colts-qb-vs-bengals",
+        "https://www.colts.com/news/colts-activate-lb-akeem-davis-gaither-from-ir",
+        "https://www.stampedeblue.com/indianapolis-colts-news/131024/colts-make-roster-moves-including-anticipated-one-regarding-cb-sauce-gardner",
+        "https://www.espn.com/nfl/team/transactions/_/name/ind/indianapolis-colts582d14eb-da61-e505-cc40-d972a1b60ed1",
+        "https://sports.yahoo.com/nfl/articles/several-changes-colts-second-week-024101154.html",
+        "https://www.si.com/betting/colts-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+        "https://predictionmarketspicks.com/nfl/colts-vs-browns-week-17-2026",
+        "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16"
+      ]
+    },
+    "CLE": {
+      "week16_result": "Lost 23-20 in overtime at BAL (Sun Dec 27) to fall to 8-7. Rallied from 14 down in the fourth quarter (Denzel Ward 53-yard fumble-return TD) but lost on a 44-yard FG. Shedeur Sanders 23/37, 232 yards, 1 TD, sacked seven times. DT Maliek Collins tore his Achilles.",
+      "qb": {
+        "starter": "Shedeur Sanders",
+        "backup": "Dillon Gabriel",
+        "changed_from_week16": false,
+        "notes": "Todd Monken said Mon Dec 28 he is not considering a switch to Dillon Gabriel and is standing by Sanders. No injury reported for Sanders despite seven sacks. Gabriel became the No. 2 after Deshaun Watson's season-ending knee injury in Week 12. Schedule-file QB (Sanders) is correct."
+      },
+      "injuries": [
+        {
+          "player": "Maliek Collins",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Torn Achilles in Week 16 OT loss at BAL. Placed on IR Tue Dec 29, surgery this week, season over. Had 6.5 sacks in 14 starts.",
+          "starter": true,
+          "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve"
+        },
+        {
+          "player": "Mike Hall Jr.",
+          "position": "DT",
+          "status": "Questionable",
+          "injury": "Concussion. Ruled out and inactive for Week 16. Still must clear protocol to play Sunday vs IND. Expected back at practice.",
+          "starter": false,
+          "source": "https://www.wkbn.com/sports/cleveland-browns/browns-place-veteran-on-injured-reserve-sign-lb/"
+        },
+        {
+          "player": "Tyson Campbell",
+          "position": "CB",
+          "status": "Questionable",
+          "injury": "Knee (hurt Week 15). Ruled out and inactive for Week 16, the only Browns starter ruled out that week. No Week 17 update yet (first report Wed Dec 30).",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html"
+        },
+        {
+          "player": "Deshaun Watson",
+          "position": "QB",
+          "status": "IR",
+          "injury": "Season-ending knee injury in Week 12. Formal reserve listing not re-verified.",
+          "starter": false,
+          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/monken-not-considering-change-at-qb-for-week-17"
+        },
+        {
+          "player": "Carson Schwesinger",
+          "position": "LB",
+          "status": "IR",
+          "injury": "Carried on IR last week. A Heavy snippet calls the injury season-ending and a Week 16 live recap lists him on IR, but one summary of the Ravens site listed him as active for Week 16. CONFLICTING, treat as unverified.",
+          "starter": true,
+          "source": "https://sports.yahoo.com/nfl/articles/report-browns-lose-veteran-season-152856356.html"
+        },
+        {
+          "player": "Jeremiah Owusu-Koramoah",
+          "position": "LB",
+          "status": "PUP",
+          "injury": "Carried on PUP last week. No change reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html"
+        },
+        {
+          "player": "Kalia Davis",
+          "position": "DT",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html"
+        },
+        {
+          "player": "Teven Jenkins",
+          "position": "G",
+          "status": "IR",
+          "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html"
+        },
+        {
+          "player": "Joe Royer",
+          "position": "TE",
+          "status": "NFI",
+          "injury": "Carried on NFI last week. No change reported Dec 22-29 (not independently re-verified).",
+          "starter": false,
+          "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html"
+        }
+      ],
+      "context_notes": [
+        "STILL FIGHTING: 8-7, third in the AFC North and currently outside the AFC field. Reports say Cleveland must beat both IND and CIN (Week 18, away) and get a Steelers or Patriots loss to reach the playoffs. Must-win home finale, so no resting of starters.",
+        "Interior defensive line is thin: Maliek Collins (Achilles) to IR Dec 29, Kalia Davis already on IR, Mike Hall Jr. in concussion protocol. LB Krys Barnes was signed to the 53 and DT Chris Smith to the practice squad.",
+        "Pass protection is a concern after Sanders was sacked seven times at Baltimore (OL Tytus Howard played through a questionable tag), though Indianapolis' defense is depleted and allowed 41 last week. RB Quinshon Judkins returned in Week 16 from a two-game concussion absence.",
+        "First-year head coach Todd Monken publicly backed Sanders. Browns are roughly 4.5-point favorites. Week 16 inactives were DT Mike Hall Jr., CB Tyson Campbell, WR Isaiah Bond, QB Taylen Green, LB Justin Jefferson, C Parker Brailsford and DE Derek Barnett.",
+        "The Bengals can clinch the AFC North on Thursday night before Cleveland plays, which would leave only the wild-card route."
+      ],
+      "sources": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/monken-not-considering-change-at-qb-for-week-17",
+        "https://www.dawgsbynature.com/cleveland-browns-news/142232/browns-hc-todd-monken-shedeur-sanders-starter-week-17-dillon-gabriel-colts",
+        "https://www.fantasypros.com/nfl/news/629736/shedeur-sanders-to-remain-browns-starter-week-17.php",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve",
+        "https://www.wkbn.com/sports/cleveland-browns/browns-place-veteran-on-injured-reserve-sign-lb/",
+        "https://nfltraderumors.co/browns-officially-place-dt-maliek-collins-on-ir-among-three-moves/",
+        "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html",
+        "https://bleacherreport.com/articles/25549562-ravens-beat-browns-ot-box-score-stats-highlights-shedeur-sanders-henry-top-players",
+        "https://sports.yahoo.com/nfl/articles/3-takeaways-browns-disappointing-week-214811170.html",
+        "https://sports.yahoo.com/nfl/articles/report-browns-lose-veteran-season-152856356.html",
+        "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
+        "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+        "https://predictionmarketspicks.com/nfl/colts-vs-browns-week-17-2026",
+        "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/browns-announce-week-16-inactives-vs-ravens",
+        "https://www.dawgsbynature.com/cleveland-browns-injuries/141945/browns-ravens-inactives-cleveland-gets-two-starters-active-while-baltimores-secondary-banged-up",
+        "https://baltimoreravens.com/news/ravens-browns-inactives-kyle-hamilton-marlon-humphrey-week-16-2026",
+        "https://vavel.com/en-us/nfl/2026/12/27/1285233-browns-vs-ravens-live-nfl-score-updates-and-touchdowns.html"
+      ]
+    }
+  }
+}
