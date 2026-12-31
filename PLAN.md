@@ -306,3 +306,6 @@ Week 16 went 13-3 (log loss 0.547, market moneyline 0.546). Pooled over 238 game
 the market moneyline are both at 0.611; all grids are flat, so no parameter changes.
 `build_manual` now ignores statuses in the base overrides file once a weekly file exists (they
 were Week 1 snapshots). Details in `output/week16_2026_postmortem.md`.
+Thursday refresh (Dec 31): official BAL/CIN designations and Wednesday practice reports applied
+(nflverse injuries file plus `data/research/wk17/designations.json`); BUF trim removed, NYJ split
+65/35 for Geno Smith. No pick changed.

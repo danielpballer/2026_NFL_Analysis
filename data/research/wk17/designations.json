@@ -1,0 +1,170 @@
+{
+ "collected_on": "2026-12-31",
+ "note": "Thursday refresh: Wednesday practice participation for Saturday and Sunday teams. Baltimore and Cincinnati use the official final report in the nflverse file.",
+ "teams": {
+  "ATL": {
+   "injuries": [
+    {
+     "player": "Bijan Robinson",
+     "position": "RB",
+     "status": "Active",
+     "injury": "knee; full participant Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    },
+    {
+     "player": "James Pearce Jr.",
+     "position": "DE",
+     "status": "Out",
+     "injury": "reported to be released after a fight with a teammate",
+     "starter": true,
+     "source": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html"
+    }
+   ]
+  },
+  "BUF": {
+   "injuries": [
+    {
+     "player": "Greg Rousseau",
+     "position": "DE",
+     "status": "Questionable",
+     "injury": "knee; limited Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    },
+    {
+     "player": "Dawson Knox",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "ankle; did not practice Wednesday",
+     "starter": false,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "CLE": {
+   "injuries": [
+    {
+     "player": "Mike Hall Jr.",
+     "position": "DT",
+     "status": "Active",
+     "injury": "concussion; full participant Wednesday",
+     "starter": false,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "DEN": {
+   "injuries": [
+    {
+     "player": "Mike McGlinchey",
+     "position": "OT",
+     "status": "Active",
+     "injury": "ankle; full participant Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "DET": {
+   "injuries": [
+    {
+     "player": "Jahmyr Gibbs",
+     "position": "RB",
+     "status": "Active",
+     "injury": "hip contusion; not on Wednesday's report",
+     "starter": true,
+     "source": "https://www.1045thezone.com/2026/12/30/lions-jahmyr-gibbs-off-injury-report-ahead-of-bears-showdown/"
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "position": "WR",
+     "status": "Active",
+     "injury": "ribs; full participant Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    },
+    {
+     "player": "Blake Miller",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "knee; limited Wednesday in his return to practice",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "IND": {
+   "injuries": [
+    {
+     "player": "Justin Walley",
+     "position": "CB",
+     "status": "Active",
+     "injury": "concussion; full participant Wednesday",
+     "starter": false,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "JAX": {
+   "injuries": [
+    {
+     "player": "Brian Thomas Jr.",
+     "position": "WR",
+     "status": "Doubtful",
+     "injury": "hamstring; did not practice Wednesday ahead of a Saturday game",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "KC": {
+   "injuries": [
+    {
+     "player": "Xavier Worthy",
+     "position": "WR",
+     "status": "Doubtful",
+     "injury": "left shoulder; has not practiced this week ahead of a Saturday game",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "MIN": {
+   "injuries": [
+    {
+     "player": "James Pierre",
+     "position": "CB",
+     "status": "Active",
+     "injury": "concussion; full participant Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "NYJ": {
+   "injuries": [
+    {
+     "player": "Dylan Parham",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "knee; limited Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  },
+  "WAS": {
+   "injuries": [
+    {
+     "player": "Stefon Diggs",
+     "position": "WR",
+     "status": "Active",
+     "injury": "illness; held out Wednesday",
+     "starter": true,
+     "source": "nflverse injuries file (Wednesday Dec 30 practice report)"
+    }
+   ]
+  }
+ }
+}

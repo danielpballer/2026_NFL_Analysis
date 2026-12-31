@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "collected_on": "2026-12-29",
+ "collected_on": "2026-12-31",
  "teams": {
   "CIN": {
    "starter": "Joe Burrow",
@@ -37,7 +37,7 @@
    "pbp_name": "S.Rattler",
    "new_to_team": false,
    "rookie": false,
-   "notes": "Rattler won 41-16 over Arizona; his number is raised from -3.0. Tyler Shough is out again.",
+   "notes": "Rattler starts again; Tyler Shough has been placed on IR, ending his season.",
    "value_override": -2.5,
    "schedule_projected_starter": "Spencer Rattler"
   },
@@ -146,17 +146,16 @@
    "pbp_name": "J.Allen",
    "new_to_team": false,
    "rookie": false,
-   "notes": "Buffalo takes the AFC's top seed with a win, or earlier if Jacksonville loses on Saturday; in that case the Bills would have nothing at stake. Joe Brady says the starters play regardless. Allen's number is trimmed for a small chance he exits early.",
+   "notes": "Joe Brady says Josh Allen and the starters play against Miami whatever happens in Jacksonville on Saturday; a win secures the AFC's top seed. The early trim to Allen's number is removed.",
    "schedule_projected_starter": "Josh Allen",
-   "value_override": 3.0,
-   "extra_sd": 1.0
+   "extra_sd": 0.5
   },
   "NE": {
    "starter": "Tommy DeVito",
    "pbp_name": "T.DeVito",
    "new_to_team": true,
    "rookie": false,
-   "notes": "DeVito was benched in the fourth quarter of the 34-0 loss to the Jets but starts again; Drake Maye is ruled out. His number is lowered from -2.5.",
+   "notes": "DeVito was limited Wednesday with a chest injury and starts; Drake Maye did not practice.",
    "schedule_projected_starter": "Tommy DeVito",
    "value_override": -3.2,
    "extra_sd": 1.0
@@ -174,10 +173,10 @@
    "pbp_name": "G.Smith",
    "new_to_team": true,
    "rookie": false,
-   "notes": "Smith left the win over New England in the first quarter with a low-grade MCL sprain; Glenn says he starts if healthy. Rookie Cade Klubnik finished the 34-0 win. Priced as a coin flip between them.",
+   "notes": "Smith was limited Wednesday with the MCL sprain and is taking first-team reps; Glenn says he plays if ready. Priced 65/35 Smith over rookie Cade Klubnik.",
    "schedule_projected_starter": "Geno Smith",
    "value_override": -3.5,
-   "extra_sd": 1.0
+   "extra_sd": 0.75
   },
   "MIN": {
    "starter": "Kirk Cousins",
@@ -221,7 +220,7 @@
    "pbp_name": "D.Allar",
    "new_to_team": false,
    "rookie": true,
-   "notes": "Will Howard threw four interceptions against Carolina and was benched; McCarthy named rookie Drew Allar for his first NFL start. Mason Rudolph is expected to miss the rest of the regular season.",
+   "notes": "Rookie Drew Allar makes his first NFL start; Mason Rudolph did not practice.",
    "schedule_projected_starter": "Will Howard",
    "value_override": -4.5,
    "extra_sd": 1.5

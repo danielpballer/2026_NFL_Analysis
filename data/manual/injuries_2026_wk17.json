@@ -1,13 +1,21 @@
 {
   "season": 2026,
   "week": 17,
-  "collected_on": "2026-12-29",
-  "official_report_rows": 0,
-  "practice_fallback_rows": 0,
-  "friday_designation_rows": 0,
+  "collected_on": "2026-12-31",
+  "official_report_rows": 9,
+  "practice_fallback_rows": 44,
+  "friday_designation_rows": 15,
   "method": "web search summaries (data/research/wk17) plus the official nflverse injury report when published, cross-checked with roster status codes",
   "warnings": [
+    "Jaylinn Hawkins: roster reserve list but research status Questionable; using roster (IR)",
+    "Billy Bowman Jr.: roster reserve list but research status Questionable; using roster (IR)",
+    "Dennis Gardeck: roster reserve list but research status Questionable; using roster (IR)",
+    "Teair Tart: roster reserve list but research status Questionable; using roster (IR)",
     "Tyler Baron: roster reserve list but research status Probable; using roster (IR)",
+    "Antoine Winfield Jr.: roster reserve list but research status Questionable; using roster (IR)",
+    "Josiah Trotter: roster reserve list but research status Questionable; using roster (IR)",
+    "Alontae Taylor: roster reserve list but research status Questionable; using roster (IR)",
+    "Michael Mayer: roster reserve list but research status Questionable; using roster (IR)",
     "Milo Eifler: research says TEN, roster says ['SF']; dropped"
   ],
   "teams": {
@@ -44,6 +52,17 @@
           "source": "https://sports.yahoo.com/nfl/teams/baltimore/injuries/",
           "roster_status": "RES/R01",
           "slot": "C"
+        },
+        {
+          "player": "Jaylinn Hawkins",
+          "position": "S",
+          "status": "IR",
+          "starter": false,
+          "star": false,
+          "injury": "Back. INACTIVE in Week 16 vs CLE and DNP on Mon Dec 28 estimated report, so leaning toward missing a second game. No game designation yet.",
+          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
+          "roster_status": "RES/R01",
+          "slot": "S"
         },
         {
           "player": "John Jenkins",
@@ -100,58 +119,46 @@
           "slot": "EDGE"
         },
         {
-          "player": "Calais Campbell",
-          "position": "DL",
-          "status": "Questionable",
+          "player": "Chidobe Awuzie",
+          "position": "CB",
+          "status": "Out",
+          "injury": "official report: Neck",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": false,
-          "injury": "Rest/ribs. DNP on Mon Dec 28 estimated report. Rest component suggests he is likelier to play than the other DNPs.",
-          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
-          "roster_status": "ACT/A01",
-          "slot": "DL"
-        },
-        {
-          "player": "Jaylinn Hawkins",
-          "position": "S",
-          "status": "Questionable",
-          "starter": false,
-          "star": false,
-          "injury": "Back. INACTIVE in Week 16 vs CLE and DNP on Mon Dec 28 estimated report, so leaning toward missing a second game. No game designation yet.",
-          "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
-          "roster_status": "ACT/I01",
-          "slot": "S"
+          "roster_status": "official-report"
         },
         {
           "player": "Kyle Hamilton",
           "position": "S",
-          "status": "Questionable",
+          "status": "Out",
+          "injury": "official report: Groin",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": true,
-          "injury": "Groin. Played in Week 16 after carrying a designation, then DNP on Mon Dec 28 estimated (walkthrough) report. No game designation yet (final report due Wed Dec 30).",
-          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17",
-          "roster_status": "ACT/A01",
+          "roster_status": "official-report",
           "slot": "S"
         },
         {
           "player": "Marlon Humphrey",
           "position": "CB",
-          "status": "Questionable",
+          "status": "Out",
+          "injury": "official report: Stinger",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": true,
-          "injury": "Stinger. Played in Week 16 after carrying a designation, then DNP on Mon Dec 28 estimated report. No game designation yet.",
-          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17",
-          "roster_status": "ACT/A01",
+          "roster_status": "official-report",
           "slot": "CB1"
         },
         {
           "player": "Ronnie Stanley",
           "position": "OT",
-          "status": "Questionable",
+          "status": "Out",
+          "injury": "official report: Ankle",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": true,
-          "injury": "Ankle. Left Week 16 win vs CLE, DNP on Mon Dec 28 estimated report. Short week makes him a real doubt. Carson Vinson finished the game at LT and would start. No game designation yet.",
-          "source": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/89265/kyle-hamilton-ronnie-stanley-miss-ravens-1st-practice-of-week-17",
-          "roster_status": "ACT/A01",
+          "roster_status": "official-report",
           "slot": "LT"
         },
         {
@@ -160,20 +167,21 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "ACTIVATED from IR on Mon Dec 28. Available for Thursday (no longer absent).",
+          "injury": "ACTIVATED from IR on Mon Dec 28. Available for Thursday (no longer absent). [not on official report: active]",
           "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
           "roster_status": "ACT/A01",
           "slot": "CB2"
         },
         {
-          "player": "Chidobe Awuzie",
-          "position": "CB",
+          "player": "Calais Campbell",
+          "position": "DL",
           "status": "Probable",
-          "starter": false,
+          "starter": true,
           "star": false,
-          "injury": "Neck. Limited on Mon Dec 28 estimated report.",
+          "injury": "Rest/ribs. DNP on Mon Dec 28 estimated report. Rest component suggests he is likelier to play than the other DNPs. [not on official report: active]",
           "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
-          "roster_status": "ACT/A01"
+          "roster_status": "ACT/A01",
+          "slot": "DL"
         },
         {
           "player": "Kaimon Rucker",
@@ -181,7 +189,7 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "Shoulder. Limited on Mon Dec 28 estimated report.",
+          "injury": "Shoulder. Limited on Mon Dec 28 estimated report. [not on official report: active]",
           "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
           "roster_status": "ACT/A01"
         },
@@ -191,7 +199,7 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "Foot. Limited on Mon Dec 28 estimated report.",
+          "injury": "Foot. Limited on Mon Dec 28 estimated report. [not on official report: active]",
           "source": "https://sports.yahoo.com/nfl/articles/ravens-14-players-first-injury-011442913.html",
           "roster_status": "ACT/A01"
         },
@@ -201,9 +209,9 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return.",
+          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return. [not on official report: active]",
           "source": "https://sports.yahoo.com/nfl/articles/cbs-nate-wiggins-keyon-martin-020114818.html",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Nate Wiggins",
@@ -211,9 +219,9 @@
           "status": "Probable",
           "starter": true,
           "star": false,
-          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return.",
+          "injury": "Concussion. Missed two games, full participant on Mon Dec 28 estimated report. On track to return. [not on official report: active]",
           "source": "https://sports.yahoo.com/nfl/articles/cbs-nate-wiggins-keyon-martin-020114818.html",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB1"
         }
       ],
@@ -287,7 +295,7 @@
           "star": false,
           "injury": "Carried on IR last week. No activation reported Dec 22-29 (not independently re-verified).",
           "source": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals",
-          "roster_status": "not-on-2026-roster-file",
+          "roster_status": "ACT/A01",
           "slot": "NCB"
         },
         {
@@ -312,69 +320,69 @@
           "slot": "TE2"
         },
         {
-          "player": "Shemar Stewart",
-          "position": "DE",
-          "status": "Out",
-          "starter": true,
-          "star": false,
-          "injury": "Left knee from Week 16 at IND. Week-to-week, no surgery needed. Reported (Rapoport) that he will not play Thursday. DNP Mon Dec 28. Not placed on IR as of Dec 29.",
-          "source": "https://sports.yahoo.com/nfl/articles/cincinnati-bengals-stewart-considered-week-045900587.html",
-          "roster_status": "ACT/A01",
-          "slot": "EDGE"
-        },
-        {
           "player": "Cedric Johnson",
           "position": "DE",
-          "status": "Doubtful",
-          "starter": false,
-          "star": false,
-          "injury": "Shoulder (hurt Dec 20). Out in Week 16, DNP Mon Dec 28, Taylor called him week-to-week. Not officially ruled out yet.",
-          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness",
-          "roster_status": "ACT/I01"
-        },
-        {
-          "player": "Dax Hill",
-          "position": "CB",
-          "status": "Doubtful",
+          "status": "Out",
+          "injury": "official report: Shoulder",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": false,
-          "injury": "Concussion and shoulder from Week 16 at IND. DNP Mon Dec 28, in concussion protocol on a 5-day turnaround. Zac Taylor said availability is in serious doubt. One earlier report already called him out for TNF. No official designation yet.",
-          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/dax-hill-injury-update-concussion-protocol-shoulder-injury-zac-taylor/",
-          "roster_status": "not-on-2026-roster-file",
-          "slot": "CB2"
-        },
-        {
-          "player": "Chase Brown",
-          "position": "RB",
-          "status": "Questionable",
-          "starter": true,
-          "star": false,
-          "injury": "Ankle. Missed Week 16 despite a full Thursday practice. Estimated FULL on Mon Dec 28. Team taking it day to day but he appears on track to return.",
-          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/",
-          "roster_status": "ACT/I01",
-          "slot": "RB1"
+          "roster_status": "official-report"
         },
         {
           "player": "Dalton Risner",
           "position": "G",
-          "status": "Questionable",
+          "status": "Out",
+          "injury": "official report: Illness",
           "starter": true,
+          "source": "nflverse injuries file",
           "star": false,
-          "injury": "Illness. DNP on Mon Dec 28 estimated report.",
-          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness",
-          "roster_status": "ACT/A01",
+          "roster_status": "official-report",
           "slot": "G"
+        },
+        {
+          "player": "Daxton Hill",
+          "position": "CB",
+          "status": "Out",
+          "injury": "official report: Concussion",
+          "starter": true,
+          "source": "nflverse injuries file",
+          "star": false,
+          "roster_status": "official-report",
+          "slot": "CB2"
+        },
+        {
+          "player": "Shemar Stewart",
+          "position": "DE",
+          "status": "Out",
+          "injury": "official report: Knee",
+          "starter": true,
+          "source": "nflverse injuries file",
+          "star": false,
+          "roster_status": "official-report",
+          "slot": "EDGE"
         },
         {
           "player": "Swayze Bozeman",
           "position": "LB",
-          "status": "Questionable",
+          "status": "Out",
+          "injury": "official report: Neck",
           "starter": false,
+          "source": "nflverse injuries file",
           "star": false,
-          "injury": "DNP on Mon Dec 28 estimated report. Injury not stated in snippets.",
-          "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness",
-          "roster_status": "ACT/I01",
+          "roster_status": "official-report",
           "slot": "LB"
+        },
+        {
+          "player": "Chase Brown",
+          "position": "RB",
+          "status": "Probable",
+          "starter": true,
+          "star": false,
+          "injury": "Ankle. Missed Week 16 despite a full Thursday practice. Estimated FULL on Mon Dec 28. Team taking it day to day but he appears on track to return. [not on official report: active]",
+          "source": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/",
+          "roster_status": "ACT/A01",
+          "slot": "RB1"
         },
         {
           "player": "Colbie Young",
@@ -382,9 +390,9 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "Ribs. Full participant on Mon Dec 28 estimated report.",
+          "injury": "Ribs. Full participant on Mon Dec 28 estimated report. [not on official report: active]",
           "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR3"
         },
         {
@@ -393,7 +401,7 @@
           "status": "Probable",
           "starter": true,
           "star": false,
-          "injury": "Rest day. DNP on Mon Dec 28 estimated report (non-injury).",
+          "injury": "Rest day. DNP on Mon Dec 28 estimated report (non-injury). [not on official report: active]",
           "source": "https://www.cincyjungle.com/cincinnati-bengals-injuries/210008/bengals-vs-ravens-injury-report-chase-brown-news-dalton-risner-illness",
           "roster_status": "ACT/A01"
         },
@@ -403,7 +411,7 @@
           "status": "Probable",
           "starter": false,
           "star": false,
-          "injury": "Knee. Limited on Mon Dec 28 estimated report. Started in place of Chase Brown in Week 16 and scored a receiving TD.",
+          "injury": "Knee. Limited on Mon Dec 28 estimated report. Started in place of Chase Brown in Week 16 and scored a receiving TD. [not on official report: active]",
           "source": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-monday-injury-report-vs-ravens-nfl-week-17-joe-burrow-chase-brown/",
           "roster_status": "ACT/A01"
         }
@@ -567,7 +575,7 @@
           "star": false,
           "injury": "Hamstring. Ruled out for Week 16 vs ARI. No Week 17 update yet (first practice report Wed Dec 30).",
           "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "DE"
         },
         {
@@ -578,8 +586,18 @@
           "star": false,
           "injury": "Knee. Ruled out for Week 16 vs ARI. No Week 17 update yet (first practice report Wed Dec 30).",
           "source": "https://sports.yahoo.com/nfl/articles/saints-vs-cardinals-injury-report-015442005.html",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR3"
+        },
+        {
+          "player": "Audric Estime",
+          "position": "RB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -616,6 +634,17 @@
           "slot": "CB1"
         },
         {
+          "player": "Billy Bowman Jr.",
+          "position": "DB",
+          "status": "IR",
+          "starter": false,
+          "star": false,
+          "injury": "Hamstring. DNP and OUT for Week 16. No Week 17 update yet.",
+          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html",
+          "roster_status": "RES/R01",
+          "slot": "NCB"
+        },
+        {
           "player": "Cameron Williams",
           "position": "OT",
           "status": "IR",
@@ -623,7 +652,7 @@
           "star": false,
           "injury": "carried over from Week 16: Carried on IR in Week 15. No Dec 16+ update found, presumed still out (unverified).",
           "source": "data/manual/injuries_2026_wk16.json",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Da'Shawn Hand",
@@ -749,26 +778,25 @@
           "roster_status": "RES/R05"
         },
         {
-          "player": "Bijan Robinson",
-          "position": "RB",
-          "status": "Questionable",
+          "player": "James Pearce Jr.",
+          "position": "DE",
+          "status": "Out",
           "starter": true,
-          "star": true,
-          "injury": "Knee (stiff and swollen, no structural damage). Missed Week 16. Stefanski called him day-to-day on Dec 28 with a better update due Wed Dec 30. Will play if healthy, not being shut down.",
-          "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/stefanski-bijan-and-london-will-play-if-healthy",
-          "roster_status": "ACT/I01",
-          "slot": "RB1"
+          "star": false,
+          "injury": "Friday designation: reported to be released after a fight with a teammate",
+          "source": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html",
+          "roster_status": "friday-designation",
+          "slot": "EDGE"
         },
         {
-          "player": "Billy Bowman Jr.",
-          "position": "DB",
+          "player": "Corey Levin",
+          "position": "C",
           "status": "Questionable",
-          "starter": false,
+          "starter": true,
           "star": false,
-          "injury": "Hamstring. DNP and OUT for Week 16. No Week 17 update yet.",
-          "source": "https://sports.yahoo.com/nfl/articles/falcons-bucs-final-week-16-204825123.html",
-          "roster_status": "ACT/I01",
-          "slot": "NCB"
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         },
         {
           "player": "Drake London",
@@ -778,8 +806,18 @@
           "star": true,
           "injury": "Concussion protocol. Missed Week 16. Day-to-day per Stefanski on Dec 28. Needs a full practice to clear. Will play if healthy, not being shut down.",
           "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/stefanski-bijan-and-london-will-play-if-healthy",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR1"
+        },
+        {
+          "player": "Gervon Dexter Sr.",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         },
         {
           "player": "Jammie Robinson",
@@ -790,6 +828,17 @@
           "injury": "Wrist, hurt in Week 16 vs TB (questionable to return). Day-to-day per Stefanski on Dec 28.",
           "source": "https://heavy.com/sports/nfl/atlanta-falcons/falcons-drake-london-bijan-robinson-injuries",
           "roster_status": "ACT/A01"
+        },
+        {
+          "player": "Bijan Robinson",
+          "position": "RB",
+          "status": "Probable",
+          "starter": true,
+          "star": true,
+          "injury": "Knee (stiff and swollen, no structural damage). Missed Week 16. Stefanski called him day-to-day on Dec 28 with a better update due Wed Dec 30. Will play if healthy, not being shut down. | Friday designation: knee; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "RB1"
         }
       ],
       "notes": [
@@ -857,7 +906,7 @@
           "star": false,
           "injury": "Still on IR. Macdonald said Dec 21 the team would wait at least another week to open his practice window. No designation reported since.",
           "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers",
-          "roster_status": "RES/R01"
+          "roster_status": "RES/R48"
         },
         {
           "player": "Irvin Charles",
@@ -867,7 +916,7 @@
           "star": false,
           "injury": "carried over from Week 16: No update found in Dec 16-22 coverage. Carried as absent last week and presumed unchanged ",
           "source": "data/manual/injuries_2026_wk16.json",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Jadarian Price",
@@ -928,7 +977,7 @@
           "star": false,
           "injury": "Knee (suspected MCL sprain). Missed Week 16. Macdonald hopeful for Carolina but he must practice to play.",
           "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB2"
         },
         {
@@ -939,8 +988,30 @@
           "star": false,
           "injury": "Concussion. Missed Week 16. Mike Macdonald said Dec 28 he is optimistic for Carolina but Charbonnet must practice this week to play. First real practice report Wed Dec 30.",
           "source": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "RB2"
+        },
+        {
+          "player": "DeMarcus Lawrence",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Shoulder); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "DE"
+        },
+        {
+          "player": "Quenton Nelson",
+          "position": "G",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LG"
         }
       ],
       "notes": [
@@ -1093,7 +1164,7 @@
           "star": false,
           "injury": "Activated from PUP before Week 16 but was a game-day inactive at PIT. Canales hopeful he can help as early as Week 17 and is considering him at guard. He has practiced at both tackle spots.",
           "source": "https://sports.yahoo.com/nfl/articles/dave-canales-remains-hopeful-return-120004584.html",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "LT"
         }
       ],
@@ -1239,15 +1310,25 @@
           "slot": "LT"
         },
         {
-          "player": "Justin Walley",
-          "position": "CB",
+          "player": "Jaylahn Tuimoloau",
+          "position": "DE",
           "status": "Questionable",
           "starter": true,
           "star": false,
-          "injury": "Concussion. Out for Week 16. No Week 17 update yet.",
-          "source": "https://sports.yahoo.com/nfl/articles/several-changes-colts-second-week-024101154.html",
-          "roster_status": "ACT/I01",
-          "slot": "NCB"
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Tanor Bortolini",
+          "position": "C",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "C"
         },
         {
           "player": "Akeem Davis-Gaither",
@@ -1259,6 +1340,17 @@
           "source": "https://www.colts.com/news/colts-activate-lb-akeem-davis-gaither-from-ir",
           "roster_status": "ACT/A01",
           "slot": "LB"
+        },
+        {
+          "player": "Justin Walley",
+          "position": "CB",
+          "status": "Probable",
+          "starter": true,
+          "star": false,
+          "injury": "Concussion. Out for Week 16. No Week 17 update yet. | Friday designation: concussion; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "NCB"
         }
       ],
       "notes": [
@@ -1314,7 +1406,7 @@
           "star": false,
           "injury": "Torn Achilles in Week 16 OT loss at BAL. Placed on IR Tue Dec 29, surgery this week, season over. Had 6.5 sacks in 14 starts.",
           "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve",
-          "roster_status": "ACT/A01",
+          "roster_status": "RES/R01",
           "slot": "DT"
         },
         {
@@ -1350,15 +1442,37 @@
           "roster_status": "RES/R49"
         },
         {
-          "player": "Mike Hall Jr.",
-          "position": "DT",
+          "player": "Grant Delpit",
+          "position": "S",
           "status": "Questionable",
           "starter": true,
           "star": false,
-          "injury": "Concussion. Ruled out and inactive for Week 16. Still must clear protocol to play Sunday vs IND. Expected back at practice.",
-          "source": "https://www.wkbn.com/sports/cleveland-browns/browns-place-veteran-on-injured-reserve-sign-lb/",
-          "roster_status": "ACT/I01",
+          "injury": "did not practice midweek (Rib); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "S"
+        },
+        {
+          "player": "Mason Graham",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Groin); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
           "slot": "DT"
+        },
+        {
+          "player": "Ronnie Hickman Jr.",
+          "position": "S",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Back); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "S"
         },
         {
           "player": "Tyson Campbell",
@@ -1368,8 +1482,19 @@
           "star": false,
           "injury": "Knee (hurt Week 15). Ruled out and inactive for Week 16, the only Browns starter ruled out that week. No Week 17 update yet (first report Wed Dec 30).",
           "source": "https://sports.yahoo.com/nfl/articles/final-injury-report-browns-week-025459345.html",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB1"
+        },
+        {
+          "player": "Mike Hall Jr.",
+          "position": "DT",
+          "status": "Probable",
+          "starter": true,
+          "star": false,
+          "injury": "Concussion. Ruled out and inactive for Week 16. Still must clear protocol to play Sunday vs IND. Expected back at practice. | Friday designation: concussion; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "DT"
         }
       ],
       "notes": [
@@ -1441,7 +1566,7 @@
           "star": false,
           "injury": "High ankle sprain. Eligible to be activated but had not been as of Dec 23-24. No activation found since. STILL OUT as far as known.",
           "source": "https://bigblueinteractive.com/2026/12/23/new-york-giants-activate-korie-black-off-of-injured-reserve/",
-          "roster_status": "RES/R01",
+          "roster_status": "RES/R48",
           "slot": "CB1"
         },
         {
@@ -1517,6 +1642,17 @@
           "source": "https://bigblueinteractive.com/2026/12/23/new-york-giants-activate-korie-black-off-of-injured-reserve/",
           "roster_status": "ACT/A01",
           "slot": "CB2"
+        },
+        {
+          "player": "Francis Mauigoa",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "RT"
         }
       ],
       "notes": [
@@ -1705,8 +1841,39 @@
           "star": false,
           "injury": "Back spasms, inactive for Week 16 (source snippet gave surname only, first name inferred). Week 17 status not yet reported.",
           "source": "https://dallascowboys.com/news/pic-6-news-and-notes-from-cowboys-30-24-loss-to-jaguars",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "S"
+        },
+        {
+          "player": "James Houston",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Jonathan Mingo",
+          "position": "WR",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Marist Liufau",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": false,
+          "star": false,
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LB"
         }
       ],
       "notes": [
@@ -1865,6 +2032,16 @@
           "slot": "WR1"
         },
         {
+          "player": "Brandon Coleman",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
           "player": "Charles Omenihu",
           "position": "DE",
           "status": "Questionable",
@@ -1872,7 +2049,7 @@
           "star": false,
           "injury": "Calf. Out Week 16 and did not practice Tue Dec 29 per Quinn. Trending toward missing a short-week game. Starter role not verified.",
           "source": "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "EDGE"
         },
         {
@@ -1893,7 +2070,7 @@
           "star": false,
           "injury": "Groin. Out Week 16 and did not practice Tue Dec 29 per Quinn. Trending toward missing a short-week game.",
           "source": "https://heavy.com/sports/nfl/washington-commanders/deatrich-wise-ir-charles-omenihu-injury-jauan-jennings-jaguars/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "S"
         },
         {
@@ -1904,8 +2081,19 @@
           "star": false,
           "injury": "Quadriceps. Out Week 16. Sat out Tuesday Dec 29 walkthrough but has resumed field work. Quinn is 'optimistic' he returns Saturday ('There's a reason we didn't put him on IR').",
           "source": "https://www.hogshaven.com/pressers/465418/dan-quinn-optimistic-about-treylon-burks-theres-a-reason-we-didnt-put-him-on-ir",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR2"
+        },
+        {
+          "player": "Stefon Diggs",
+          "position": "WR",
+          "status": "Probable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Illness); no game designation yet | Friday designation: illness; held out Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "practice-report",
+          "slot": "WR1"
         }
       ],
       "notes": [
@@ -1981,6 +2169,16 @@
           "slot": "DT"
         },
         {
+          "player": "Dennis Gardeck",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "star": false,
+          "injury": "Listed questionable in SI Week 17 preview (Dec 28-29), injury not specified.",
+          "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+          "roster_status": "RES/R01"
+        },
+        {
           "player": "Eric Murray",
           "position": "S",
           "status": "IR",
@@ -2036,23 +2234,13 @@
         {
           "player": "Brian Thomas Jr.",
           "position": "WR",
-          "status": "Questionable",
+          "status": "Doubtful",
           "starter": true,
           "star": true,
-          "injury": "Hamstring, suffered in the fourth quarter Dec 27 at Dallas. ESPN lists him questionable for Washington.",
-          "source": "https://athlonsports.com/nfl/jacksonville-jaguars/jacksonville-jaguars-brian-thomas-jr-hamstring-injury-update-dallas-cowboys",
+          "injury": "Hamstring, suffered in the fourth quarter Dec 27 at Dallas. ESPN lists him questionable for Washington. | Friday designation: hamstring; did not practice Wednesday ahead of a Saturday game",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
           "roster_status": "ACT/A01",
           "slot": "WR1"
-        },
-        {
-          "player": "Dennis Gardeck",
-          "position": "LB",
-          "status": "Questionable",
-          "starter": false,
-          "star": false,
-          "injury": "Listed questionable in SI Week 17 preview (Dec 28-29), injury not specified.",
-          "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
-          "roster_status": "ACT/A01"
         },
         {
           "player": "Jessie Bates III",
@@ -2076,6 +2264,16 @@
           "roster_status": "ACT/A01"
         },
         {
+          "player": "Nate Boerkircher",
+          "position": "TE",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
           "player": "Travis Hunter",
           "position": "WR",
           "status": "Questionable",
@@ -2083,8 +2281,19 @@
           "star": false,
           "injury": "Thumb per NFL.com/CBS (one outlet says wrist). Questionable on the Week 16 report and reportedly did not play. Coen expects him back before the playoffs but is unsure whether that is Week 17 or the finale. Lean doubtful. Also plays CB.",
           "source": "https://www.cbssports.com/nfl/teams/jac/jacksonville-jaguars/injuries/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR2"
+        },
+        {
+          "player": "Wyatt Milum",
+          "position": "G",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LT"
         }
       ],
       "notes": [
@@ -2239,7 +2448,18 @@
           "star": false,
           "injury": "Dislocated elbow. Listed doubtful for Week 17 (CBS, Dec 28) and held out of Tuesday practice. Reid: 'getting better'.",
           "source": "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
+        },
+        {
+          "player": "Xavier Worthy",
+          "position": "WR",
+          "status": "Doubtful",
+          "starter": true,
+          "star": true,
+          "injury": "NEW: left shoulder (opposite the one he dislocated in 2025). Reid said Tue Dec 29 he would not practice and did not give severity. Snap share under 60 percent in each of the last three games. | Friday designation: left shoulder; has not practiced this week ahead of a Saturday game",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "WR2"
         },
         {
           "player": "Jadon Canady",
@@ -2259,19 +2479,8 @@
           "star": false,
           "injury": "Knee. Listed questionable for Week 17 (CBS, Dec 28).",
           "source": "https://www.cbssports.com/nfl/teams/kc/kansas-city-chiefs/injuries/",
-          "roster_status": "ACT/I01",
-          "slot": "DT"
-        },
-        {
-          "player": "Xavier Worthy",
-          "position": "WR",
-          "status": "Questionable",
-          "starter": true,
-          "star": true,
-          "injury": "NEW: left shoulder (opposite the one he dislocated in 2025). Reid said Tue Dec 29 he would not practice and did not give severity. Snap share under 60 percent in each of the last three games.",
-          "source": "https://www.arrowheadpride.com/kansas-city-chiefs-news/220830/xavier-worthy-wont-practice-shoulder-injury-begin-week-17",
           "roster_status": "ACT/A01",
-          "slot": "WR2"
+          "slot": "DT"
         }
       ],
       "notes": [
@@ -2324,6 +2533,17 @@
           "slot": "LT"
         },
         {
+          "player": "Teair Tart",
+          "position": "DT",
+          "status": "IR",
+          "starter": true,
+          "star": false,
+          "injury": "Hamstring. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28).",
+          "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
+          "roster_status": "RES/R01",
+          "slot": "DT"
+        },
+        {
           "player": "Trevor Penning",
           "position": "OL",
           "status": "IR",
@@ -2374,7 +2594,7 @@
           "star": false,
           "injury": "Knee. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28).",
           "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "LB"
         },
         {
@@ -2385,18 +2605,7 @@
           "star": false,
           "injury": "Shin. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28). Starter role not verified.",
           "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
-          "roster_status": "ACT/I01"
-        },
-        {
-          "player": "Teair Tart",
-          "position": "DT",
-          "status": "Questionable",
-          "starter": true,
-          "star": false,
-          "injury": "Hamstring. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28).",
-          "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
-          "roster_status": "ACT/A01",
-          "slot": "DT"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Tre Harris",
@@ -2406,7 +2615,7 @@
           "star": false,
           "injury": "Back. Listed questionable for Week 17 vs Kansas City on CBS team injury page (Dec 28). Starter role not verified.",
           "source": "https://www.cbssports.com/nfl/teams/LAC/los-angeles-chargers/injuries/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR2"
         }
       ],
@@ -2489,6 +2698,28 @@
           "slot": "TE1"
         },
         {
+          "player": "Dawson Knox",
+          "position": "TE",
+          "status": "Questionable",
+          "starter": false,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet | Friday designation: ankle; did not practice Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "practice-report",
+          "slot": "TE2"
+        },
+        {
+          "player": "Greg Rousseau",
+          "position": "DE",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "Returned from injury in Week 16 and played 39 percent of the defensive snaps. Expected to play. | Friday designation: knee; limited Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "EDGE"
+        },
+        {
           "player": "Keleki Latu",
           "position": "TE",
           "status": "Questionable",
@@ -2496,7 +2727,7 @@
           "star": false,
           "injury": "Thumb injury noted in Dec 28 injury outlook.",
           "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Landon Jackson",
@@ -2506,18 +2737,7 @@
           "star": false,
           "injury": "Remains in the concussion protocol as of Dec 28.",
           "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html",
-          "roster_status": "ACT/I01"
-        },
-        {
-          "player": "Greg Rousseau",
-          "position": "DE",
-          "status": "Probable",
-          "starter": true,
-          "star": true,
-          "injury": "Returned from injury in Week 16 and played 39 percent of the defensive snaps. Expected to play.",
-          "source": "https://sports.yahoo.com/nfl/articles/bills-injury-outlook-week-17-174850362.html",
-          "roster_status": "ACT/A01",
-          "slot": "EDGE"
+          "roster_status": "ACT/A01"
         }
       ],
       "notes": [
@@ -2694,6 +2914,26 @@
           "injury": "CARRYOVER (not re-verified): on Week 16 absent list (PUP), no activation news found through Dec 29.",
           "source": "none (carryover)",
           "roster_status": "ACT/A01"
+        },
+        {
+          "player": "Jarrett Kingston",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Michael Taaffe",
+          "position": "S",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Elbow); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -2800,7 +3040,7 @@
           "star": false,
           "injury": "carried over from Week 16: First eligible to return in Week 16 but no designation was found. Still out (unverified).",
           "source": "data/manual/injuries_2026_wk16.json",
-          "roster_status": "RES/R01"
+          "roster_status": "RES/R48"
         },
         {
           "player": "Tyler Badie",
@@ -2830,7 +3070,7 @@
           "star": true,
           "injury": "Ankle surgery/procedure. Reported (AP recap after the Dec 25 game and a Week 17 preview) as out for the rest of the regular season and hoping to return for the playoffs. Not confirmed whether he was moved to IR.",
           "source": "https://musketfire.com/patriots-catch-break-in-week-17-as-key-broncos-linebacker-is-already-out-with-injury-01maqh7qy0pp",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "LB"
         },
         {
@@ -2841,7 +3081,7 @@
           "star": false,
           "injury": "Ankle. Missed his second straight game on Dec 25 vs Buffalo. No official Week 17 designation yet (status here is a projection) and an auto-generated tracker dated Dec 28 lists him Out.",
           "source": "https://www.thescore.com/nfl/news/3693123/broncos-stay-upbeat-after-24-20-christmas-loss-to-buffalo-but-2-streaks-quietly-vanish-at-home",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "EDGE"
         },
         {
@@ -2850,8 +3090,8 @@
           "status": "Probable",
           "starter": true,
           "star": false,
-          "injury": "Right ankle. Played through it vs Buffalo on Dec 25 with the ankle heavily taped (AP recap). No official Week 17 designation yet.",
-          "source": "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146",
+          "injury": "Right ankle. Played through it vs Buffalo on Dec 25 with the ankle heavily taped (AP recap). No official Week 17 designation yet. | Friday designation: ankle; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
           "roster_status": "ACT/A01",
           "slot": "RT"
         }
@@ -3046,6 +3286,16 @@
           "source": "https://sports.yahoo.com/nfl/articles/updated-patriots-injury-report-devito-153910985.html",
           "roster_status": "ACT/A01",
           "slot": "CB1"
+        },
+        {
+          "player": "Namdi Obiazor",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -3138,15 +3388,24 @@
           "slot": "TE2"
         },
         {
-          "player": "James Pierre",
-          "position": "CB",
+          "player": "Caleb Banks",
+          "position": "DT",
           "status": "Questionable",
           "starter": true,
           "star": false,
-          "injury": "Concussion protocol since Week 15. Listed questionable for Week 16 and again in Week 17 previews. Whether he played Dec 26 was not confirmed.",
-          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
-          "roster_status": "ACT/I01",
-          "slot": "CB2"
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Jalen Redmond",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Shoulder); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         },
         {
           "player": "Kyle Van Noy",
@@ -3156,8 +3415,29 @@
           "star": false,
           "injury": "Hamstring strain. O'Connell called it week-to-week but not a short-term IR situation. Ruled out for Week 16 vs Washington (Dec 26). Listed questionable in Week 17 previews. No official designation yet.",
           "source": "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "OLB"
+        },
+        {
+          "player": "Zemaiah Vaughn",
+          "position": "CB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "James Pierre",
+          "position": "CB",
+          "status": "Probable",
+          "starter": true,
+          "star": false,
+          "injury": "Concussion protocol since Week 15. Listed questionable for Week 16 and again in Week 17 previews. Whether he played Dec 26 was not confirmed. | Friday designation: concussion; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "CB2"
         },
         {
           "player": "Ryan Van Demark",
@@ -3277,12 +3557,12 @@
         {
           "player": "Dylan Parham",
           "position": "G",
-          "status": "Doubtful",
+          "status": "Questionable",
           "starter": true,
           "star": false,
-          "injury": "Knee. Limited in practice Dec 23. Week 17 previews list him doubtful (one says out). No official designation yet.",
-          "source": "https://www.si.com/betting/vikings-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
-          "roster_status": "ACT/I01",
+          "injury": "Knee. Limited in practice Dec 23. Week 17 previews list him doubtful (one says out). No official designation yet. | Friday designation: knee; limited Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
           "slot": "LG"
         },
         {
@@ -3569,6 +3849,28 @@
           "source": "https://www.thescore.com/nfl/news/3694764/rams-mc-vay-less-likely-than-likely-adams-returns-vs-bucs",
           "roster_status": "ACT/A01",
           "slot": "TE2"
+        },
+        {
+          "player": "Myles Garrett",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "EDGE"
+        },
+        {
+          "player": "Omar Speights",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LB"
         }
       ],
       "notes": [
@@ -3595,6 +3897,17 @@
     "TB": {
       "players": [
         {
+          "player": "Antoine Winfield Jr.",
+          "position": "S",
+          "status": "IR",
+          "starter": true,
+          "star": true,
+          "injury": "Inactive Dec 27 at Atlanta (reason not in the snippet) after returning to practice on Dec 23. Listed questionable on the Week 17 preview list.",
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+          "roster_status": "RES/R01",
+          "slot": "S"
+        },
+        {
           "player": "Benjamin Morrison",
           "position": "CB",
           "status": "IR",
@@ -3604,6 +3917,16 @@
           "source": "data/manual/injuries_2026_wk16.json",
           "roster_status": "RES/R01",
           "slot": "CB2"
+        },
+        {
+          "player": "Josiah Trotter",
+          "position": "LB",
+          "status": "IR",
+          "starter": false,
+          "star": false,
+          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified). Starter status not verified.",
+          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+          "roster_status": "RES/R01"
         },
         {
           "player": "Kameron Johnson",
@@ -3656,19 +3979,8 @@
           "star": false,
           "injury": "Ankle plus excused for personal reasons. Inactive Dec 27 at Atlanta. Reports conflict: Rapoport (Dec 20) said he could return Week 17 or 18 and is being kept off IR on purpose. Schefter reported he is not expected to play again this year. One tracker lists him doubtful. Status here is a projection.",
           "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/irving-winfield-three-others-inactive-for-week-16",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "RB1"
-        },
-        {
-          "player": "Antoine Winfield Jr.",
-          "position": "S",
-          "status": "Questionable",
-          "starter": true,
-          "star": true,
-          "injury": "Inactive Dec 27 at Atlanta (reason not in the snippet) after returning to practice on Dec 23. Listed questionable on the Week 17 preview list.",
-          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
-          "roster_status": "ACT/I01",
-          "slot": "S"
         },
         {
           "player": "David Walker",
@@ -3692,14 +4004,14 @@
           "slot": "CB2"
         },
         {
-          "player": "Josiah Trotter",
+          "player": "Al-Quadin Muhammad",
           "position": "LB",
           "status": "Questionable",
-          "starter": false,
+          "starter": true,
           "star": false,
-          "injury": "Listed questionable on the Week 17 preview injury list (injury not specified). Starter status not verified.",
-          "source": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
-          "roster_status": "ACT/A01"
+          "injury": "did not practice midweek (Illness); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -3865,7 +4177,7 @@
           "star": false,
           "injury": "Hamstring and knee. Missed practice all week and was inactive Dec 27 vs Carolina. Listed questionable in Week 17 previews. Darnell Washington started in his place.",
           "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/pat-freiermuth-headline-steelers-inactives",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "TE1"
         },
         {
@@ -3905,6 +4217,17 @@
     },
     "TEN": {
       "players": [
+        {
+          "player": "Alontae Taylor",
+          "position": "CB",
+          "status": "IR",
+          "starter": true,
+          "star": false,
+          "injury": "Listed questionable on a Week 17 injury list (injury not specified). Starter flag is an inference.",
+          "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/",
+          "roster_status": "RES/R01",
+          "slot": "CB1"
+        },
         {
           "player": "Chimere Dike",
           "position": "WR",
@@ -4020,17 +4343,6 @@
           "slot": "WR2"
         },
         {
-          "player": "Alontae Taylor",
-          "position": "CB",
-          "status": "Questionable",
-          "starter": true,
-          "star": false,
-          "injury": "Listed questionable on a Week 17 injury list (injury not specified). Starter flag is an inference.",
-          "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/",
-          "roster_status": "ACT/A01",
-          "slot": "CB1"
-        },
-        {
           "player": "Carnell Tate",
           "position": "WR",
           "status": "Questionable",
@@ -4038,7 +4350,7 @@
           "star": false,
           "injury": "Low-grade ankle sprain from Week 15 vs Indianapolis. Robert Saleh called it week-to-week with no long-term concern. Missed practice all week and was ruled out for Week 16. Week 17 previews split between questionable and doubtful.",
           "source": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR2"
         },
         {
@@ -4060,7 +4372,7 @@
           "star": false,
           "injury": "Concussion. Ruled out for Week 16 at Las Vegas. CBS injury page projects a Week 17 return. Not yet cleared as far as found.",
           "source": "https://www.cbssports.com/nfl/teams/TEN/tennessee-titans/injuries/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "DL"
         },
         {
@@ -4071,7 +4383,17 @@
           "star": false,
           "injury": "Ruled out for Week 16 at Las Vegas (injury not specified in the snippet). Special-teamer.",
           "source": "https://sports.yahoo.com/nfl/articles/tennessee-titans-pulse-analysts-fans-144754904.html",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
+        },
+        {
+          "player": "Solomon Thomas",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -4105,7 +4427,7 @@
           "star": false,
           "injury": "STILL OUT as far as found. One tracker lists him Out for the Cardinals game with no detail. No activation report found.",
           "source": "https://legionreport.com/raiders-vs-cardinals/",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Jackson Powers-Johnson",
@@ -4129,6 +4451,16 @@
           "roster_status": "RES/R01"
         },
         {
+          "player": "Michael Mayer",
+          "position": "TE",
+          "status": "IR",
+          "starter": false,
+          "star": false,
+          "injury": "Inactive Week 16 vs TEN (injury not specified in snippets). Kubiak Dec 28: improving and will be evaluated during the week.",
+          "source": "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn",
+          "roster_status": "RES/R01"
+        },
+        {
           "player": "Tim Keenan III",
           "position": "DT",
           "status": "IR",
@@ -4136,7 +4468,7 @@
           "star": false,
           "injury": "UNKNOWN / still on IR as far as found. Knee. Trackers say he first becomes eligible to return in Week 17 vs ARI but no activation or practice-window report was found.",
           "source": "https://www.cbssports.com/nfl/teams/lv/las-vegas-raiders/injuries/",
-          "roster_status": "RES/R01"
+          "roster_status": "RES/R48"
         },
         {
           "player": "Tyler Linderbaum",
@@ -4146,7 +4478,7 @@
           "star": true,
           "injury": "Biceps injury in 3rd quarter of Week 16 vs TEN (Dec 27). Kubiak said Mon Dec 28 he will have season-ending surgery and be placed on IR (formal transaction not seen but announced). Rookie Trey Zuhn III takes over at center.",
           "source": "https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery",
-          "roster_status": "ACT/A01",
+          "roster_status": "RES/R01",
           "slot": "C"
         },
         {
@@ -4167,7 +4499,7 @@
           "star": false,
           "injury": "Inactive Week 16 vs TEN (Kubiak vague on the injury). Described Dec 28 as improving and to be evaluated during the week.",
           "source": "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "S"
         },
         {
@@ -4178,18 +4510,8 @@
           "star": true,
           "injury": "Right shoulder. Inactive Week 16 vs TEN. Kubiak Dec 28: was close to playing and 'I hope to get him back for next week'. Trackers list Questionable for Week 17. No practice report yet.",
           "source": "https://www.foxsports.com/articles/nfl/raiders-maxx-crosby-inactive-for-1610-home-finale-win-over-titans-with-shoulder-injury",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "EDGE"
-        },
-        {
-          "player": "Michael Mayer",
-          "position": "TE",
-          "status": "Questionable",
-          "starter": false,
-          "star": false,
-          "injury": "Inactive Week 16 vs TEN (injury not specified in snippets). Kubiak Dec 28: improving and will be evaluated during the week.",
-          "source": "https://justblogbaby.com/raiders-injury-updates-latest-on-maxx-crosby-washington-jr-mayer-and-chinn",
-          "roster_status": "ACT/I01"
         },
         {
           "player": "Mike Washington Jr.",
@@ -4211,6 +4533,16 @@
           "source": "https://sports.yahoo.com/nfl/articles/klint-kubiak-announces-devastating-news-230754168.html",
           "roster_status": "ACT/A01",
           "slot": "NCB"
+        },
+        {
+          "player": "Folorunso Fatukasi",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -4300,7 +4632,7 @@
           "star": false,
           "injury": "Ankle (likely fracture), carted off Dec 27 at NO. LaFleur confirmed he is out for the season. Reported as being placed on IR this week (Darren Urban / NFLTradeRumors). Was starting at center in place of Froholdt.",
           "source": "https://arizonasports.com/nfl/arizona-cardinals/jon-gaines-out-season-ankle",
-          "roster_status": "ACT/A01",
+          "roster_status": "RES/R01",
           "slot": "G"
         },
         {
@@ -4374,7 +4706,7 @@
           "star": false,
           "injury": "Hamstring. Ruled out Week 16. Yahoo reports he will likely join Gaines on IR this week.",
           "source": "https://sports.yahoo.com/nfl/articles/cardinals-injury-ol-jon-gaines-153447314.html",
-          "roster_status": "ACT/A01"
+          "roster_status": "RES/R01"
         },
         {
           "player": "Josh Sweat",
@@ -4386,6 +4718,16 @@
           "source": "https://legionreport.com/raiders-vs-cardinals/",
           "roster_status": "ACT/A01",
           "slot": "EDGE"
+        },
+        {
+          "player": "Denzel Burke",
+          "position": "CB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Concussion); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -4498,7 +4840,7 @@
           "star": false,
           "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
           "source": "carried from Week 16 list - no new source found",
-          "roster_status": "RES/R01",
+          "roster_status": "RES/R48",
           "slot": "LB"
         },
         {
@@ -4555,17 +4897,6 @@
           "slot": "S"
         },
         {
-          "player": "Blake Miller",
-          "position": "OT",
-          "status": "Out",
-          "starter": true,
-          "star": false,
-          "injury": "STILL OUT. Knee (Week 14). Campbell gave a roughly six-week timeline, team chose not to use IR. DNP and ruled out for Week 16 (report dated Dec 26). SI preview says he is missing for the Bears game as well. Rookie starting tackle.",
-          "source": "https://www.detroitfootball.net/p/lions-provide-amon-ra-st-brown-update",
-          "roster_status": "ACT/A01",
-          "slot": "RT"
-        },
-        {
           "player": "Brian Branch",
           "position": "S",
           "status": "Doubtful",
@@ -4577,15 +4908,26 @@
           "slot": "S"
         },
         {
-          "player": "Amon-Ra St. Brown",
-          "position": "WR",
+          "player": "Blake Miller",
+          "position": "OT",
           "status": "Questionable",
           "starter": true,
-          "star": true,
-          "injury": "Broken rib (suffered Week 15 at MIN). Limited in practice and listed Questionable for Week 16, but was active on Dec 28 and caught 5 passes for 104 yds. Said afterward he will keep playing through it. Expect another limited/questionable week on a short turnaround but he is expected to play at CHI. No Week 17 designation yet.",
-          "source": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+          "star": false,
+          "injury": "STILL OUT. Knee (Week 14). Campbell gave a roughly six-week timeline, team chose not to use IR. DNP and ruled out for Week 16 (report dated Dec 26). SI preview says he is missing for the Bears game as well. Rookie starting tackle. | Friday designation: knee; limited Wednesday in his return to practice",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
           "roster_status": "ACT/A01",
-          "slot": "WR1"
+          "slot": "RT"
+        },
+        {
+          "player": "Chris Hubbard",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": false,
+          "star": false,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "OT"
         },
         {
           "player": "Devin Cochran",
@@ -4599,13 +4941,45 @@
           "slot": "OT"
         },
         {
-          "player": "Jahmyr Gibbs",
+          "player": "Kelvin Beachum",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": false,
+          "star": false,
+          "injury": "did not practice midweek (Triceps); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "OT"
+        },
+        {
+          "player": "Sione Vaki",
           "position": "RB",
           "status": "Questionable",
           "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Ribs); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Amon-Ra St. Brown",
+          "position": "WR",
+          "status": "Probable",
+          "starter": true,
           "star": true,
-          "injury": "Hip contusion Dec 28 vs NYG. Returned for one play then left for good. Campbell: 'a little bit of a hip contusion ... we'll see where he's at'. Would not commit to his status for CHI.",
-          "source": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-jahmyr-gibbs-050922212.html",
+          "injury": "Broken rib (suffered Week 15 at MIN). Limited in practice and listed Questionable for Week 16, but was active on Dec 28 and caught 5 passes for 104 yds. Said afterward he will keep playing through it. Expect another limited/questionable week on a short turnaround but he is expected to play at CHI. No Week 17 designation yet. | Friday designation: ribs; full participant Wednesday",
+          "source": "nflverse injuries file (Wednesday Dec 30 practice report)",
+          "roster_status": "ACT/A01",
+          "slot": "WR1"
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "status": "Probable",
+          "starter": true,
+          "star": true,
+          "injury": "Hip contusion Dec 28 vs NYG. Returned for one play then left for good. Campbell: 'a little bit of a hip contusion ... we'll see where he's at'. Would not commit to his status for CHI. | Friday designation: hip contusion; not on Wednesday's report",
+          "source": "https://www.1045thezone.com/2026/12/30/lions-jahmyr-gibbs-off-injury-report-ahead-of-bears-showdown/",
           "roster_status": "ACT/A01",
           "slot": "RB1"
         }
@@ -4827,7 +5201,7 @@
           "star": false,
           "injury": "Hamstring, injured in pregame warmups before Week 15 vs BUF (one outlet called it a groin). Out Week 16 vs GB. CBS lists him Doubtful for Week 17 vs DET as of Mon Dec 28. Starting nickel.",
           "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "NCB"
         },
         {
@@ -4838,7 +5212,7 @@
           "star": false,
           "injury": "Knee. Listed out for Week 16 vs GB. One report this week says he is expected back vs DET. Depth corner.",
           "source": "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-thursday-gordon-hicks-out-packers/",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Dillon Thieneman",
@@ -4872,6 +5246,26 @@
           "source": "https://www.cbssports.com/nfl/teams/chi/chicago-bears/injuries/",
           "roster_status": "ACT/A01",
           "slot": "RG"
+        },
+        {
+          "player": "Buddy Johnson",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Hamstring); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
+        },
+        {
+          "player": "Sam Roush",
+          "position": "TE",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (kidney); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -4973,7 +5367,7 @@
           "star": true,
           "injury": "carried over from Week 16: Carried on IR last week. No activation or practice-window report found. One low-quality ro",
           "source": "data/manual/injuries_2026_wk16.json",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "RT"
         },
         {
@@ -5027,7 +5421,7 @@
           "star": false,
           "injury": "Knee, carted off Dec 24 vs HOU. ESPN sources say torn ACL (other outlets only say knee). Eagles list him out. IR placement expected but not confirmed.",
           "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
-          "roster_status": "ACT/A01",
+          "roster_status": "RES/R01",
           "slot": "LB"
         },
         {
@@ -5038,7 +5432,7 @@
           "star": false,
           "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
           "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Jonathan Jones",
@@ -5048,7 +5442,7 @@
           "star": false,
           "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
           "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB2"
         },
         {
@@ -5059,7 +5453,7 @@
           "star": false,
           "injury": "Quad. Upgraded to limited practice Dec 23 and listed questionable. Week 16 participation and Week 17 status unverified.",
           "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB2"
         },
         {
@@ -5070,7 +5464,7 @@
           "star": false,
           "injury": "Listed questionable in SI pre-Week 17 breakdown (injury not specified in snippet).",
           "source": "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-17-injury-report-west-coast-clash-49ers-01mat458bpa5",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "RB2"
         },
         {
@@ -5083,6 +5477,61 @@
           "source": "https://www.espn.com/nfl/recap/_/gameId/401873140",
           "roster_status": "ACT/A01",
           "slot": "DT"
+        },
+        {
+          "player": "Jordan Mailata",
+          "position": "OT",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Knee); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LT"
+        },
+        {
+          "player": "Marcus Epps",
+          "position": "S",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Shoulder); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "S"
+        },
+        {
+          "player": "DeVonta Smith",
+          "position": "WR",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Calf); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "WR2"
+        },
+        {
+          "player": "Jalen Carter",
+          "position": "DT",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Hand); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "DT"
+        },
+        {
+          "player": "Quinyon Mitchell",
+          "position": "CB",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Shoulder); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "CB1"
         }
       ],
       "notes": [
@@ -5205,7 +5654,7 @@
           "star": false,
           "injury": "MCL sprain Dec 27 at KC. Shanahan Dec 28: will miss the final two regular-season games. Rookie edge rusher.",
           "source": "https://sfchronicle.com/sports/49ers/article/49ers-dl-romello-height-sprains-mcl-mykel-22600490.php",
-          "roster_status": "ACT/A01"
+          "roster_status": "RES/R01"
         },
         {
           "player": "Deebo Samuel",
@@ -5226,7 +5675,7 @@
           "star": true,
           "injury": "Knee. Out Week 16 at KC. Shanahan Dec 28: of the four who sat, he has the best chance to practice early this week, but a return is not guaranteed.",
           "source": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB1"
         },
         {
@@ -5237,7 +5686,7 @@
           "star": false,
           "injury": "Knee. Out Week 16 at KC, no practice last week. Shanahan Dec 28 kept him in play for PHI.",
           "source": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "G"
         },
         {
@@ -5248,7 +5697,7 @@
           "star": true,
           "injury": "Achilles (left). Out Week 16 at KC, did not practice last week. Shanahan Mon Dec 28 would not rule him out for PHI and has said the left Achilles is not as serious as the earlier right-side issue.",
           "source": "https://rotowire.com/football/headlines/deebo-samuel-injury-status-for-week-17-uncertain-655763",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR1"
         },
         {
@@ -5261,6 +5710,38 @@
           "source": "https://sfchronicle.com/sports/49ers/article/49ers-dl-romello-height-sprains-mcl-mykel-22600490.php",
           "roster_status": "ACT/A01",
           "slot": "DE"
+        },
+        {
+          "player": "Fred Warner",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Ankle); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LB"
+        },
+        {
+          "player": "Dre Greenlaw",
+          "position": "LB",
+          "status": "Questionable",
+          "starter": true,
+          "star": true,
+          "injury": "did not practice midweek (Neck); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report",
+          "slot": "LB"
+        },
+        {
+          "player": "Ji'Ayir Brown",
+          "position": "S",
+          "status": "Questionable",
+          "starter": true,
+          "star": false,
+          "injury": "did not practice midweek (Groin); no game designation yet",
+          "source": "nflverse injuries file (practice report)",
+          "roster_status": "practice-report"
         }
       ],
       "notes": [
@@ -5363,7 +5844,7 @@
           "star": false,
           "injury": "UNKNOWN - no update found dated Dec 22 2026 or later. Carried status from Week 16 retained (presumed still unavailable).",
           "source": "carried from Week 16 list - no new source found",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "LB"
         },
         {
@@ -5435,7 +5916,7 @@
           "star": false,
           "injury": "STILL OUT per trackers. Ankle, has missed two straight games and is listed out since Dec 18. Week 17 report not yet issued, so this is the carried designation and he could return with 11 days rest.",
           "source": "https://legionreport.com/texans-vs-packers/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "RG"
         },
         {
@@ -5446,7 +5927,7 @@
           "star": false,
           "injury": "Abdomen. Inactive Week 16 at PHI after limited practices. Trackers conflict for Week 17 (Yahoo lists Out, Texans-report-based pages list Questionable). Starter flag is an estimate.",
           "source": "https://www.espn.com/nfl/team/injuries/_/name/hou/houston-texans",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "WR2"
         },
         {
@@ -5504,7 +5985,7 @@
           "star": false,
           "injury": "Not on last week's carried list. Designated to return Dec 9 and a full practice participant Dec 23, but still on IR. His 21-day window expires about Dec 30, so a decision is due this week.",
           "source": "https://www.espn.com/nfl/team/transactions/_/name/gb/green-bay-pagckers",
-          "roster_status": "RES/R48",
+          "roster_status": "ACT/A01",
           "slot": "DE"
         },
         {
@@ -5590,7 +6071,7 @@
           "star": false,
           "injury": "Hamstring. Listed out on the Week 17 page of one tracker. Depth corner.",
           "source": "https://legionreport.com/texans-vs-packers/",
-          "roster_status": "ACT/I01"
+          "roster_status": "ACT/A01"
         },
         {
           "player": "Brandon Cisse",
@@ -5600,7 +6081,7 @@
           "star": false,
           "injury": "Ankle. Out Week 16. LaFleur indicated he is unlikely to return in Week 17 ('we'll see where he's at by the end of the week'). CBS lists Questionable as of Dec 28 and Legion Report lists him out. Rookie starter.",
           "source": "https://heavy.com/sports/nfl/green-bay-packers/brandon-cisse-injury-update-matt-lafleur-return/",
-          "roster_status": "ACT/I01",
+          "roster_status": "ACT/A01",
           "slot": "CB2"
         },
         {
